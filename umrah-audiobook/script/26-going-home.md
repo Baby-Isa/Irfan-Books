@@ -20,7 +20,7 @@ O Allah! have mercy on Muhammad, Your slave, Messenger, Prophet, Trusted, Belove
 
 ---
 
-There is a longer farewell prayer that many pilgrims know. It is printed on duas.org with no chain back to the Imams, so take it as a prayer that the community has loved, not as a text from them. But some of its lines say exactly what the heart wants to say on this day.
+There is a longer farewell prayer that many pilgrims know. It is widely printed, but no source back to the Imams is given for it, so take it as a prayer that the community has loved, not as a text from them. But some of its lines say exactly what the heart wants to say on this day.
 
 O Allah, return me successful, prosperous, with answered prayers, with the best of what any of Your guests return with.
 
@@ -50,7 +50,7 @@ Then you leave the mosque. Sayyid Sistani's list adds two small courtesies for t
 
 The first is to pause, as you go, facing the Shami corner of the Ka'bah, and pray to God to grant you success to return. The list names a gate to leave by, the gate of Hannatin. Ask your group whether any gate today still carries that name. If not, do not worry. Just stop at the edge, turn, look back at the House, and ask to come again.
 
-The second is to buy, as you leave, about one dirham's worth of dates, and give them to the poor. A dirham was a small silver coin, about three and a half grams of silver. It is a small thing. But it means that the last act of your pilgrimage is a gift to someone in need.
+The second is to buy, as you leave, about one dirham's worth of dates, and give them to the poor. A dirham was a small silver coin, a little over three and a half grams of silver. It is a small thing. But it means that the last act of your pilgrimage is a gift to someone in need.
 
 ---
 
@@ -84,13 +84,13 @@ An arrival before your Lord. A flight from your sins. That is what you have just
 
 ---
 
-People often ask how they can know that their pilgrimage was accepted. There is no simple checklist of signs. What our tradition gives instead is something to do.
+On the way home, many pilgrims ask a quiet question. Was it accepted? It is a tender question, and a good one. Our tradition does not hand you a list of signs to check yourself against. What it gives you instead is gentler, and more useful. Something to do.
 
 Near the end of its chapter on pilgrimage, the Lantern of the Path says this. Be consistent in the conditions of your pilgrimage, and fulfil the contract you have made with your Lord.
 
 The conditions of your pilgrimage. Think back to the ihram. For those days, you did not argue. You did not swear. You did not harm a living thing. You did not look at yourself in the mirror for vanity. You kept your tongue clean and your hands still. You were, for a few days, the person you have always meant to be.
 
-Sayyid Haydar Amuli says it plainly. The person who discarded his bad qualities when he took on the ihram must take care not to return to them. That is the contract. Not to go back to the person you were before Masjid al-Shajarah.
+Sayyid Haydar Amuli makes the same point, which I will put simply. The person who discarded his bad qualities when he took on the ihram must take care not to return to them. That is the contract. Not to go back to the person you were before Masjid al-Shajarah.
 
 And there is a tradition, reported of Imam Zayn al-'Abidin, though its chain is incomplete, about a man named al-Shibli. He came back from the Hajj, and the Imam asked him, rite by rite, what he had meant by each one. At every station, Shibli had to admit that he had done the act, but had not meant anything by it. And at the end, the tradition says, al-Shibli began to weep over what he had neglected in his hajj, and he continued to learn until he performed hajj the following year with knowledge and conviction.
 
@@ -130,13 +130,13 @@ In this year, and in every year. Ask for it. Ask to return, to Medina and to Mak
 
 We began this series with one word, and that is where we end.
 
-You first said it aloud at al-Bayda', at the edge of Dhul-Hulayfah, on the night you left Medina in your white cloths. You said it on the coach through the dark. You said it until you crossed into the Haram. Let us say it once more, slowly, as we did then.
+You first said it at Dhul-Hulayfah, in Masjid al-Shajarah and on the road out to al-Bayda', on the night you left Medina in your white cloths. You said it on the coach through the dark. You said it until you crossed into the Haram. Let us say it once more, slowly, as we did then.
 
 *Labbayk, Allahumma labbayk. Labbayk, la sharika laka labbayk.*
 
 Here I am, O God, here I am. Here I am. You have no partner. Here I am.
 
-In ihram, the talbiyah was the answer to Ibrahim's call, made with your voice. At home, it becomes something else. The Lantern of the Path asks you to answer His call with an answer whose meaning is clear, pure and sincere. And the tradition of Shibli asks whether, when you said it, you meant to say it for God alone, in perfect obedience, and to refrain from every disobedience.
+In ihram, the talbiyah was the answer to Ibrahim's call, made with your voice. At home, it becomes something else. The Lantern of the Path asks you to answer His call with an answer whose meaning is clear, pure and sincere. And the tradition of Shibli asks whether, when you said it, you meant to say it for the sake of God, in perfect obedience, and to refrain from every disobedience.
 
 That is the talbiyah you carry home. Not words now, but a life. Every time the call to prayer comes and you get up, that is *labbayk*. Every time you hold your tongue when you want to wound, that is *labbayk*. Every time you give when you would rather keep, every time you turn back to Him after you have turned away, that is *labbayk*. Here I am.
 

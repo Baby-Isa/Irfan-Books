@@ -6,13 +6,13 @@ In the last track we built the map of the land. Medina in the north. Makkah four
 
 Begin with the valley.
 
-Makkah lies about seventy kilometres inland from the Red Sea, in a narrow valley, two hundred and seventy-seven metres above the sea. Mountains rise on every side. Some of the peaks around the city reach a thousand metres. The centre of the city lies in a corridor between these mountains, which has long been called the Hollow of Makkah.
+Makkah lies about seventy kilometres inland from the Red Sea, in a narrow valley, two hundred and seventy-seven metres above the sea. Mountains rise on every side. Some of the peaks around the city reach a thousand metres. The centre of the city lies in a corridor between these mountains, which is often called the Hollow of Makkah.
 
 Just to the east of the Sacred Mosque rises a mountain called Abu Qubays. Keep it in mind, because one of the two small hills of the pilgrimage, Safa, sits at its foot. The other hill, Marwa, is joined to another mountain, called Qaiqan.
 
 The old quarter around the mosque is called Ajyad. And the main street that runs to the Haram is named after the Prophet Ibrahim, peace be upon him. Ibrahim al-Khalil Street. The Street of Abraham, the Friend of God.
 
-In winter, which is when many people go on Umrah, Makkah is warm. Around nineteen degrees at night and around thirty in the afternoon. In summer it is very much hotter.
+In winter, Makkah is warm. Around nineteen degrees at night and around thirty in the afternoon. In summer it is very much hotter.
 
 ---
 
@@ -58,7 +58,7 @@ Here is a practical habit worth forming on your very first day. The mosque is hu
 
 Now the clock tower, because you cannot miss it.
 
-Just south of the mosque, about three hundred metres away, rises the Makkah Royal Clock Tower, part of a complex of hotels. It is six hundred and one metres tall, the tallest building in Saudi Arabia. Each of its four clock faces is forty-three metres across, lit by two million lights, and can be seen from twenty-five kilometres away. On the north and south faces, in great Arabic letters, are the words God is greatest. On the east and west faces: There is no god but God, and Muhammad is the Messenger of God.
+Just south of the mosque, about three hundred metres away, rises the Makkah Royal Clock Tower, part of a large complex of towers. It is six hundred and one metres tall, the tallest building in Saudi Arabia. Each of its four clock faces is forty-three metres across, lit by two million lights, and can be seen from twenty-five kilometres away. On the north and south faces, in great Arabic letters, are the words God is greatest. On the east and west faces: There is no god but God, and Muhammad is the Messenger of God.
 
 It stands where an Ottoman fortress, the Ajyad Fortress, once stood. Whatever you feel about it, it is useful. From almost anywhere in central Makkah, you can look up and see where the mosque is.
 
@@ -110,7 +110,7 @@ The wall of the Hijr is white marble, about one metre thirty high, roughly the h
 
 When Quraysh rebuilt the Ka'bah, before the Prophet's mission, they ran short of money, and left out a part of the northern side. That part is the Hijr. The Sunni accounts hold that the Hijr is part of the House itself. In our tradition, Imam al-Sadiq was asked whether the Hijr is part of the House, and he answered, in a report graded sound: "No, not even the size of a nail clipping. But, Isma'il buried his mother in it, and he disliked that it should be trampled upon. So he built a chamber upon it, and therein are the graves of prophets." So, in our account, under the floor of the Hijr lies Hajar, the mother of Isma'il. We will hear her story in the track on Safa and Marwa.
 
-Inside the Hijr, people pray. At the time of writing, the authorities open it at set hours: for women, early in the morning, from six until nine, and for men, late at night, from ten until one. These times change, so check with your group.
+Inside the Hijr, people pray. It is opened to pilgrims only at set hours, with separate times for men and for women. We will come to those in the track on living in Makkah.
 
 ---
 
@@ -144,13 +144,13 @@ It is called the *kiswah*, which means garment. It is black silk, woven with gol
 
 Now step back from the House, on the door side.
 
-A few metres away from the Ka'bah, on the door side, stands a small enclosure of golden metal. This is *Maqam Ibrahim*, the Station of Abraham. Inside it is a square stone about forty centimetres across and twenty centimetres high. In the stone are the marks of two feet. Muslims hold that they are the footprints of Ibrahim himself. The Qur'an says: "Take the venue of prayer from Abraham's Station." That is why, after the tawaf, you pray two units of prayer behind it. It is the only historic structure still standing in the mataf. Its story, and how close to it you need to be, are in the track on the Station of Abraham and Zamzam.
+About twelve metres from the Ka'bah, on the door side, stands a small enclosure of golden metal. This is *Maqam Ibrahim*, the Station of Abraham. Inside it is a square stone about forty centimetres across and twenty centimetres high. In the stone are the marks of two feet. Muslims hold that they are the footprints of Ibrahim himself. The Qur'an says: "Take the venue of prayer from Abraham's Station." That is why, after the tawaf, you pray two units of prayer behind it. It is the only historic structure still standing in the mataf. Its story, and how close to it you need to be, are in the track on the Station of Abraham and Zamzam.
 
 ---
 
 And somewhere near here, under your feet, is Zamzam.
 
-The well of Zamzam lies about twenty metres east of the Ka'bah. It is about thirty metres deep. Since nineteen sixty-four, the well itself has been in a basement room that the public cannot enter. Its water is pumped away to a water plant outside the city, and then sent back to the mosque. You will find it everywhere, in coolers and dispensers throughout the mosque and its courtyards. Wherever you are in the mosque, Zamzam is close by. How it began, and the prayer for drinking it, are in their own tracks.
+The well of Zamzam lies about twenty metres east of the Ka'bah. It is about thirty metres deep. Since nineteen sixty-four, the well itself has been in a basement room that the public cannot enter. Its water is pumped to a water plant about five kilometres to the south, and then sent back to the mosque. You will find it everywhere, in coolers and dispensers throughout the mosque and its courtyards. Wherever you are in the mosque, Zamzam is close by. How it began, and the prayer for drinking it, are in their own tracks.
 
 ---
 
@@ -160,7 +160,7 @@ From the Black Stone corner, look east and a little to the right. About a hundre
 
 Until the middle of the last century, Safa, Marwa and the path between them lay outside the mosque. In the nineteen fifties they were enclosed and joined to it. Today the Mas'a is a long, enclosed hall, with several floors.
 
-How long is it? Our sources give different figures, from about three hundred and seventy-five metres to about four hundred and fifty, depending on how it is measured. Say a little under half a kilometre each way. Seven lengths make roughly three kilometres. It is a walk, not a race.
+How long is it? The figures differ, from about three hundred and seventy-five metres to about four hundred and fifty, depending on how it is measured. Say a little under half a kilometre each way. Seven lengths make roughly three kilometres. It is a walk, not a race.
 
 Part of the way along, there is a stretch where men are recommended to walk faster. At the time of writing it is marked with green lights overhead, and your group will point it out. And, just as with the tawaf, which floor of the Mas'a counts for the sa'y is a matter of ruling, given in the track on Safa and Marwa.
 
@@ -178,7 +178,7 @@ The mataf, the open, paved circle.
 
 The Ka'bah in the middle. The Black Stone at its eastern corner. The door, high in the wall. The Multazam between them. The Iraqi corner. The curved wall of the Hijr, and the golden waterspout above. The Syrian corner. The back wall and the Mustajar. The Yemeni corner. Then home to the Stone.
 
-The Station of Abraham, a few metres away, facing the door. Zamzam beneath your feet. And off to the east, Safa, and the long hall running to Marwa.
+The Station of Abraham, about twelve metres out, facing the door. Zamzam beneath your feet. And off to the east, Safa, and the long hall running to Marwa.
 
 ---
 

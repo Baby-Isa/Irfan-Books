@@ -24,7 +24,7 @@ And the Imam says what these pilgrims gain. They obtain abundant profit through 
 
 There is a report in the Mafatih al-Jinan, from Imam al-Sadiq, that seventy thousand angels descend every day to circle the House in heaven that stands above the Ka'bah, and then they circle the Ka'bah itself. So the angels are not only above you, in the picture. Our tradition holds that they are beside you on the floor.
 
-And the Qur'an gives the tawaf its oldest command. When God settled the site of the House for Abraham, He said: purify My House for those who circle around it. And in the same passage: let them circle around the Ancient House.
+And the Qur'an gives the tawaf its oldest command. When God settled the site of the House for Abraham, He said: purify My House for those who circle around it. And in the same passage: Then let them do away with their untidiness, fulfill their vows, and circle around the Ancient House.
 
 ---
 
@@ -56,7 +56,7 @@ And now we come to the heart of this moment. It is the moment of the covenant.
 
 In al-Kafi, the great early collection of the traditions of the Ahl al-Bayt, Imam al-Sadiq is reported as saying this. When Allah, the most Blessed, the most High, made solemn covenants with His servants, He commanded the Stone. The Stone fed it, the covenant, to itself. For this reason it is said: This is my trust which I return, my covenant that I had undertaken, so you bear witness, in my favour, to my returning it back.
 
-It is a well-graded report in our tradition, and it is worth sitting with. Long before you were born, before any of us were born, there was a covenant between God and His servants. It was a promise. And the Imam says that the Black Stone holds the record of it. So when you come to the Stone, you are not just greeting a corner of a building. You are coming back to report. I made a promise. I have kept it, or I am trying to. Be my witness.
+It is a report graded good, close to sound, in our tradition, and it is worth sitting with. Long before you were born, before any of us were born, there was a covenant between God and His servants. It was a promise. And the Imam says that the Black Stone holds the record of it. So when you come to the Stone, you are not just greeting a corner of a building. You are coming back to report. I made a promise. I have kept it, or I am trying to. Be my witness.
 
 So the words that Sayyid Sistani gives for each circuit, as you pass the Stone, are exactly these. *Allahumma amanati addaytuha*. O God, I have discharged the trust reposed with me, and fulfilled my promise, so that You can be the witness of my fulfilment.
 
@@ -76,7 +76,7 @@ When the Imam comes to the Black Stone, he asks: Did you give your hand in alleg
 
 Then he said: Whoever gives his hand to the Black Stone, it is as if he has given his hand to Allah, the Exalted. So look, O poor one! Do not waste the reward of what is great in sanctity, and do not invalidate this giving of your hand with insubordination, and by taking what is unlawful, like the transgressors.
 
-The Qur'an has the same picture, of a hand given in allegiance. Indeed those who swear allegiance to you, swear allegiance only to Allah: the hand of Allah is above their hands. And whoever fulfils the covenant he has made with Allah, He will give him a great reward.
+The Qur'an has the same picture, of a hand given in allegiance. Indeed those who swear allegiance to you, swear allegiance only to Allah: the hand of Allah is above their hands. And whoever fulfills the covenant he has made with Allah, He will give him a great reward.
 
 So the Stone is a handshake. When you raise your hand towards it, you are renewing a pledge. And the Imam's cry is a warning about what comes after. The pledge is easy to give at the corner. It is kept or broken at home.
 
@@ -88,7 +88,7 @@ In the introduction to the Sahifa Sajjadiyya, the book of Imam Zayn al-Abidin's 
 
 The poet al-Farazdaq was there. And he answered, on the spot, with a poem addressed to the caliph. Here are some of its lines.
 
-It is someone whose footsteps are known by every place, and it is he who is known to the House in Mecca, the most frequented sanctuary. This is 'Ali, whose parent is the Prophet. This is the son of Fatima, if you do not know who he is. Whosoever recognizes his God knows also the primacy and superiority of this man, because the religion has reached the nations through his House.
+It is someone whose footsteps are known by every place, and it is he who is known to the *bayt*, the House, in Mecca, the most frequented sanctuary. This is 'Ali, whose parent is the Prophet. This is the son of Fatima, if you do not know who he is. Whosoever recognizes his God knows also the primacy and superiority of this man, because the religion has reached the nations through his House.
 
 Notice how the Imam reached the Stone. He did not need to push. The people made way for him. When you come to the corner, and the crush is fierce, remember that. Point from where you are. You do not need to fight anyone to give your hand to God.
 
@@ -96,13 +96,13 @@ Notice how the Imam reached the Stone. He did not need to push. The people made 
 
 Now we walk on from the Stone, towards the door.
 
-The stretch of wall between the Black Stone and the door is the place one clings to. In Arabic, the *Multazam*. In al-Kafi there is a report, graded good, that when Adam made his tawaf and came to this place, Jibril said to him: O Adam, confess your sins before your Lord at this place. And God revealed that whoever of Adam's children comes to this place, confesses his sins and returns as Adam returned, and asks for forgiveness, He will forgive.
+The stretch of wall between the Black Stone and the door is the place one clings to. In Arabic, the *Multazam*. In al-Kafi there is a report, graded good, that when Adam came to this place, Jibril said to him: O Adam, you must confess your sins before your Lord at this place. And God revealed to him: Whoever of your offspring will come to this place, confess his sins and return as you returned, then ask for forgiveness, I will forgive.
 
 And Imam al-Sadiq himself, in another report also graded good, would say to his people when he reached it: Leave me alone, so I can confess to my sins before my Lord at this place.
 
 An Imam of the Ahl al-Bayt, asking to be left alone, to confess. If he did that, we can.
 
-At the door itself, a du'a is commonly recited in each circuit. Its source is not named in the pilgrim books that print it, but its words are simple and beautiful. You begin with blessings on the Prophet and his family, and then you say: *Sa'iluka faqiruka miskinuka bibabika*. Your beggar, Your poor one, Your destitute one is at Your door. So bestow upon him Paradise in charity. O God, the House is Your House, the Sanctuary is Your Sanctuary, and the servant is Your servant.
+At the door itself, a du'a often recited in each circuit is this. Its words are simple and beautiful. You begin with blessings on the Prophet and his family, and then you say: *Sa'iluka faqiruka miskinuka bibabika*. Your beggar, Your poor one, Your destitute one is at Your door. So bestow upon him Paradise in charity. O Allah, the House is Your House, the Sanctuary is Your Sanctuary, and the servant is Your servant.
 
 A beggar at the door. That is the whole of it.
 
@@ -122,9 +122,9 @@ My devotions are weak. Halfway round the House, it is good to say that. Whatever
 
 Now we come along the back wall of the Ka'bah, the side opposite the door. And a little before the Yamani corner, there is a place on that wall called the place of seeking refuge. In Arabic, the *Mustajar*.
 
-In al-Kafi, Imam al-Sadiq says, in a report graded good: When you complete your tawaf and reach the backside of the Ka'bah, next to the Mustajar, a little before the Yamani corner, spread your hands over the wall of the House. Make your belly and your face touch the wall, and say: O Allah, the House is Your House, the servant is Your servant, and this is the place where one seeks protection with You against the hellfire.
+In al-Kafi, Imam al-Sadiq says, in a report graded good, close to sound: When you complete your tawaf and reach the backside of the Ka'bah, it is next to the Mustajar, a little before the Yamani corner, spread your hands over the House wall. You should make your belly and face touch the wall of the House and say: O Allah, the House is Your House, the servant is Your servant, and this is the place where one seeks protection with You against the hellfire.
 
-Sayyid Sistani's list puts this in the last circuit. It tells you then to confess your sins, and it adds that there is no believer who confesses to his Lord in this place without God forgiving him, God willing. And then you say: O Allah, comfort, success and health come from You. O Allah, my devotions are weak, so grant them strength, and forgive me the sins which are so apparent to You but concealed from Your creatures.
+Sayyid Sistani's list puts this in the last circuit. It tells you then to confess your sins, and it adds that there is no believer who confesses to his Lord in this place without God forgiving him, God willing. And then you say: O Allah, comfort, success and health come from You. O Allah, my devotions are weak and so grant them strength, and forgive me the sins which are so apparent to You but concealed from Your creatures.
 
 Today, in the crowd, very few people can reach that wall. And as we heard in the last track, stepping on the marble skirt at its foot spoils that stretch of your tawaf. So for most of us, the Mustajar is a place we pass, slowly, with the House on our left, saying the words from where we are. God hears them from there just as well. If you do find yourself near the wall, and you stop to face it, then carry on afterwards from exactly the spot where you stopped.
 
@@ -136,7 +136,7 @@ Sayyid Sistani's list gives a du'a here from Imam al-Rida, peace be upon him. On
 
 Health, and thankfulness for health. Many of us take the first and forget the second.
 
-Sayyid Sistani's list also says that it is recommended to hold on to each corner of the House in each circuit, and that after the Mustajar you kiss the Yamani corner and the corner of the Black Stone, and say: O Allah, grant me contentment in the sustenance You have provided me, and bestow Your blessings on it. In the crowd of today, the corners are hard to reach, and you are in ihram, near corners that may be perfumed. So let your hand rise towards the Yamani corner as you pass, and let your heart do the holding.
+Sayyid Sistani's list also says that it is recommended to hold on to each corner of the House in each circuit, and that after the Mustajar you kiss the Yamani corner and the corner of the Black Stone, and say: O Allah, grant me contentment in the sustenance You have provided me, and bestow Your blessings on it. In the crowd of today, the corners are hard to reach. So let your hand rise towards the Yamani corner as you pass, and let your heart do the holding.
 
 And then, between the Yamani corner and the Black Stone, the last stretch of each circuit, comes the most familiar du'a of the whole tawaf. It is from the Qur'an.
 
@@ -156,7 +156,7 @@ And then you are back at the Black Stone. You raise your hand. *Allahumma amanat
 
 There are two more things you may want for the walking itself, between the corners.
 
-Sayyid Sistani's list gives a short phrase to say during the tawaf. *Allahumma inni ilayka faqirun, wa inni kha'ifun mustajir*. In English: I am in need of Your mercy, fearful, and seeking Your refuge. Do not change my body or my name. It is short enough to repeat over and over as you walk.
+Sayyid Sistani's list gives a short phrase to say during the tawaf. *Allahumma inni ilayka faqirun, wa inni kha'ifun mustajir*. In English: I am in need for Your mercy, fearful, and seeking Your refuge. Do not change my body or my name. It is short enough to repeat over and over as you walk.
 
 His list also gives a longer du'a from Imam al-Sadiq, through his companion Mu'awiyah ibn 'Ammar. It begins: O Allah, I beseech You by Your name which makes possible motion in the darkness of water as it does on land. And it ends with a space for your own requests. So it is a frame for your own asking.
 

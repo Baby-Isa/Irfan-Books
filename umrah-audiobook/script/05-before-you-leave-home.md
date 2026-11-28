@@ -26,7 +26,7 @@ Why are you going? Ask yourself honestly, in a quiet moment. Not to frighten you
 
 Imam Khomeini, in his Forty Hadith, puts one sharp question to the pilgrim. "Why is it that you are eager to inform others about your pilgrimage by all possible means and about the number of times you undertook it?" It is a gentle warning against making a show of it. You will be asked about your trip, and it is fine to answer. But there is no need to announce it. Let this journey be, as far as you can, between you and your Lord.
 
-And make sure the money is clean. A book called the Spiritual Journey of the Mystics, by Mirza Javad Agha Malaki Tabrizi, uses a striking picture. Imagine someone who goes on pilgrimage to Makkah riding a stolen animal. The reward of that pilgrimage, it says, goes to the animal's owner. The exhaustion and the fatigue stay with the thief. If anything in your finances is doubtful, settle it before you go. Let the journey be paid for with lawful wealth.
+And make sure the money is clean. A book called the Spiritual Journey of the Mystics, by Mirza Javad Agha Maliki Tabrizi, uses a striking picture. Imagine someone who goes on pilgrimage to Makkah riding a stolen animal. The reward of that pilgrimage, it says, goes to the animal's owner. The exhaustion and the fatigue stay with the thief. If anything in your finances is doubtful, settle it before you go. Let the journey be paid for with lawful wealth.
 
 ---
 
@@ -130,7 +130,7 @@ And one recommended act for men to begin now. In Sayyid Sistani's list of recomm
 
 The seventh thing is the heat and your health. Even in winter, daytime temperatures in Makkah can go above thirty degrees. Medina is cooler, and its nights can be cold, so take a warm layer. Drink plenty of clean water. Take sun cream for the days you are out of ihram, and oral rehydration salts. Take good footwear for the days of walking, plasters for blisters, and whatever you need for coughs and colds, which spread quickly in the crowds.
 
-The eighth thing is your travel arrangements. Make sure your travel agent or tour operator is ATOL protected, pay by credit card where you can, and get everything in writing. Your group will give you the contact numbers you need. Before you go, check the British government's latest travel advice, and your insurance cover, with your group.
+The eighth thing is your travel arrangements. Make sure your travel agent or tour operator is ATOL protected, pay by credit card where you can, and get everything in writing. Your group will give you the contact numbers you need. Before you go, check the Foreign Office's latest travel advice and your insurance cover with your group leader, who will be keeping an eye on that advice too.
 
 ---
 

@@ -42,7 +42,7 @@ Now, the space right behind the Maqam is part of the mataf itself, full of peopl
 
 And if you cannot pray close behind it? Here is Sayyid Sistani's fallback, and it matters. As an obligatory precaution, you do both of two things. You pray beside the Maqam, on one of its sides. And you also pray behind it, at a distance. If only one of the two is possible, do that one. If neither is possible, pray anywhere in the mosque, as close to the Maqam as you can.
 
-That sounds complicated. In practice it rarely is. Most of the time, you will find a place somewhere behind the Maqam, even if it is a long way back, and you pray there.
+That sounds complicated, but in practice it is simple. If you can find a place close behind the Maqam, pray there once, and you are done. If the crowd keeps you far back, then pray twice. Once beside the Maqam, if you can reach one of its sides. And once behind it, even a long way back. Your group's scholar will show you where people stand.
 
 Two small refinements, for those who want them. If the crowd right behind the Maqam is likely to ease in a few minutes, his office has said that waiting about ten minutes for a closer place is the more careful choice, though it is not required. And if you prayed far away, and later, before the time for your sa'y has passed, you find you can pray close behind the Maqam, it is better to repeat the prayer there. That too is only a recommended precaution.
 
@@ -110,11 +110,11 @@ Show us our rites. You are one of the answers to that prayer. You are doing the 
 
 And notice the first thing he said. Our Lord, accept it from us. A prophet, who had just built the House of God with his own hands, did not say, look what I have done. He said, please accept it. That is exactly what Sayyid Sistani's list tells you to do when you finish these two rak'ahs. Ask God to accept. In the very place where Abraham asked the same.
 
-Imam Khomeini, in his Forty Hadith, recalls Abraham's words in the Qur'an: I have turned my face to Him who originated the heavens and the earth. And he links it to the heart that has been emptied of its idols. Abraham cleared the idols from his people's temple. At his Station, we ask Him to clear them from our hearts.
+Imam Khomeini, in his Forty Hadith, recalls Abraham's words in the Qur'an: I have turned my face to Him who originated the heavens and the earth. And he links it to the heart that has been emptied of its idols. Abraham broke his people's idols. At his Station, we ask Him to clear them from our hearts.
 
 Sayyid Haydar Amuli, in Inner Secrets of the Path, calls these two rak'ahs a prayer of gratitude. He says the pilgrim prays two cycles in the station of Abraham, in gratitude for his arrival at the Beloved and at his goal.
 
-And the tradition of al-Shibli asks two questions here. When you stood at the Maqam Ibrahim, did you intend to stand for every act of obedience, and to turn your back on every act of disobedience? And when you prayed two rak'ahs there, did you intend to perform the prayer of Abraham, and to rub the nose of Satan in the dirt by your prayer?
+And the tradition of al-Shibli asks two questions here. When you stood at the Maqam Ibrahim, did you intend to stand for every act of obedience, and to turn your back on every act of disobedience? And when you performed two rak'ah prayers there, did you intend to perform the prayer of Ibrahim, and to rub the nose of Shaytan in the dirt by your prayer?
 
 To stand for every act of obedience. Abraham stood on this stone. His feet are still in it. Stand where you are, and decide what you will stand for when you go home.
 
@@ -134,7 +134,7 @@ Sayyid Sistani's list of recommended acts describes what to do. After the prayer
 
 *Allahumma ij'alhu 'ilman nafi'an, wa rizqan wasi'an, wa shifa'an min kulli da'in wa suqm.*
 
-O God, make it beneficial knowledge, abundant provision, and a cure for every illness and ailment.
+O Allah, make it beneficial knowledge, abundant provision, and a cure for every illness and ailment.
 
 Let me say it again, slowly.
 
@@ -144,7 +144,7 @@ Three gifts, asked of one cup of water. Knowledge that is useful. Provision that
 
 His list also says, among the courtesies of Makkah, that each time you drink Zamzam you may add: *Bismillah, wal-hamdu lillah*. By the Name of Allah, all praise is due to Allah, and I thank Allah.
 
-You are still in ihram at this point, and Sayyid Sistani's list recommends this all the same.
+You are still in ihram at this point. Even so, Sayyid Sistani's list recommends pouring a little water over your head here. What the ihram forbids a man is covering his head, and for everyone, plunging the whole head under water. A little water poured over it is neither.
 
 Then, his list says, go to the Black Stone, and from there to Safa.
 

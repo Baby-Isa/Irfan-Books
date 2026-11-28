@@ -110,7 +110,7 @@ That is not the voice of a man who thinks he is better than us. It is the voice 
 
 Then comes a long passage that echoes the prayer of the Prophet Jonah, in the belly of the fish. The Imam says, There is no god save You. All glory be to You. I have been of the wrongdoers. And then, again and again, the same opening, with a different ending each time. Of those seeking forgiveness. Of those professing Your Oneness. Of the fearful. Of those hoping for You. Of those beseeching You. Of those glorifying You.
 
-There is no god but You. Glory be to You. That is a line you can learn and keep.
+There is no god save You. All glory be to You. That is a line you can learn and keep.
 
 And there is a line written for the people standing round him on that plain. To You are we advancing with full conviction, and to Your Holy House are we betaking ourselves purposefully. So, please help us do our rituals perfectly, perfect for us our pilgrimage, pardon us, and grant us wellbeing.
 
@@ -164,11 +164,11 @@ So what can you take from this, as someone who came for Umrah, and will be at ho
 
 Here is a simple suggestion. Keep the ninth of Dhul-Hijjah, every year, for the rest of your life. Put it in your calendar now, before you leave Makkah.
 
-On that day, if you can, fast, unless it would make you too weak to pray. In the afternoon, the hours when the pilgrims are standing on that plain, set aside time. Make wudu. Sit facing the qiblah. And remember, as you face it, that you have seen what lies at the end of that direction. You have stood in front of the House. You know it now.
+On that day, if you can, fast, unless it would weaken you for the supplications. In the afternoon, the hours when the pilgrims are standing on that plain, set aside time. Make wudu. Sit facing the qiblah. And remember, as you face it, that you have seen what lies at the end of that direction. You have stood in front of the House. You know it now.
 
 Then read. Read the Du'a 'Arafah of Imam al-Husayn, slowly, in Arabic if you can, and in English if you need to. Do not hurry it. If you cannot read it all, read the second half. And if you have time, read the forty-seventh supplication of the Sahifa as well. It can be read with others, or alone at a kitchen table.
 
-And send your greeting to Imam al-Husayn that day. If you are ever able to be at his shrine on the Day of 'Arafah, the Mafatih says that visiting him then, for those who are not at 'Arafat, carries the reward of one thousand times of Hajj, one thousand times of 'Umrah, and even more. It is the same Imam, after all, whose words you will be reading.
+And send your greeting to Imam al-Husayn that day. If you are ever able to be at his shrine on the Day of 'Arafah, the Mafatih says that visiting him then, for those who are not at 'Arafat, carries the reward of one thousand times of Hajj, one thousand times of 'Umrah, and one thousand times of jihad, and even more. It is the same Imam, after all, whose words you will be reading.
 
 Every year, you will be standing at 'Arafat, from wherever you are. And every year, the words will mean a little more, because you will have lived another year of failing and trying and coming back.
 

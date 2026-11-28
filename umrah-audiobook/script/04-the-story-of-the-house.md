@@ -58,7 +58,7 @@ As we heard in the first track, Imam al-Sadiq describes Ibrahim sitting on a cor
 
 After Ibrahim and Isma'il, the House passed down through the generations.
 
-Imam al-Baqir, peace be upon him, in a report the scholars treat as reliable, says that the sons of Isma'il were the guardians of the House. They kept the pilgrimage for the people, and the affairs of their religion, handing the duty down from elder to elder. But then a long time passed. Their hearts hardened. They became corrupt. They still had the rites of the pilgrimage, and they still had the talbiyah. But they brought the worship of idols into their talbiyah, and into their pilgrimage.
+Imam al-Baqir, peace be upon him, in a report the scholars treat as reliable, says that the sons of Isma'il were the guardians of the House. They kept the pilgrimage for the people, and the affairs of their religion, handing the duty down from elder to elder. But then a long time passed. Their hearts hardened. They became corrupt. They still had the rites of the pilgrimage, and they still had the talbiyah. But they brought polytheism into their talbiyah, and into their pilgrimage.
 
 Another report in al-Kafi, which al-Majlisi grades as sound, tells how the guardianship changed hands. A tribe called Jurhum took control of the House, until they became rebellious in Makkah and violated its sanctity. Then another tribe, Khuza'ah, took it over. And they kept it until a man named Qusayy ibn Kilab came, drove Khuza'ah out of the sacred area, and took charge of the House.
 
@@ -126,7 +126,7 @@ And when she wanted to come out, she said, a voice called to her: "O Fatimah! Na
 
 ---
 
-This birth is held by every Shia source. It is not only ours. Some Sunni writers report it too. The historian al-Mas'udi, in his book The Meadows of Gold, records it, though he does not regard it as unique to Ali. The eighteenth-century scholar Shah Waliullah Dehlawi records it. And the Shafi'i scholar al-Kunji is cited as writing that the Commander of the Faithful, Ali ibn Abi Talib, was born in Makkah, inside the Sacred House of God. Others are listed too, among them al-Hakim al-Nisaburi.
+This birth is held by every Shia source. Shaykh al-Mufid records it too, in his Kitab al-Irshad. And it is not only ours. Some Sunni writers report it too. The historian al-Mas'udi, in his book The Meadows of Gold, records it, though he does not regard it as unique to Ali. The eighteenth-century scholar Shah Waliullah Dehlawi records it. And the Shafi'i scholar al-Kunji is cited as writing that the Commander of the Faithful, Ali ibn Abi Talib, was born in Makkah, inside the Sacred House of God. Shia scholars who have gathered these reports name other Sunni authors as well, among them al-Hakim al-Nisaburi.
 
 Where exactly did the wall open? The account in al-Amali says only: at its back. Today, pilgrims are shown a place on the back wall of the Ka'bah, near the Yemeni corner, the wall we called the back of the House in the last track. The walls have been rebuilt more than once since then, so we cannot be sure that any mark from that day survives. But the side of the House is the same. When you walk along that back wall in your tawaf, remember Fatimah bint Asad standing before the House, and asking. And remember that the House opened.
 
@@ -148,7 +148,7 @@ And Ali was with him. There is a report, in Musnad Ahmad and in Shia books such 
 
 On that day, the Prophet also spoke of the sanctity of Makkah. In a report in al-Kafi, he said: "Allah made Makkah sacred on the day He created the skies and earth and it remains sacred until the Hour of doom. It never was unsacred for anyone before me, it will never be unsacred for anyone after me, and it is not unsacred for me except for one hour during the day." One hour only, on the day of the conquest. Before it, and after it, the sanctuary stands.
 
-The Qur'an marks that moment in a short chapter, Surat al-Nasr: "When Allah's help comes with victory, and you see the people entering Allah's religion in throngs, celebrate the praise of your Lord, and plead to Him for forgiveness."
+A short chapter of the Qur'an, Surat al-Nasr, speaks of a moment like this one: "When Allah's help comes with victory, and you see the people entering Allah's religion in throngs, celebrate the praise of your Lord, and plead to Him for forgiveness."
 
 ---
 

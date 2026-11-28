@@ -46,7 +46,7 @@ And there is another short saying of his that I would like you to carry, especia
 
 Your journey has a second heart, and it is Medina.
 
-You will fly into Medina first, and spend some days there before you go to Makkah. In the Mafatih al-Jinan, Imam al-Sadiq is reported to have said: "If you go on hajj, you should seal it with visiting our tombs. To visit our tombs is the completion of the hajj." And Imam al-Baqir, in al-Kafi, says that people are commanded to come to these stones and go round them, and then to come to the Ahl al-Bayt, to tell them that they accept their authority, and to offer them their support.
+You will fly into Medina first, and spend some days there. Then you will enter ihram at Masjid al-Shajarah, and take the night coach to Makkah. And at the end of your stay in Makkah, you will fly home from Jeddah, on the coast. In the Mafatih al-Jinan, Imam al-Sadiq is reported to have said: "If you go on hajj, you should seal it with visiting our tombs. To visit our tombs is the completion of the hajj." And Imam al-Baqir, in al-Kafi, says that people are commanded to come to these stones and go round them, and then to come to the Ahl al-Bayt, to tell them that they accept their authority, and to offer them their support.
 
 There are also reports in al-Kafi that it is better to begin with Makkah and end with Medina. Their chains are weak, and it is a preference, not a rule. Either order is fine. Your group's schedule decides, and yours begins in the city of the Prophet. So you will go to the House of God having first greeted the one who taught us how to go to it.
 

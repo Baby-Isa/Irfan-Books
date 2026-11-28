@@ -18,9 +18,9 @@ The rulings for praying in the two Harams, whether to shorten or pray in full, h
 
 The first is the shape of the rows. Here they run in circles, ring inside ring, all of them facing the one House in the middle. As we heard in that track, Sayyid Sistani allows you to join the prayer in these circular rows, on the same conditions as anywhere else in the Haram. Stand in a ring round the Ka'bah once, at least. There is nothing else like it on earth.
 
-The second is about men and women. Normally, in Sayyid Sistani's rulings, a woman should stand a little behind a man when they pray near each other, as an obligatory precaution. But he rules that this does not apply in Makkah when it is crowded. In the crowd of the Haram, being a little ahead or a little behind is allowed. You do not need to worry about it here. This allowance is for Makkah. In Medina, the usual rule holds.
+The second is about men and women. Normally, in Sayyid Sistani's rulings, a woman should stand a little behind a man when they pray near each other, as an obligatory precaution. But he rules that this does not apply in Makkah when it is crowded. In the crowd of the Haram, being a little ahead or a little behind is allowed. You do not need to worry about it here. This allowance is given for Makkah. In Medina, keep to the usual rule.
 
-And the third is about how to spend your time between prayers. Sayyid Sistani's rulings answer a question many pilgrims ask: which is better in the Masjid al-Haram, prayer or tawaf? For someone who does not live in Makkah, he says, tawaf is better than prayer. You are a visitor. The House is in front of you. Go round it.
+And the third is about how to spend your time between prayers. Sayyid Sistani's rulings answer a question many pilgrims ask: which is better in the Masjid al-Haram, voluntary prayer or tawaf? For someone who does not live in Makkah, he says, tawaf is better than prayer. You are a visitor. The House is in front of you. Go round it.
 
 ---
 
@@ -62,15 +62,15 @@ Two things are worth remembering on the way.
 
 The first is the talbiyah. For an Umrah begun at the edge of the Haram, Sayyid Sistani's ruling is that, as a precaution, you stop the talbiyah when you come in sight of the houses of Makkah. Tan'im now lies within the spread of the city, so that moment can come quickly. If you are unsure when to stop, ask your group's scholar.
 
-The second is shade. You are back in ihram, and everything you heard in the track on living in ihram applies again. For a man, riding under a roof in daylight is forbidden, unless it truly cannot be avoided. So go out to Tan'im at night, or in the time between dawn and sunrise, when riding under a roof is allowed as long as it is not raining. And Sayyid Sistani's ruling is that, once you are back in Makkah and before your Umrah is finished, you should not ride a roofed bus or taxi to the Haram. That is an obligatory precaution. Walk if you can. Women and children are not affected by this. Ayatullah Khamenei's older manual allows roofed vehicles inside Makkah, though his newer edition is reported to be stricter, so those who follow him should check with the group.
+The second is shade. You are back in ihram, and everything you heard in the track on living in ihram applies again. For a man, riding under a roof in daylight is forbidden. If it truly cannot be avoided, it is allowed, but a sheep is owed as kaffarah. So go out to Tan'im at night, or in the time between dawn and sunrise, when riding under a roof is allowed as long as it is not raining. And Sayyid Sistani's ruling is that, once you are back in Makkah and before your Umrah is finished, you should not ride a roofed bus or taxi to the Haram. That is an obligatory precaution. Walk if you can. Women and children are not affected by this. Ayatullah Khamenei's older manual allows roofed vehicles inside Makkah, though his newer edition is reported to be stricter, so those who follow him should check with the group.
 
 ---
 
 How often can you do this?
 
-Here the month matters, and it means the lunar month, not thirty days. Sayyid Sistani's ruling is that you should not perform two Umrahs for yourself in the same lunar month. You may do one at the very end of one month, and another at the very start of the next. And if you do want a second one for yourself within the same month, you may do it only *raja'an*, in hope that it is wanted, without claiming that it certainly is. An Umrah belongs to the month in which you made its ihram.
+Here the month matters, and it means the lunar month, not thirty days. Sayyid Sistani's ruling is that you may not perform two Umrahs for yourself in the same lunar month. You may do one at the very end of one month, and another at the very start of the next. And if you do want a second one for yourself within the same month, you may do it only *raja'an*, in hope that it is wanted, without claiming that it certainly is. An Umrah belongs to the month in which you made its ihram.
 
-But the limit is on doing two for the same person. If one Umrah is for you and the other is for someone else, there is no problem. Ayatullah Khamenei's ruling is similar: as a precaution, one Umrah for yourself each month, and as many as you like on behalf of others.
+But the limit is on doing two for the same person. If one Umrah is for you and the other is for someone else, there is no problem. Ayatullah Khamenei's ruling is similar: as a precaution, one Umrah for yourself each month, while an Umrah on behalf of others is allowed.
 
 So the easiest way to use these days is this. Your first Umrah was your own. The second can be for someone else. A parent, a grandparent, a teacher, someone who has died. Sayyid Sistani's rulings allow it for the living and the dead, and a man may perform it for a woman, and a woman for a man. When you do it for someone else, the tawaf al-nisa' is done on their behalf too.
 
@@ -82,9 +82,9 @@ One more practical point, because groups often drive out of the Haram on a ziyar
 
 Now, the Hijr Isma'il.
 
-You have walked round it on every circuit, outside its low curved wall. As we heard in the earlier tracks, our tradition holds that Hajar lies there, and prophets with her. At the time of writing, the authorities have announced set hours when pilgrims may go inside the Hijr. Women may enter in the early morning, from six until nine. Men may enter late at night, from ten until one. Those times were announced in the summer of 2026, and it is not clear whether a permit is needed. So check with your group leader before you go.
+You have walked round it on every circuit, outside its low curved wall. As we heard in the earlier tracks, our tradition holds that Hajar lies there, and prophets with her. At the time of writing, the authorities have announced set hours when pilgrims may go inside the Hijr. Women may enter in the early morning, from six until nine. Men may enter late at night, from ten until one. Those times were announced in the summer of 2026. They change, and it is not clear whether a permit is needed. So check with your group leader before you go.
 
-If you do get inside, you are in the place where Hajar was laid to rest. There is a ziyarah that pilgrims recite there. It begins with Isma'il. Peace be upon our master, Ishmael, the slain for Allah, and son of Abraham, the Friend of Allah. And near the end it turns to her. Peace be upon you and upon your mother, the pure and steadfast, namely Hagar. It is not traced back to the Imams, so take it as a greeting of love, not as a text from them.
+If you do get inside, you are in the place where Hajar was laid to rest. There is a ziyarah that pilgrims recite there. It begins with Isma'il. Peace be upon our master, Ishmael, the slain for Allah, and son of Abraham, the Friend of Allah. And near the end it turns to her. Peace be upon you and upon your mother, the pure and steadfast, namely Hagar. No source back to the Imams is given for it, so take it as a greeting of love, not as a text from them.
 
 ---
 
@@ -110,7 +110,7 @@ As for the guards, they are there to keep huge crowds moving safely. Most of wha
 
 ---
 
-Now the courtesies of Makkah, as Sayyid Sistani's manual gives them. We have already heard some: drinking Zamzam, looking at the Ka'bah, the tawafs. The list begins with these. Remembrance of Allah a great deal, and the recitation of the Holy Qur'an. And it adds the recitation of the entire Holy Qur'an.
+Now the courtesies of Makkah, as Sayyid Sistani's manual gives them. We have already heard some: drinking Zamzam, looking at the Ka'bah, the tawafs. The list also includes these. Remembrance of Allah a great deal, and the recitation of the Holy Qur'an. And it adds the recitation of the entire Holy Qur'an.
 
 That is a beautiful thing to attempt. If you have a week, divide the Qur'an by the days, and read your share each day in the Haram, facing the House. Even if you do not finish it, you will have read a part of God's book in the city where it was first heard.
 
@@ -138,7 +138,7 @@ So give each day a small shape. One prayer in the Haram that you arrive early fo
 
 To carry with you.
 
-When you sit in the Haram between prayers, remember Sayyid Sistani's answer: for a visitor, tawaf is better than prayer. You are a visitor. Get up and go round, as many times as you can. That is your number.
+When you sit in the Haram between prayers, remember Sayyid Sistani's answer: for a visitor, tawaf is better than voluntary prayer. You are a visitor. Get up and go round, as many times as you can. That is your number.
 
 And when you drink Zamzam, or look up at the House, or step aside for someone in the crowd, let each be an act of remembrance. When you finish your rites, remember Allah.
 

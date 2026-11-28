@@ -10,7 +10,7 @@ The first fixed point is the sea.
 
 Along the western edge of Arabia runs the Red Sea, long and narrow. Keep it on your left-hand side as you picture the map, with north at the top. Everything on this journey happens not far inland from that sea.
 
-Beside the water there is a low coastal plain. Its old name is the Tihamah. Then, moving inland, the land rises into a band of dark mountains, volcanic rock and granite. Around Makkah this band of mountains is about two hundred kilometres wide. Beyond it, further east, lies the high plateau of the Najd.
+Beside the water there is a low coastal plain. Its old name is the Tihamah. Then, moving inland, the land rises into a band of dark mountains, volcanic rock and granite. Around Makkah this band of mountains is about two hundred kilometres wide. Beyond it, further east, lies the Najd.
 
 This whole western strip of Arabia, the coast and the mountains, is called the Hijaz. The name comes from an Arabic verb meaning "to separate". It was given that name because it separates the Najd in the east from the Tihamah in the west. The Hijaz holds the cities of Makkah, Medina and Jeddah, and also Ta'if, Yanbu and others.
 
@@ -20,7 +20,7 @@ So, the first layer. The sea on the left. A strip of coast. A wall of dark mount
 
 The second fixed point is Medina, where you land.
 
-Medina sits in the north of our map, inland, up on the plateau, at about six hundred and twenty metres above the sea. It is where three valleys meet, and so, in the middle of a dry and mountainous land, there are wide green areas, with palms. Around the city there are fields of black volcanic rock. Imam al-Sadiq, peace be upon him, is reported in al-Kafi to have said that the sacred area of the Messenger of God is the area between the two lava fields of Medina.
+Medina sits in the north of our map, inland, on high ground, at about six hundred and twenty metres above the sea. It is where three valleys meet, and so, in the middle of a dry and mountainous land, there are wide green areas, with palms. Around the city there are fields of black volcanic rock. Imam al-Sadiq, peace be upon him, is reported in al-Kafi to have said that the sacred area of the Messenger of God is the area between the two lava fields of Medina.
 
 Its old name was Yathrib. It is also called Taybah, the Pure, and *al-Madinah al-Munawwarah*, the Illuminated City. In winter, Medina is cooler than you might expect. The nights can fall to around eight degrees. Bring a warm layer.
 
@@ -44,7 +44,7 @@ From Medina, travel south, about four hundred and fifty kilometres. By the railw
 
 Makkah lies in a narrow valley, about two hundred and seventy-seven metres above the sea, with mountains all round it. The centre of the city lies in a corridor between those mountains, and in the middle of that corridor is the Sacred Mosque, with the Ka'bah at its heart. The next track will take us into that valley, and into the mosque, step by step.
 
-Measured from Masjid al-Shajarah, Makkah is about four hundred and twenty-four kilometres away. Keep that number in mind. It means that the miqat you will use is the furthest of all the miqats from Makkah. The pilgrim who sets out from Medina carries the ihram further than any other.
+Measured from Masjid al-Shajarah, Makkah is about four hundred and twenty-four kilometres away. Keep that number in mind. It means that the miqat you will use is the furthest of all the miqats from Makkah. Of all the pilgrims who begin at a miqat, the one who sets out from Medina carries the ihram furthest.
 
 So now we have a long line running north to south. Medina at the top. Masjid al-Shajarah just below it. Then a long journey south. Then Makkah.
 
@@ -86,13 +86,13 @@ To the north-west, at about eleven o'clock, much closer to Makkah, is al-Juhfah,
 
 To the north-east, at about one o'clock, is al-Aqiq, on the road from Iraq and the Najd. Its last part is called Dhat Irq, about a hundred and ten kilometres from Makkah. In the Shia account, the Prophet himself set al-Aqiq. And Shia memory holds Dhat Irq dear because Imam al-Husayn, peace be upon him, stopped there for a while to rest on his journey to Kufa.
 
-Further round to the east, on the road up towards Ta'if, is Qarn al-Manazil, the closest of the five, about eighty-two kilometres away.
+Also to the north-east, a little further round, on the road up towards Ta'if, is Qarn al-Manazil, the closest of the five, about eighty-two kilometres away.
 
 And to the south, at six o'clock, about a hundred kilometres away, is Yalamlam, a mountain, the miqat for the people of Yemen.
 
-So picture the ring. A clock face round Makkah. Twelve o'clock, far out: Masjid al-Shajarah. Eleven: Juhfah. One: al-Aqiq. Two or three, on the Ta'if road: Qarn al-Manazil. Six: Yalamlam. Whichever way the pilgrim comes, he meets one of these gates, or a point level with one of them.
+So picture the ring. A clock face round Makkah. Twelve o'clock, far out: Masjid al-Shajarah. Eleven: Juhfah. One: al-Aqiq. About two, on the Ta'if road: Qarn al-Manazil. Six: Yalamlam. Whichever way the pilgrim comes, he meets one of these gates, or a point level with one of them.
 
-Sayyid Sistani's manual adds a ruling for your gate in particular. As an obligatory precaution, the ihram at Dhul-Hulayfah must be made inside the mosque itself, Masjid al-Shajarah, and making it outside the mosque is not enough. There is an exception for a woman in her period, and the track on the miqat will explain it. Sayyid Sistani has also said that any part of the enlarged mosque, including the new sections, is not unlikely to be valid.
+Sayyid Sistani's manual adds a ruling for your gate in particular. As an obligatory precaution, the ihram at Dhul-Hulayfah must be made inside the mosque itself, Masjid al-Shajarah, and making it outside the mosque is not enough. There is an exception for a woman in her period, and the track on the miqat will explain it. Sayyid Sistani's view is also that ihram anywhere in the enlarged mosque, including its new sections, is valid.
 
 ---
 
@@ -138,7 +138,7 @@ And when Imam Musa al-Kazim, peace be upon him, was asked about praying in that 
 
 The Mafatih al-Jinan calls the eighteenth of Dhul-Hijjah, the Eid of Ghadir, the greatest feast day of God.
 
-What is at the site today, we do not know for certain. Our sources could not confirm that anything remains of the mosque, or that pilgrims can visit. So do not expect to stop there. But somewhere on that long night road between the two cities, you will be crossing the land on which this happened. Think of it then. Think of a crowd gathered by a salty pool, the Prophet's words, and a religion made complete.
+What stands at the site today is uncertain. It is not known that anything remains of the mosque, or that pilgrims can visit. So do not expect to stop there. But on your night journey between the two cities, you will be travelling between the same two places as the Prophet's caravan on its way home. Think of it then. Think of a crowd gathered by a salty pool, the Prophet's words, and a religion made complete.
 
 ---
 
@@ -178,8 +178,8 @@ And to the east of Makkah, along one valley, Mina, Muzdalifah and Arafat.
 
 To carry with you.
 
-When the plane comes down towards Medina, look out of the window at the dark mountains, and remember the five gates the Prophet set round his Lord's House. You will pass through the furthest of them, the one he used himself, and carry your ihram further than any other pilgrim. Let that be an honour, not a weight.
+When the plane comes down towards Medina, look out of the window at the dark mountains, and remember the five gates the Prophet set round his Lord's House. You will pass through the furthest of them, the one he used himself, and carry your ihram further than from any other miqat. Let that be an honour, not a weight.
 
-And on the night coach south, somewhere in the dark, you will be crossing the land of Ghadir. Say a quiet salawat then. *Allahumma salli ala Muhammadin wa Ali Muhammad*.
+And on the night coach south, travelling between the two cities as the Prophet's caravan once did, remember Ghadir. Say a quiet salawat then. *Allahumma salli ala Muhammadin wa Ali Muhammad*.
 
 In the next track, we come down into the valley of Makkah, and walk into the Sacred Mosque.

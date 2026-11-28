@@ -108,7 +108,7 @@ Now the cemetery. Jannat al-Mu'alla, just north of the mosque.
 
 Here lie members of the Prophet's own family, among them the two who stood by him through the hardest years. Khadijah, his wife. Abu Talib, his uncle, the father of Imam 'Ali. 'Abd al-Muttalib, his grandfather. 'Abd Manaf, an ancestor further back. And al-Qasim, the first-born son of the Prophet and Khadijah.
 
-Once, the graves here had domes over them. A traveller named Evliya Çelebi once described seventy-five domed tombs. In 1925 and 1926 they were removed, in the same years as the domes of al-Baqi' in Medina, which we heard about in that track. Photographs survive of Khadijah's tomb as it was before. Today the graves are open to the sky, and unmarked.
+Once, the graves here had domes over them. A traveller named Evliya Çelebi described seventy-five domed tombs. In 1925 and 1926 they were removed, in the same years as the domes of al-Baqi' in Medina, which we heard about in that track. Photographs survive of Khadijah's tomb as it was before. Today the graves are open to the sky, and unmarked.
 
 At the time of writing, the current rules for visiting are not clear. It is reported that the cemetery is often closed, or can only be seen from outside. Whether women may enter is a matter for your group's guide. If you can only stand at the wall, stand at the wall, and greet them from there.
 
@@ -130,7 +130,7 @@ And Abu Talib.
 
 He was the Prophet's uncle and guardian, and the chief of Banu Hashim. For years he stood between his nephew and the leaders of Quraysh. He is recorded as saying to the Prophet, Go, nephew, and say what you like. By God, I will never hand you over for any reason.
 
-He did not hand him over. He went into the valley with him instead. And when he died, the protection died with him. The Prophet is quoted as saying, By God, Quraysh never harmed me so much as after the death of Abu Talib. Al-Kulayni records that when the Prophet had lost these two, Khadijah and Abu Talib, it became very difficult for him to live in Makkah. And a message came from God to leave the town of the unjust, because after Abu Talib there was no one left in Makkah to support him. The year they died is remembered as the Year of Sorrow.
+He did not hand him over. He went into the valley with him instead. And when he died, the protection died with him. The Prophet is quoted as saying, By God, Quraysh never harmed me so much as after the death of Abu Talib. Al-Kulayni records that when the Prophet had lost these two, Khadijah and Abu Talib, it became very difficult for him to live in Makkah. And a message came from God to leave the town of the unjust, because after Abu Talib there was no one left in Makkah to support him. That time of loss is remembered as the Year of Sorrow.
 
 Here our tradition and the majority of Sunni scholars part ways, and it is right to say so plainly and gently. Most Sunni scholars hold that Abu Talib did not accept Islam before he died. Our scholars hold that he was a devout believer, who concealed his faith in order to protect the Prophet. There are reports in our books that speak of this. In one, narrated in al-Kafi with a weak chain, Imam Musa al-Kazim says of him: He acknowledged the Holy Prophet and his divine message, and delivered him the items of will, and died on that day. In another, whose chain is incomplete, Gabriel tells the Prophet, I have prohibited the fire to harm the man whose lap provided you protection and guardianship. And he names him. Abu Talib.
 

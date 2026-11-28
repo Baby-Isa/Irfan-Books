@@ -22,7 +22,7 @@ The third is the difference between men and women. For a woman, it is taqsir onl
 
 Notice that this is particular to your Umrah. If you come back one day for Hajj, the Umrah that comes before the Hajj is different. There, shaving the head is not allowed, only cutting. So do not carry this ruling over to a Hajj without asking. For now, for this Umrah, a man may shave, and it is better.
 
-If you do shave, a practical word. If you know a barber's razor will cut your scalp, do not shave with it. Use a fine machine, or cut first and then shave. And if a little blood comes without your intending it, Sayyid Sistani's office has said there is nothing upon you.
+If you do shave, a practical word. If you know a barber's razor will cut your scalp, do not shave with it. Use a fine machine, or cut first and then shave. And if a little blood comes without your intending it, there is no need to worry. Asked about this at the shaving of the Hajj, Sayyid Sistani's office said there is nothing upon you.
 
 The fourth is who does the cutting. This is the one that catches people out, so listen carefully. Someone who is still in ihram may not cut your hair for you. Sayyid Sistani's office has said that it is not allowed, and it does not count. So the order is: first, you cut your own hair. Then, once you are out of ihram, you may cut your companion's.
 
@@ -48,7 +48,7 @@ So let us go back to the House, for the last time in this Umrah.
 
 Sayyid Sistani's ruling on the tawaf al-nisa' is clear. In an Umrah like yours, the Umrah that stands on its own, it is obligatory. In the Umrah that comes before a Hajj, it is not.
 
-His manual says that it is not one of the pillars of the rite. Leaving it, even deliberately, does not make the Umrah void. But the consequence is serious. As his manual puts it: Tawaf-un-Nisa is obligatory on both males and females. If a man fails to perform it, his wife becomes unlawful for him. If a woman fails to perform it, her man becomes unlawful for her.
+His manual says that it is not one of the pillars of the rite. Leaving it, even deliberately, does not make the Umrah void. But the consequence is serious. As his manual puts it: *Tawaf al-nisa'* is obligatory on both males and females. If a man fails to perform it, his wife becomes unlawful for him. If a woman fails to perform it, her man becomes unlawful for her.
 
 And it is obligatory on everyone. Sayyid Sistani's office was once asked whether it is required of elderly men and women who no longer hope for marriage. The answer was yes. It is obligatory on everyone. A child who was taken through the rites without it must do it once he or she reaches maturity. So a grandmother of eighty does it, and a husband of twenty-five does it, and a child grows up to do it.
 
@@ -68,7 +68,7 @@ His office has given this answer to someone who had already gone home without it
 
 If you are home, and you doubt whether you did it, you must go back and do it, or appoint a deputy if that is impossible or hard.
 
-For a woman whose period begins before she can do the tawaf al-nisa', and whose group cannot wait for her, Sayyid Sistani's ruling, as an obligatory precaution, is that she may leave with them and appoint a deputy to do it for her. If her period began after she had completed four circuits of it, she may leave the rest and appoint a deputy for the rest.
+For a woman whose period begins before she can do the tawaf al-nisa', and whose group cannot wait for her, Sayyid Sistani's ruling is that she may leave with them, and as an obligatory precaution she appoints a deputy to do it for her. If her period began after she had completed four circuits of it, she may leave the rest and appoint a deputy for the rest.
 
 And if you do a second Umrah later in your stay, then as a precaution each Umrah needs its own tawaf al-nisa'. We will come to that in the next part.
 
@@ -102,7 +102,7 @@ The Qur'an gives the cutting its own promise. You will surely enter the Sacred M
 
 And the last tawaf.
 
-The books of inner meaning that this series draws on say very little about the tawaf al-nisa' itself. But they do speak of the closing circuit of the House, the farewell tawaf, and what they say fits this last tawaf too. The Lantern says: Leave everything that is other than Him in the valedictory circumambulation.
+Little is said of the inner meaning of the tawaf al-nisa' itself. But the Lantern, and the tradition of al-Shibli, both speak of the closing circuit of the House, the farewell tawaf, and what they say fits this last tawaf too. The Lantern says: Leave everything that is other than Him in the valedictory circumambulation.
 
 And the tradition of al-Shibli, at the last tawaf of his pilgrimage, asks this. Did you intend to proceed from the mercy of Allah, the Exalted, and to return to His obedience, adhere to His love, perform His obligations, and get close to Allah?
 
@@ -128,7 +128,7 @@ Say what Abraham said, in this very place. Our Lord, accept it from us.
 
 And thank Him. For the money that brought you, for the health that carried you, for the people who travelled with you, for the scholar who answered your questions, for the family who let you go. For every step.
 
-Thanks is what this valley was made for. Remember the last words of Abraham's prayer, when he left his family here. Provide them with fruits, so that they may give thanks. So that they may give thanks. The whole of Makkah began with that request. You are one of its fruits, and gratitude is what you owe.
+Thanks is what this valley was made for. Remember the words of Abraham's prayer, when he left his family here. Provide them with fruits, so that they may give thanks. So that they may give thanks. The whole of Makkah began with that request. You are one of its fruits, and gratitude is what you owe.
 
 Sayyid Sistani's list for Safa holds words for exactly this. Allah is Great; He has granted us guidance. All praise is to Allah; He has showered us with bounties. Say them again now, on the floor of the mosque, with your Umrah behind you.
 

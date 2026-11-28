@@ -36,6 +36,8 @@ The third condition is the purity of your body and your clothes. Here the tawaf 
 
 The fourth is covering. As a precaution, you should be covered in the tawaf as you are covered in the prayer. For a woman, that means covering as she does for salah.
 
+And for men there is one more. A man must be circumcised. Sayyid Sistani's ruling is that the tawaf of an uncircumcised man does not count. For most Muslim men, this was settled long ago.
+
 And a word for women about the monthly period. A woman in her period cannot perform the tawaf, and cannot stay in the mosque. If her period begins during the tawaf, Sayyid Sistani's ruling is that she must stop and leave the mosque straight away. If she had not yet completed four circuits, that tawaf is void. If she had completed four, what she did is valid, and she completes the rest after her ghusl. We spoke about entering ihram in this state in track thirteen. If this is a worry for you, talk to your group's scholar before you travel, so that you have a plan.
 
 ---
@@ -82,7 +84,7 @@ On the floors as they are now, his office has answered three questions plainly. 
 
 There is one more thing to hold together with this. The two rak'ahs that follow the tawaf should come straight after it, and they should be prayed behind the Maqam Ibrahim. If you do your tawaf upstairs, getting down to the Maqam can take a long time. For the newer tawaf bridge, Sayyid Sistani's office has said that, as a precaution, if getting down to pray behind the Maqam would take more than ten minutes, you should do the tawaf on the ground floor instead. The rules for each level of that bridge are detailed, and your group's scholar will brief you on the spot.
 
-So the simple rule is this. If you can, do your obligatory tawaf on the ground floor. If you cannot, the first floor is allowed. The roof is not.
+So the simple rule is this. If you can, do your obligatory tawaf on the ground floor. If you cannot, the first floor is allowed. A higher floor counts only if you are sure it is lower than the top of the House, so ask your group's scholar before you use one. The roof is not allowed.
 
 Ayatullah Khamenei allows tawaf even on a floor level with the roof of the Ka'bah, though as a precaution he says to avoid it.
 
@@ -96,7 +98,7 @@ If the doubt comes after you have finished, or after you have moved on to someth
 
 If, at the end of a circuit at the Black Stone, you are sure you have done seven and wonder only whether you did an eighth, ignore it. The tawaf is valid.
 
-But if your doubt includes the possibility of fewer than seven, the tawaf is void. Was that my fourth or my fifth? Was it my sixth or my seventh? As a precaution, even that last doubt, six or seven, at the end of a circuit, spoils the tawaf. This is stricter than many people expect.
+But if your doubt includes the possibility of fewer than seven, the tawaf is void. Was that my fourth or my fifth? Was it my sixth or my seventh? As a precaution, even that last doubt, six or seven, at the end of a circuit, spoils the tawaf. This is stricter than many people expect. If it happens, you simply begin the tawaf again.
 
 Sayyid Sistani also says that a strong guess counts as a doubt, unless it rises to real assurance. And someone who doubts excessively, again and again, as some of us do, ignores his doubts, just as in the prayer. That is not carelessness. It is the cure.
 
@@ -112,7 +114,7 @@ And for a recommended tawaf, the ones you may do later in your days in Makkah, i
 
 Now interruptions.
 
-The one you will almost certainly meet is the call to prayer. When the *iqamah* is called, the people around you stop and stand in lines to pray. Sayyid Sistani's ruling is that you may stop your tawaf for the prayer, join the congregation, and then complete your tawaf from the very spot where you stopped. This holds in all cases. Starting again from the beginning, if you had not yet reached the fourth circuit, is only a recommended precaution. So when the iqamah comes, stand where you are, pray with everyone, and then carry on from that point. Notice where you are standing. Look at which part of the House is in front of you.
+The one you will almost certainly meet is the call to prayer. When the *iqamah* is called, the people around you stop and stand in lines to pray. Sayyid Sistani's ruling is that you may stop your tawaf for the prayer, join the congregation, and then complete your tawaf from the very spot where you stopped. This holds in all cases. Starting again from the beginning, if you stopped before the fourth circuit, is only a recommended precaution. So when the iqamah comes, stand where you are, pray with everyone, and then carry on from that point. Notice where you are standing. Look at which part of the House is in front of you.
 
 Ayatullah Khamenei's ruling is different here. For him you continue from where you stopped only if you have completed at least three and a half circuits. If you had done less, and the break was long, then as a precaution you start again.
 
@@ -126,7 +128,7 @@ Now some practical things for the crowd.
 
 Talking during the tawaf. Sayyid Sistani's manual does not forbid it. But his manual fills the tawaf with du'as and remembrance. So speak only if you need to, and let the rest of the time be for God.
 
-The Black Stone. Many pilgrims long to kiss it. In the crowd, that is rarely possible, and pushing to reach it can hurt people. The recommended way, in Sayyid Sistani's list of du'as, is to kiss it if you can, to touch it with your hand if you cannot kiss it, and if even that is not possible, simply to point to it. Most of us will point. That is enough. And a practical warning. The Black Stone and the Yamani corner are often perfumed by the custodians of the mosque. In ihram, you must keep away from perfume. Do not touch them while you are still in ihram.
+The Black Stone. Many pilgrims long to kiss it. In the crowd, that is rarely possible, and pushing to reach it can hurt people. The recommended way, in Sayyid Sistani's manual, is to kiss it if you can, to touch it with your hand if you cannot kiss it, and if even that is not possible, simply to point to it. Most of us will point. That is enough. And a practical note. The Black Stone and the Yamani corner are often perfumed by the custodians of the mosque. Sayyid Sistani's rules on perfume in ihram make an exception for the perfume of the Ka'bah itself. If you are unsure whether that covers what you meet on the corners, ask your group's scholar. And in the crowd, pointing is enough.
 
 Umbrellas. In the daytime, some pilgrims around you may hold umbrellas. If you are a man in ihram, Sayyid Sistani's office has said that you should move your head out of their shade where you can.
 

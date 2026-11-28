@@ -2,7 +2,7 @@
 
 You came for Umrah, the lesser pilgrimage. But every year, in the month of Dhul-Hijjah, this same valley fills with the greater one. Vast crowds in white leave Makkah together and go out, east, into the hills. For six days, from the eighth to the thirteenth, they move from place to place, standing, sleeping on the ground, throwing stones, offering sacrifice. Then they come back to the House.
 
-This track is for someone who is not doing Hajj this time. It is not a manual. When the day comes for your own Hajj, your group's scholar will take you through the rulings properly. What you need now is a picture. Where the places are. What happens on each day. What each station means. And two moments of history: the Prophet's own Hajj, the Farewell Pilgrimage, and the year Imam al-Husayn, peace be upon him, left Makkah on the very day the Hajj began.
+This track is for someone who is not doing Hajj this time. It is not a manual. When the day comes for your own Hajj, your group's scholar will take you through the rulings properly. What you need now is a picture. Where the places are. What happens on each day. What each station means. And two moments of history: the Prophet's own Hajj, the Farewell Pilgrimage, and the year Imam al-Husayn, peace be upon him, left Makkah just as the Hajj began.
 
 If your group drives you out to Mina, Muzdalifah and 'Arafat on a ziyarah tour, listen to this before you go. You will be driving through empty valleys. This is what fills them.
 
@@ -58,7 +58,7 @@ The same report says that Imam 'Ali came from Yemen to join him, and said, I mad
 
 At Mina, on the Day of Sacrifice, the Prophet spoke to the crowd. This sermon is narrated in al-Bukhari, from Ibn 'Abbas. I will give it as it is narrated.
 
-O people! Tell me, what is the day today? The people replied, It is the sacred day. He asked again, What town is this? They replied, It is the sacred town. He asked, Which month is this? They replied, It is the sacred month. He said, No doubt! Your blood, your properties, and your honour are sacred to one another, like the sanctity of this day of yours, in this sacred town of yours, in this month of yours.
+O people! Tell me, what is the day today? The people replied, It is the forbidden, sacred day. He asked again, What town is this? They replied, It is the forbidden, sacred town. He asked, Which month is this? They replied, It is the forbidden, sacred month. He said, No doubt! Your blood, your properties, and your honour are sacred to one another, like the sanctity of this day of yours, in this sacred town of yours, in this month of yours.
 
 He repeated it again and again. Then he raised his head and said, O Allah! Haven't I conveyed Your message to them? Another version adds, So it is incumbent upon those who are present to convey it to those who are absent.
 
@@ -74,7 +74,7 @@ The eighth of Dhul-Hijjah is called *Tarwiyah*. There is a report in al-Kafi abo
 
 On this day the pilgrim, already in Makkah, puts on ihram again, this time for the Hajj. Sayyid Sistani's ruling is that the best place for it is the Holy Mosque, and the best time is noon on the eighth. The elderly and the sick may enter ihram up to three days earlier. Then the talbiyah again. *Labbayk, Allahumma labbayk*.
 
-And the crowds go out. In that same report about Ibrahim, Jibril took him to Mina, where he spent the night, and the next morning on to 'Arafat. That is the road the pilgrims follow today.
+And the crowds go out. In that same report, Ibrahim then went to Mina, where he spent the night, and the next morning he went on to 'Arafat. That is the road the pilgrims follow today.
 
 ---
 
@@ -144,9 +144,9 @@ Sayyid Haydar Amuli, in Inner Secrets of the Path, takes us a level deeper. We m
 
 When the pilgrim puts on ihram again for the Hajj, Amuli says, he takes on another ihram from the presence of the intellect. Every ihram strips off something more.
 
-At the Mash'ar, the place of the rites, the pilgrim stands, he says, in the proximity of his own feelings and sensations, to gaze upon the state of each one of them, and to bring each under the authority of its Creator and its Lord. A night under the sky, taking stock of everything you feel and want.
+At the Mash'ar, the place of the rites, the pilgrim stands, he says, in the proximity of his own feelings and sensations, to gaze upon the state of each one of them, and to cause each to be brought under the authority of its Creator and its Lord. A night under the sky, taking stock of everything you feel and want.
 
-Then he returns to Mina, which Amuli calls the realm of the breast and the heart, in order to throw the stones of his own blameworthy and base qualities at the three jamrat. And at the sacrifice, he continues towards the removal of the veils of the sacrifice of his self, such that no name or trace remains of his self.
+Then he returns to Mina, which Amuli calls the realm of the breast and the heart, in order to throw the stones of his own blameworthy and base qualities of behaviour at the three jamrat. And at the sacrifice, he continues towards the removal of the veils of the sacrifice of his self once more, such that no name or trace remains of his self.
 
 And the last days, the days of Tashriq, Amuli calls the different days of divine unity. The pilgrim does not leave Mina at once. He stays, and remembers.
 
@@ -184,7 +184,7 @@ Kamil al-Ziyarat, the book of Ibn Qulawayh, has a report from Imam al-Baqir that
 
 Think about what that means, on the map you now have in your head.
 
-On the eighth of Dhul-Hijjah, the day of Tarwiyah, the pilgrims put on ihram and go out east, towards Mina and 'Arafat. And on that same day, the grandson of the Prophet, whose grandfather had taught the people this Hajj, turned the other way. He finished an Umrah, the same rite you have just done, and went out of the city towards Iraq. Towards Karbala.
+On the eighth of Dhul-Hijjah, the day of Tarwiyah, the pilgrims put on ihram and go out east, towards Mina and 'Arafat. And on that day, or by the other report the day before, the grandson of the Prophet, whose grandfather had taught the people this Hajj, turned the other way. He finished an Umrah, the same rite you have just done, and went out of the city towards Iraq. Towards Karbala.
 
 Our tradition understands that he left so that the sanctity of the House would not be broken by his blood. He would not let the Haram be the place where he was taken. He preferred the bank of the Euphrates. And so the Hajj that year went on without him, while he travelled the road that ended at Karbala.
 
@@ -198,6 +198,6 @@ To carry with you.
 
 If your group drives you out through Mina and 'Arafat, look at the empty tents and the bare hill, and remember the Prophet's words at Marwah. It is forever. The road is there, waiting for you, and for everyone who comes after.
 
-And remember the Umrah you have just made. It is the rite Imam al-Husayn made, on the day he left. When you performed your tawaf and your sa'y, you were walking where he walked, on his last day in Makkah.
+And remember the Umrah you have just made. It is the rite Imam al-Husayn made, as he left. When you performed your tawaf and your sa'y, you were walking where he walked, on his last day in Makkah.
 
 In the next track, we go back out to 'Arafat, and stand there for the whole of an afternoon.

@@ -38,7 +38,7 @@ Then He will not neglect us. Hold on to those words. A mother, in a barren valle
 
 The water they had with them ran out.
 
-Imam al-Sadiq continues the story. When the water was used up, and the child became thirsty, she moved, and climbed up onto Safa, and called aloud: Is there anyone in the wilderness to provide relief?
+Imam al-Sadiq continues the story. When water depleted and the child became thirsty, she moved and climbed on Safa, and called aloud: Is there anyone in the wilderness to provide relief?
 
 Is there anyone. Think of her voice going out over the empty valley. Nobody answers.
 
@@ -62,7 +62,7 @@ The first report says: she returned to her child and found him kicking his heels
 
 A thirsty baby, kicking his heels, and from under his heels, water.
 
-And the first report adds a small, tender detail. She gathered the water together, and it collected. And the Imam says: had she left it alone, it would have flowed.
+And the first report adds a small, tender detail. She gathered the water together, and it collected. And the Imam says: had she left it alone, it would flow.
 
 So the well of Zamzam, that you drank from a few minutes ago, is a mother's cupped hands around a trickle of water, holding it for her son.
 
@@ -92,7 +92,7 @@ Now, what you do. Let me give you Sayyid Sistani's rulings for the sa'y, in orde
 
 The first thing to know is what you do not need. The sa'y does not need wudu. It does not need ritual purity. It does not even, strictly, need the covering of the prayer, though of course you remain decently covered. Being in a state of purity is better, but it is not required. This means that a woman whose period begins after her tawaf and its two rak'ahs may still go on and do her sa'y. If that happens, ask your group's scholar about the route to the Mas'a, because a woman in her period must not cut through the mosque to reach it.
 
-The second is the order. The sa'y comes after the tawaf and its prayer. If you are exhausted, or the heat is fierce, Sayyid Sistani allows you to rest and delay the sa'y until the night. But by choice, it should not be left to the next day.
+The second is the order. The sa'y comes after the tawaf and its prayer. If you are exhausted, or the heat is fierce, Sayyid Sistani allows you to rest and delay the sa'y until the night. But by choice, it is not permissible to leave it to the next day.
 
 The third is where you start. You start at Safa. If you start at Marwa, even by mistake, you begin again from Safa.
 
@@ -112,7 +112,7 @@ Now the floors. This is one of the most important rulings in this whole series f
 
 Sayyid Sistani's ruling is that sa'y on the upper floor of the Mas'a does not count. His reason is simple. The sa'y must be between the two hills. The upper floor lies above the hills, not between them. And on this point, his office has said, there is no room to turn to another scholar.
 
-The floors that count are the ground floor and the basement. His office's published answers name only these two as valid, and do not say that the first floor is accepted. So treat the levels above the ground as not accepted, unless Sistani's representative with your group tells you otherwise.
+The floors that his office names as valid are the ground floor and the basement. So treat every level above the ground floor as not accepted, unless Sayyid Sistani's representative with your group tells you otherwise.
 
 So, as a rule, do your sa'y on the ground floor. If the guards send your group upstairs, do not just go along with it. Stop, and ask your group's scholar.
 
@@ -138,7 +138,7 @@ Now, the green lights.
 
 Partway along the gallery, between two markers, men are recommended to quicken their pace. In Arabic it is called *harwalah*, a light running. The older books call the markers two minarets, or two signs. Today, at the time of writing, the stretch is marked with green lights overhead.
 
-In al-Kafi, Imam al-Sadiq describes it. Walk towards Marwa in a calm and dignified manner up to the sign. Then walk faster. Then walk until you reach the other sign. And he said that the hastening is for men only. Women walk at their own pace the whole way.
+In al-Kafi, Imam al-Sadiq describes it, and I will put it simply. You walk towards Marwa in a calm and dignified manner up to the sign. Then you walk faster. Then you walk until you reach the other sign. And he said that the hastening is for men only. Women walk at their own pace the whole way.
 
 It is recommended, not obligatory. If you are unwell, or elderly, or pushing a child, walk. If you miss it on a length, there is nothing to make up.
 
@@ -164,9 +164,9 @@ Abraham left his wife and son in the care of the Lord of the House. Jibril told 
 
 And his list adds one small encouragement. It is reported from Imam al-Sadiq that whoever wishes for an increase in his wealth should stay longer on Safa.
 
-On Marwa, you repeat what you did on Safa, as much as you can. The common pilgrim books add a du'a for Marwa too, again without naming its source. It begins *Allahumma ya man amara bil-'afw*. O God, You who commanded forgiveness, You who love forgiveness, O Lord of forgiveness: forgiveness, forgiveness, forgiveness.
+On Marwa, you repeat what you did on Safa, as much as you can. A du'a often recited on Marwa begins *Allahumma ya man amara bil-'afw*. O Allah, You who commanded forgiveness, You who love forgiveness. And it ends: O Lord of forgiveness, forgiveness, forgiveness.
 
-And for the walking in between, the common pilgrim books give a short du'a, though they do not name its source. *Allahumma inni as'aluka husnaz-zanni bika 'ala kulli hal*. O God, I ask You for good expectations of You in all circumstances, and for sincerity of intention in relying upon You.
+And for the walking in between, a short du'a often recited is this. *Allahumma inni as'aluka husnaz-zanni bika 'ala kulli hal*. O Allah, I ask You for good expectations in You in all circumstances, and for sincerity of intention in relying upon You.
 
 Good expectations of God, in every circumstance. That is Hajar's du'a, even if she never said it in these words. Then He will not neglect us.
 
@@ -176,7 +176,7 @@ Sayyid Sistani's list says that the sa'y should be performed in earnestness, wee
 
 There is one more scene on Safa that belongs to us.
 
-Imam Khomeini, in his Forty Hadith, reports from al-Kafi that the Prophet, peace be upon him and his family, once stood on the rock of Safa and called out to his own clan. O children of Hashim, O children of 'Abd al-Muttalib, I am the Apostle of Allah sent to you, and I have loving concern for you. My works belong to me, and the works of each of you belong to him. Do not say that Muhammad is our kinsman, and soon we will be let in wherever he enters. No, by God, O sons of 'Abd al-Muttalib. My friends, from amongst you and the others, are none except the pious.
+Imam Khomeini, in his Forty Hadith, reports from al-Kafi that the Prophet, peace be upon him and his family, once stood on the rock of Safa and called out to his own clan. O descendants of Hashim, O children of 'Abd al-Muttalib, I am the Apostle of Allah sent to you, and I have loving concern for you. Verily, my works belong to me, and the works of each of you belong to him. Do not say that Muhammad is our kinsman, and soon we will be let in wherever he enters. No, by God, O sons of 'Abd al-Muttalib. My friends, from amongst you and the others, are none except the pious.
 
 From this very hill. Your family will not carry you, he says. Your name will not carry you. Only what you do. Hajar had no tribe in this valley, and no family but a baby. And God made her running a rite for all of us.
 
@@ -194,7 +194,7 @@ Freeing yourself of your assumptions of strength and power. Hajar had no strengt
 
 Sayyid Haydar Amuli, in Inner Secrets of the Path, says that the pilgrim runs between Safa and Marwah, that is, he travels between the world of the outer and that of the inner, in order to witness his Beloved in them both. Elsewhere he calls it running between the Safa of the heart and the Marwah of the self. Back and forth, between what is inside you and what is outside, looking for Him in both.
 
-And the tradition of al-Shibli, that we have met before, asks only one thing at the sa'y. Did you intend that you were between hope and fear?
+And the tradition of al-Shibli, that we have met before, asks one more thing here, at Safa and Marwa. Did you intend that you were between hope and fear?
 
 Between hope and fear. That is the sa'y. Hope, as you walk towards one hill. Fear, as you reach it and nobody is there. Hope again, as you turn back. That was Hajar's walk, seven times over. Fear for her son. Hope in her Lord. And she never let the fear win.
 
