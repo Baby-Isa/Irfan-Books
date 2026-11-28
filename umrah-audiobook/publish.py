@@ -7,7 +7,7 @@ Build the podcast site for the rendered tracks, and optionally publish it.
 AUDIO_DIR holds the NN-*.mp3 files made by build_audio.py. SITE_DIR gets:
 
     audio/NN-*.mp3                      one episode per track
-    audio/labbayk-an-umrah-companion.mp3 every track in one file, to download
+    audio/labbayk-part-N.mp3            each Part in one file, to download
     feed.xml                            podcast RSS feed (serial, in order)
     index.html                          a plain page with download links
     labbayk-an-umrah-companion.epub     the scripts as an ebook
@@ -48,7 +48,16 @@ LANGUAGE = "en-gb"
 SUBDIR = "umrah"  # published under gh-pages/umrah/, beside the prayer series at the root
 PAGES_ROOT = os.environ.get("PAGES_BASE_URL", "https://baby-isa.github.io/Irfan-Books").rstrip("/")
 BASE_URL = f"{PAGES_ROOT}/{SUBDIR}"
-COMPLETE_NAME = "labbayk-an-umrah-companion.mp3"
+# GitHub refuses files over 100 MB, and the whole series is about 220 MB,
+# so the one-file downloads are one per Part rather than one for everything.
+PARTS = [
+    ("Part One: Before you go", 1, 5),
+    ("Part Two: Medina", 6, 11),
+    ("Part Three: The Umrah", 12, 21),
+    ("Part Four: Days in Makkah", 22, 23),
+    ("Part Five: Hajj and home", 24, 26),
+]
+PART_FILE = "labbayk-part-{n}.mp3"
 EPUB_NAME = "labbayk-an-umrah-companion.epub"
 # Fixed so re-publishing does not reshuffle episodes in podcast apps.
 FIRST_PUBLISHED = datetime.datetime(2026, 11, 28, 12, 0, tzinfo=datetime.timezone.utc)
@@ -101,23 +110,33 @@ def build_site(audio_dir, site_dir):
             "bytes": os.path.getsize(src), "seconds": duration_seconds(src),
         })
 
-    # Every track in one file. Same encoder settings throughout, so the
-    # concat demuxer can join them without re-encoding.
-    with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False) as lst:
-        for name in tracks:
-            lst.write(f"file '{os.path.abspath(os.path.join(audio_dir, name))}'\n")
-    complete = os.path.join(audio_out, COMPLETE_NAME)
-    subprocess.run(
-        ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst.name,
-         "-c", "copy", "-metadata", f"title={TITLE}", "-metadata", f"artist={AUTHOR}", complete],
-        check=True,
-    )
-    os.remove(lst.name)
-    complete_seconds = duration_seconds(complete)
+    # One file per Part. Same encoder settings throughout, so the concat
+    # demuxer can join tracks without re-encoding.
+    parts = []
+    for n, (part_title, first, last) in enumerate(PARTS, 1):
+        names = [ep["file"] for ep in episodes if first <= ep["number"] <= last]
+        with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False) as lst:
+            for name in names:
+                lst.write(f"file '{os.path.abspath(os.path.join(audio_dir, name))}'\n")
+        out_name = PART_FILE.format(n=n)
+        out = os.path.join(audio_out, out_name)
+        subprocess.run(
+            ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst.name,
+             "-c", "copy", "-metadata", f"title={TITLE}, {part_title}", "-metadata", f"artist={AUTHOR}",
+             "-metadata", f"album={TITLE}", out],
+            check=True,
+        )
+        os.remove(lst.name)
+        size = os.path.getsize(out)
+        if size >= 95_000_000:
+            sys.exit(f"{out_name} is {size / 1e6:.0f} MB, too close to GitHub's 100 MB limit")
+        parts.append({"title": part_title, "file": out_name, "first": first, "last": last,
+                      "bytes": size, "seconds": duration_seconds(out)})
+    complete_seconds = sum(ep["seconds"] for ep in episodes)
 
     subprocess.run([os.path.join(HERE, "build_epub.sh"), os.path.join(site_dir, EPUB_NAME)], check=True)
     write_feed(episodes, os.path.join(site_dir, "feed.xml"))
-    write_index(episodes, complete_seconds, os.path.getsize(complete), os.path.join(site_dir, "index.html"))
+    write_index(episodes, parts, complete_seconds, os.path.join(site_dir, "index.html"))
     print(f"Site built in {site_dir}: {len(episodes)} tracks, {hms(complete_seconds)} in total")
 
 
@@ -154,7 +173,12 @@ def write_feed(episodes, path):
     ET.ElementTree(rss).write(path, encoding="utf-8", xml_declaration=True)
 
 
-def write_index(episodes, complete_seconds, complete_bytes, path):
+def write_index(episodes, parts, complete_seconds, path):
+    part_links = "\n".join(
+        f'<li><a href="audio/{pt["file"]}" download>{html.escape(pt["title"])}</a> '
+        f'<span>tracks {pt["first"]}–{pt["last"]} · {hms(pt["seconds"])} · {pt["bytes"] / 1_000_000:.0f} MB</span></li>'
+        for pt in parts
+    )
     rows = "\n".join(
         f'<li><a href="audio/{html.escape(ep["file"])}" download>{ep["number"]}. '
         f'{html.escape(ep["title"])}</a> <span>{hms(ep["seconds"])}</span></li>'
@@ -168,7 +192,8 @@ def write_index(episodes, complete_seconds, complete_bytes, path):
 :root {{ --bg:#faf8f3; --fg:#222; --muted:#6b6457; --accent:#1f5f4a; }}
 @media (prefers-color-scheme: dark) {{ :root {{ --bg:#16181a; --fg:#e8e6e1; --muted:#a39d91; --accent:#7cc4a8; }} }}
 body {{ background:var(--bg); color:var(--fg); font:17px/1.55 Georgia, serif; max-width:40rem; margin:0 auto; padding:2rem 16px; }}
-h1 {{ font-weight:normal; margin-bottom:.2rem; }}
+h1, h2 {{ font-weight:normal; margin-bottom:.2rem; }}
+h2 {{ font-size:1.15rem; margin-top:2rem; }}
 p {{ color:var(--muted); }}
 a {{ color:var(--accent); }}
 ol {{ list-style:none; padding:0; }}
@@ -178,9 +203,14 @@ li span {{ color:var(--muted); font-variant-numeric:tabular-nums; }}
 </style></head><body>
 <h1>{TITLE}</h1>
 <p>{html.escape(DESCRIPTION)}</p>
-<a class="big" href="audio/{COMPLETE_NAME}" download>Download everything as one MP3 ({hms(complete_seconds)}, {complete_bytes / 1_000_000:.0f} MB)</a>
+<h2>Download a whole Part as one MP3</h2>
+<p>{len(episodes)} tracks, {hms(complete_seconds)} in all.</p>
+<ol>
+{part_links}
+</ol>
 <p>The full text as an ebook: <a href="{EPUB_NAME}" download>{EPUB_NAME}</a></p>
 <p>Or add this feed to a podcast app: <a href="feed.xml">{BASE_URL}/feed.xml</a></p>
+<h2>Or one track at a time</h2>
 <ol>
 {rows}
 </ol>
