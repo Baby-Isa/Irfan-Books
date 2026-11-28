@@ -82,15 +82,15 @@ Ayatullah Khamenei's manual has the same four, and the same addition as a recomm
 
 Now, where do you begin it?
 
-The Prophet, peace be upon him and his family, did not say his *talbiyah* inside the mosque. In al-Kafi there is a report of his Farewell Pilgrimage. He came to Dhul-Hulayfah at noon, washed, and prayed the noon prayer at the mosque near the tree. "He then left and arrived at al-Bayda'," the report says. And there, "two rows of people stood in line. He said Talbiyah". Another report in al-Kafi says the same: he prayed at al-Shajarah, rode on until he reached al-Bayda', and then entered *ihram* and said the *talbiyah*.
+The reports say that the Prophet, peace be upon him and his family, said his *talbiyah* not inside the mosque, but a little further on. As we heard in the last track, al-Kafi has a report of his Farewell Pilgrimage. He came to Dhul-Hulayfah at noon, washed, and prayed the noon prayer at the mosque near the tree. "He then left and arrived at al-Bayda'," the report says. And there, "two rows of people stood in line. He said Talbiyah". Another report in al-Kafi says the same: he prayed at al-Shajarah, rode on until he reached al-Bayda', and then entered *ihram* and said the *talbiyah*.
 
 Picture it. The Prophet on his mount, the road opening out, and two rows of people standing in line as he said it.
 
 Al-Bayda' is a place at the far edge of Dhul-Hulayfah, where the ground becomes flat. And Sayyid Sistani's ruling follows the Prophet. He says that when you enter *ihram* at Masjid al-Shajarah, it is better to delay the *talbiyah* until al-Bayda'.
 
-But there is a second part to his ruling. As a recommended precaution, he says, you may say the *talbiyah* straight away, and delay only the raising of your voice until al-Bayda'. And his office has answered that saying it inside the mosque is the more precautious course.
+But there is a second part to his ruling. He adds a recommended precaution: to say the *talbiyah* straight away, and to delay only the raising of your voice until al-Bayda'. And his office has answered that saying it inside the mosque is the more precautious course. Neither way is wrong.
 
-So here is a simple way to hold both. Inside the mosque, straight after your intention, say the *talbiyah* quietly. That completes your *ihram* inside the mosque, which is where it must be made. Then, as the coach pulls away and the road leaves the *miqat*, men raise their voices with it. You will have followed the precaution, and you will still have said it aloud on the open road, the way the Prophet did. Your group will probably lead you in both.
+So here is a simple way to hold both. Inside the mosque, straight after your intention, say the *talbiyah* quietly. That way your *ihram* is complete while you are still inside the mosque. Then, as the coach pulls away and the road leaves the *miqat*, men raise their voices with it. You will have followed the precaution, and you will still have said it aloud on the open road, the way the Prophet did. Your group will probably lead you in both.
 
 A woman is not required to raise her voice at all. She says it quietly. If, now and then, a non-related man overhears her, Sayyid Sistani's office says that does not spoil anything.
 
@@ -120,7 +120,7 @@ The list then adds two more lines that a follower of the Ahl al-Bayt will want t
 
 Two of those lines are easy to carry in Arabic. *Labbayk dhal-jalali wal-ikram, labbayk*. Here I am, O Possessor of majesty and generosity, here I am. And *Labbayk ya Karim, labbayk*. Here I am, O Generous, here I am.
 
-You may have heard that the *talbiyah* should be said seventy times before the *Haram*. That number appears on a popular website, without a source, and it is not in Sayyid Sistani's text. Say it as often as you like. There is no count.
+You may have heard that the *talbiyah* should be said seventy times before the *Haram*. That number is not part of Sayyid Sistani's ruling. Say it as often as you like. There is no count.
 
 ---
 
@@ -142,7 +142,7 @@ The Qur'an tells of a call. God says to Ibrahim, peace be upon him: "And proclai
 
 That was the call. And you have come from a distant place.
 
-The books this series draws on do not say in so many words that the *talbiyah* is the answer to Ibrahim's call. But Sayyid Sistani's own list of *du'as* comes close. The *du'a* he gives for the moment you reach the boundary of the *Haram* begins by quoting that very verse, and then says: "O Allah! it is my fervent hope that I be among those who responded to Your call." And the *du'a* after the prayer of *ihram* opens, "O Allah! include me among those who have responded to Your call".
+Sayyid Sistani's own list of *du'as* draws the two together. The *du'a* he gives for the moment you reach the boundary of the *Haram* begins by quoting that very verse, and then says: "O Allah! it is my fervent hope that I be among those who responded to Your call." And the *du'a* after the prayer of *ihram* opens, "O Allah! include me among those who have responded to Your call".
 
 Responding to a call. That is what *labbayk* is. And in the first sermon of the Nahj al-Balagha, Imam 'Ali, peace be upon him, says of the pilgrimage that God "selected true listeners to answer his call".
 

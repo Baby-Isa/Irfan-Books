@@ -1,6 +1,6 @@
 # Track 10: Al-Baqi'
 
-We have come out of the Prophet's Mosque on its eastern side, by the old way that the reports call the door of al-Baqi'. In front of you, just beyond the mosque's courtyards, is a wide walled space of bare earth and low stones. There are no domes. There is hardly a marker. This is al-Baqi', the oldest cemetery of Islam, and four of our Imams lie here.
+We have come out of the Prophet's Mosque on its eastern side, by the old way that the reports call the door of al-Baqi'. In front of you, just beyond the mosque's courtyards, is a wide walled space of bare earth and low stones. There are no domes. There is hardly a marker. This is al-Baqi', the oldest Islamic cemetery of Medina, and four of our Imams lie here.
 
 In this track we will learn what this place is, and who is buried in it. We will spend a little time with each of the four Imams. We will meet the women and the companions who lie around them. We will remember the domes that once stood here, and the day they were taken down. Then the practical part: how to visit today. And finally, the words of the ziyarah.
 
@@ -34,11 +34,11 @@ The Sirat is the bridge of the Day of Judgement. You come to al-Hasan's grave, a
 
 ---
 
-The second is Imam 'Ali ibn al-Husayn, Zayn al-Abidin, also called al-Sajjad. Both names speak of his worship. His ziyarah translates the first as the prestige of the worshippers, and it calls him leader of those who prostrate.
+The second is Imam 'Ali ibn al-Husayn, Zayn al-Abidin, also called al-Sajjad. Both names speak of his worship. His ziyarah translates the first as the prestige of the worshippers.
 
 His ziyarah is full of grief and of prayer together. Peace be on you, it says, O leader of those who prostrate. Peace be on you, O the Imam who got sores on the spots which touched during prostration. Peace be on you, O one who wept and mourned. Peace be on you, one who was captive of hardships. And then: Peace be on you, O son of the Leader of the martyrs.
 
-He was the son of Imam al-Husayn, the master of martyrs. His ziyarah remembers him as one who wept and mourned, and his grave is here, a few minutes' walk from his grandfather's. You heard in Track 8 that he liked to sit with his back against a green stone by the Prophet's grave. And you will hear his words again in Track 25, because his book of prayers, the *Sahifa Sajjadiyya*, gives us one of the great du'as of the day of 'Arafah. Those prayers, which you may have read at home, came from a man who lies behind this wall.
+He was the son of Imam al-Husayn, the master of martyrs, and his grave is here, a few minutes' walk from the grave of his great-grandfather, the Prophet. You heard in Track 8 that he liked to sit with his back against a green stone by the Prophet's grave. And you will hear his words again in Track 25, because his book of prayers, the *Sahifa Sajjadiyya*, gives us one of the great du'as of the day of 'Arafah. Those prayers, which you may have read at home, came from a man who lies behind this wall.
 
 The Mafatih keeps one small story about him that tells you what kind of man he was. It is narrated that Imam Zayn al-Abidin used to travel with people who had not met him before, and so did not know him, so that he could serve them. Because if they knew him, they would not let him serve them. The great-grandson of the Prophet, serving strangers on the road. When you are tired on your own journey, and someone in your group needs help, remember him.
 
@@ -140,7 +140,7 @@ Then the Mafatih tells you to face their graves, with your back to the qiblah, a
 
 *Assalamu 'alaykum ahlat-taqwa.* Peace be upon you, O people of piety.
 
-And then a testimony that I find very hard to say without stopping. I bear witness that you did convey, offer advice, endure for the sake of Allah, and forgive when you were belied and maltreated. And a little later: that you had called to Allah, but you were not answered; that you had enjoined the right, but you were not obeyed.
+And then a testimony that I find very hard to say without stopping. I bear witness that you did convey, offer advice, endure for the sake of Allah, and forgive when you were belied and maltreated. And a little later: that you had called to Allah, but you were not answered, that you had enjoined the right, but you were not obeyed.
 
 They called, and they were not answered. And now, all these centuries later, here you are, answering.
 

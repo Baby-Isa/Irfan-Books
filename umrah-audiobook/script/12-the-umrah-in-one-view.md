@@ -104,7 +104,7 @@ Everything. The prohibitions of *ihram* do not switch off in the hotel, or betwe
 
 And some rules belong not to the *ihram* but to the place. Inside the *Haram* of Makkah, everyone, in *ihram* or not, must not hunt, and must not cut or uproot what grows there. These stay with you for as long as you are in Makkah.
 
-If this sounds like a lot to hold, here is the good news. Sayyid Sistani says that an act done in *ihram* out of ignorance, or by oversight, does not carry a penalty, apart from a few exceptions such as hunting. Shade, as we heard, is different again, because its atonement is owed even when it could not be helped. You are not walking a tightrope. You are walking with a group who have done this many times, and with a scholar you can ask.
+If this sounds like a lot to hold, here is the good news. Sayyid Sistani says that an act done in *ihram* out of ignorance, or by oversight, does not carry a penalty, apart from a few exceptions such as hunting. Shade, as we heard, is different again, because its atonement is owed even when the shade was needed. You are not walking a tightrope. You are walking with a group who have done this many times, and with a scholar you can ask.
 
 ---
 

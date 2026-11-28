@@ -24,7 +24,7 @@ Lady Fatimah, peace be upon her, adds a promise of her own. The Mafatih reports 
 
 Two more sayings in the Mafatih tie this visit to the pilgrimage itself. Imam 'Ali is reported as saying: Accomplish your hajj with visiting the tomb of the Holy Prophet. To shun it after the hajj is aversion. And Shaykh al-Saduq reports Imam al-Sadiq saying: If you go on hajj, you should seal it with visiting our tombs. To visit our tombs is the completion of the hajj.
 
-For most pilgrims in those days, the visit came at the end, as a seal. For you it comes at the beginning. That does not make it less. It means you will carry it with you, all the way through the Umrah, instead of bringing it home at the end. You will enter the ihram with his greeting still on your lips.
+In these sayings, the visit comes at the end, as a seal. For you it comes at the beginning. That does not make it less. It means you will carry it with you, all the way through the Umrah, instead of bringing it home at the end. You will enter the ihram with his greeting still on your lips.
 
 And one more thing, from Sayyid Sistani. He was once asked which is better, the recommended Umrah of the month of Rajab, or visiting the Messenger of God. His answer, gently put, was that perhaps visiting him is better.
 
@@ -84,7 +84,7 @@ The Mafatih adds something that Imam al-Sadiq did at this grave. A companion saw
 
 So when the set words end, do what the Imam did. Recite that verse, and send blessings on him.
 
-There is another small picture of the Imams at this grave. Al-Kafi reports that Imam Zayn al-Abidin, the son of Imam al-Husayn, liked to keep his back against a green stone that was next to the grave. The report's chain is weak, so take it as a report. But think of it. The son of the master of martyrs, as his own ziyarah calls him, sitting quietly with his back to his grandfather's grave, the way a child leans against a parent. You will not find that stone today. But you can sit in the old mosque with your face towards the chamber, and simply stay there for a while, saying nothing, keeping him company.
+There is another small picture of the Imams at this grave. Al-Kafi reports that Imam Zayn al-Abidin, the son of Imam al-Husayn, liked to keep his back against a green stone that was next to the grave. One of its narrators is unknown, so take it as a report. But think of it. The son of the master of martyrs, as his own ziyarah calls him, sitting quietly with his back to his great-grandfather's grave, the way a child leans against a parent. You will not find that stone today. But you can sit in the old mosque with your face towards the chamber, and simply stay there for a while, saying nothing, keeping him company.
 
 There is also a longer ziyarah, which the Mafatih gives for the Prophet's birthday and for greeting him from a distance. Many groups recite it in the mosque. It takes fifteen or twenty minutes, so I will give you only a few of its lines.
 

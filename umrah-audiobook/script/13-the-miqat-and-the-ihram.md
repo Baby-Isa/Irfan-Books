@@ -14,7 +14,7 @@ The first mosque here was built in the early eighth century, under 'Umar ibn 'Ab
 
 These places were not chosen by people. In al-Kafi, Imam Ja'far al-Sadiq, peace be upon him, says that the *miqats* are five, and that the Messenger of God himself set them. And for the people of Medina, he says, it is Dhul-Hulayfah, which is Masjid al-Shajarah, where one prays and takes on the duty of the pilgrimage.
 
-And the Prophet, peace be upon him and his family, entered *ihram* from here. Al-Kafi has a report of his Farewell Pilgrimage. He left Medina when only four days of the month of Dhul-Qa'dah remained. The report says: "When he arrived at Dhu al-Hulayfah it was noontime." He washed himself. Then he went to the mosque near the tree, and he prayed the noon prayer.
+And the Prophet, peace be upon him and his family, entered *ihram* from here. Al-Kafi has reports of his Farewell Pilgrimage. One says he left Medina when only four days of the month of Dhul-Qa'dah remained. Another says: "When he arrived at Dhu al-Hulayfah it was noontime." He washed himself. Then he went to the mosque near the tree, and he prayed the noon prayer.
 
 So when you step off the coach here, you are not just at a building. You are at the place where the Prophet stopped, and washed, and prayed, before setting out for the House of his Lord. You are walking where he walked.
 
@@ -34,7 +34,7 @@ Now, what you do. I will number the steps, so that you can follow them on the ni
 
 Some of this you will already have done in Medina, as we heard in the last track. But let us go through everything in order, so nothing is missed.
 
-The first step is preparing the body. It is recommended, before *ihram*, to clean yourself, to cut your nails, to trim the moustache, and to remove the hair of the armpits and the private hair. Once you are in *ihram*, you cannot do any of these until the end. Sayyid Sistani also recommends that someone going for *Umrah al-Mufradah* leave the hair of the head and the beard uncut for a month before the journey. If you have not, do not worry. It is a recommendation.
+The first step is preparing the body. It is recommended, before *ihram*, to clean yourself, to cut your nails, to trim the moustache, and to remove the hair of the armpits and the private hair. Once you are in *ihram*, you cannot cut hair or nails until the end. Sayyid Sistani also recommends that someone going for *Umrah al-Mufradah* leave the hair of the head and the beard uncut for a month before the journey. If you have not, do not worry. It is a recommendation.
 
 And no perfume. As an obligatory precaution, avoid any scent put on before *ihram* that will still be on you afterwards. So no perfume, no scented deodorant, no scented oil on the hair, from the afternoon onwards.
 
@@ -86,7 +86,7 @@ The fifth step is the intention, the *niyyah*.
 
 This is simpler than many people fear. You intend, in your heart, to enter *ihram* for *Umrah al-Mufradah*, to come near to God. That is all. Three things must be in it. It is for God. It is made here, at the *miqat*. And it names the act: the *ihram* of *Umrah al-Mufradah*. If you are making the Umrah on behalf of someone else, you intend that too.
 
-You do not have to say it aloud, but Sayyid Sistani's current manual says that saying it is recommended. His office has approved a short Arabic wording for the Umrah joined to Hajj. Adapted for our Umrah, it would be: *Uhrimu lil-'umratil-mufradati qurbatan ilallah*. I enter *ihram* for *Umrah al-Mufradah*, seeking nearness to God. That adaptation is ours, not his office's, so if you prefer, simply say it in English. The intention lives in the heart. The words only help it.
+You do not have to say it aloud, but Sayyid Sistani's current manual says that saying it is recommended. His office has approved a short Arabic wording for the Umrah that is joined to the Hajj. Change only the name of the Umrah, and it fits ours: *Uhrimu lil-'umratil-mufradati qurbatan ilallah*. I enter *ihram* for *Umrah al-Mufradah*, seeking nearness to God. That is a simple adaptation. His office has not given these exact words for our Umrah. So if you prefer, say your intention in English. The intention lives in the heart. The words only help it.
 
 There is one serious point, and I will say it plainly and once. Sayyid Sistani rules that if, when entering *ihram* for *Umrah al-Mufradah*, a pilgrim intends, or is undecided about, having relations with their spouse before the *sa'y* is finished, the *ihram* is apparently void. So the intention should be clean of that.
 
@@ -94,7 +94,7 @@ And then let it go. Imam Khomeini, in his Forty Hadith, warns against people who
 
 The sixth step is the *talbiyah*. *Labbayk, Allahumma labbayk. Labbayk, la sharika laka labbayk.* Sayyid Sistani says the *ihram* of *Umrah al-Mufradah* is not complete without it. It is to the *ihram* what the opening *Allahu akbar* is to the prayer. Before it, nothing is forbidden to you. After it, you are in *ihram*.
 
-The *talbiyah* has its own track, which comes next. There you will learn the words properly, and hear where it is best begun. For now, the short answer is this. Say it quietly inside the mosque, straight after your intention. That is the more precautious course, according to Sayyid Sistani's office. And men raise their voices with it a little later, as the road leaves the *miqat*.
+The *talbiyah* has its own track, which comes next. There you will learn the words properly, and hear where it is best begun. For now, the short answer is this. Sayyid Sistani says it is better to delay the *talbiyah* a little, to a place called al-Bayda'. But his office has said that saying it inside the mosque is the more precautious course. So you can hold both. Say it quietly inside the mosque, straight after your intention. And men raise their voices with it a little later, as the road leaves the *miqat*.
 
 After the prayer, Sayyid Sistani's list gives a longer *du'a*. It opens, in his office's English: "O Allah! include me among those who have responded to Your call, have faith in Your promise and follow Your command". The *du'a* was written for the Umrah joined to Hajj, so do not recite the line in the middle that names that kind of Umrah. But its last line belongs to every pilgrim. "I forbid myself, for Your sake, my hair, body, flesh, blood, bones, brain, my union with my wife, clothes and perfume so that I may attain Your pleasure and the Hereafter".
 
@@ -102,7 +102,7 @@ After the prayer, Sayyid Sistani's list gives a longer *du'a*. It opens, in his 
 
 Now, if you are a woman in your period, or bleeding after childbirth, here is what you do. You are not left out. Sayyid Sistani says that purity is not a condition of *ihram*. You enter *ihram* exactly like everyone else, with the same intention and the same *talbiyah*. You do not pray, of course.
 
-The only question is the mosque, since you may not stay in a mosque in this state. And here Sayyid Sistani gives you a choice. You may enter *ihram* outside the mosque, which is allowed for you and only for you. Or you may enter the mosque by one door, make your intention and *talbiyah* while passing through, and leave by another door, without stopping. His office says that is valid. If you went in and came out by the same door, the *ihram* is still valid, but you will have done wrong by lingering in the mosque. A third way is a vow to enter *ihram* before the *miqat*, but a wife's vow of this kind needs her husband's permission, so ask your scholar before choosing it.
+The only question is the mosque, since you may not stay in a mosque in this state. And here Sayyid Sistani gives you a choice. You may enter *ihram* outside the mosque, which is allowed for you and only for you. Or you may enter the mosque by one door, make your intention and *talbiyah* while passing through, and leave by another door, without stopping. His office says that is valid. If you went in and came out by the same door, the *ihram* is still valid, but you will have done wrong by lingering in the mosque. A third way is a vow to enter *ihram* before the *miqat*, but a wife's vow of this kind may need her husband's permission, so ask your scholar before choosing it.
 
 Ayatullah Khamenei also allows her to enter *ihram* while passing through the mosque, without stopping in it.
 
@@ -118,9 +118,9 @@ So that is the outward *ihram*. Two cloths, or your modest clothes. A washing. A
 
 Now let us look at what it means.
 
-Many pilgrims speak of the two white cloths as a shroud. I should be honest with you: the books this series draws on do not use that word. But they come very close to it.
+Many pilgrims speak of the two white cloths as a shroud. The Lantern of the Path, the book of teachings attributed to Imam al-Sadiq, does not use that word. But it comes very close to it.
 
-The Lantern of the Path says that the Prophet set out the rites of pilgrimage "as preparation for, and an indication of, death, the grave, the resurrection and the Day of Judgement."
+It says that the Prophet set out the rites of pilgrimage "as preparation for, and an indication of, death, the grave, the resurrection and the Day of Judgement."
 
 Preparation for death. And the same book, in its chapter on leaving home, says: "When you leave your home, do it as if you will never return." And of the pilgrim in particular: "Prepare for the pilgrimage as someone who does not hope to return."
 
@@ -160,7 +160,7 @@ You are luckier than al-Shibli. You are hearing the questions before you go.
 
 One last practical note, for another time.
 
-This time, you enter *ihram* at Masjid al-Shajarah. But one day you may fly straight into Jeddah, with no Medina first. Jeddah is not a *miqat*. Sayyid Sistani's ruling is that you may still enter *ihram* in Jeddah, including at the airport, by making a vow, a *nadhr*, to do so. His office says this is valid because the point in line with the *miqat* of Juhfah lies beyond Jeddah, on the way to Makkah. The vow can be as short as *Lillahi 'alayya an uhrima min Juddah*. For God's sake, I bind myself to enter *ihram* from Jeddah. Even so, his office says *ihram* from a real *miqat* is better. A vow made at a British airport, for a daytime flight, is problematic for his followers, because of the shade of the plane. And a wife's vow needs her husband's permission. Ayatullah Khamenei prefers that you go to a real *miqat* if you can, and treats Jeddah by vow as a fallback. And remember: from Medina, Jeddah by vow is not allowed at all. From Medina, it is always Masjid al-Shajarah.
+This time, you enter *ihram* at Masjid al-Shajarah. But one day you may fly straight into Jeddah, with no Medina first. Jeddah is not a *miqat*. Sayyid Sistani's ruling is that you may still enter *ihram* in Jeddah, including at the airport, by making a vow, a *nadhr*, to do so. His office says this is valid because the point in line with the *miqat* of Juhfah lies beyond Jeddah, on the way to Makkah. The vow can be as short as *Lillahi 'alayya an uhrima min Juddah*. For God's sake, I bind myself to enter *ihram* from Jeddah. Even so, his office says *ihram* from a real *miqat* is better. A vow made at a British airport, for a daytime flight, is problematic for his followers, because of the shade of the plane. And a wife's vow may need her husband's permission. Ayatullah Khamenei prefers that you go to a real *miqat* if you can, and treats Jeddah by vow as a fallback. And remember: from Medina, Jeddah by vow is not allowed at all. From Medina, it is always Masjid al-Shajarah.
 
 ---
 

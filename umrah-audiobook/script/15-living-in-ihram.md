@@ -126,7 +126,7 @@ And what is owed, if it happens? This is the one place where I want you to liste
 
 Sayyid Sistani allows a man to take shade when it is necessary. A sick man, an old man, a man whose coach is late and has no other way to travel. But the atonement is still owed. If a man takes shade by day while travelling, by choice or out of need, a kaffarah is owed, and it is a sheep.
 
-Now the good news, and there is a good deal of it. First, his ruling is that one sheep is enough for the whole *ihram*, however many times it happens. A goat counts as a sheep. Second, if a man did not know the ruling, nothing is owed. Third, there is a difference between need and compulsion. If the authorities force the group onto a roofed bus by day, on pain of a penalty, and there is truly no way to avoid it, his office treats him as compelled, and says nothing is owed. Where exactly a case falls is a question for your group's scholar. And fourth, the women and children of your group are not affected by any of this at all.
+Now the good news, and there is a good deal of it. First, his ruling is that one sheep is enough for the whole *ihram*, however many times it happens. A goat counts as a sheep. Second, if a man did not know the ruling, nothing is owed. Third, there is a difference between need and compulsion. If the authorities force the group onto a roofed bus by day, on pain of a penalty, his office says the pilgrim counts as compelled. And where a man truly cannot avoid it, nothing is owed. That is not the same as simply having no open vehicle to hand. That is need, and the sheep is still owed. Where exactly a case falls is a question for your group's scholar. And fourth, the women and children of your group are not affected by any of this at all.
 
 One thing paying does not do. It does not make further shade permitted. You pay because it happened. You still avoid it from then on, as far as you can.
 
@@ -176,7 +176,7 @@ And in the tradition of al-Shibli, the Imam asks: "when you put on ihram, did yo
 
 And shade? What is its meaning?
 
-None of the books this series draws on explains shade directly, so let me only point to something Imam 'Ali says. In the Nahj al-Balagha, describing pilgrims coming to the House, he says they come "disheveled and covered in dust, having cast off stitched clothing". And of the whole of it, he says: "This is truly a great trial, a harsh ordeal, a clear test".
+What follows is a thought to hold, not a teaching handed down. In the Nahj al-Balagha, Imam 'Ali, describing pilgrims coming to the House, says they come "disheveled and covered in dust, having cast off stitched clothing". And of the whole of it, he says: "This is truly a great trial, a harsh ordeal, a clear test".
 
 A man in *ihram* in the open, bare-headed, with the sky above him and nothing between, is in that picture. It is a small hardship, and it is meant to be felt. It is the opposite of every comfort we have built for ourselves. And for a few hours, it asks you to stand under the sky as you are.
 

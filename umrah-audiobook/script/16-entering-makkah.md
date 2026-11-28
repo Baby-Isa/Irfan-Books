@@ -42,7 +42,7 @@ And as we heard in the story of the House, the Prophet, peace be upon him and hi
 
 Now a practical word, for the men, about the first hours.
 
-If you arrive while it is still night, there is no question of shade. A roof over you at night, without rain, is allowed. If you arrive between dawn and sunrise, Sayyid Sistani's office says that is also like the night. But if the sun has risen and the coach is still driving through Makkah to your hotel, his office says that shade after entering Makkah, before reaching your lodging, is forbidden, as an obligatory precaution. This is why groups try to arrive before sunrise. If it happens anyway, the rule is the one we heard in the track on living in *ihram*: one sheep, for the whole *ihram*, even if it could not be helped, and nothing at all if you did not know the ruling.
+If you arrive while it is still night, there is no question of shade. A roof over you at night, without rain, is allowed. If you arrive between dawn and sunrise, Sayyid Sistani's office says that is also like the night. But if the sun has risen and the coach is still driving through Makkah to your hotel, his office says that shade after entering Makkah, before reaching your lodging, is forbidden, as an obligatory precaution. This is why groups try to arrive before sunrise. If it happens anyway, the rule is the one we heard in the track on living in *ihram*: one sheep, for the whole *ihram*, even if the shade was needed, and nothing at all if you did not know the ruling.
 
 Once you are in your hotel, you have arrived and stopped, and shade is allowed. You may rest in your room.
 
@@ -88,9 +88,9 @@ I will not try to tell you what you will feel. People feel very different things
 
 ---
 
-You may have heard that a prayer made at the first sight of the Ka'bah is always answered. I looked for that in the sources this series uses, and I did not find it. So I will not promise it to you.
+You may have heard that a prayer made at the first sight of the Ka'bah is always answered. It is a popular saying, but Sayyid Sistani's manual makes no such promise, and so I will not promise it to you.
 
-What I can give you is the *du'a* that Sayyid Sistani's manual gives for this exact moment. It says to enter the mosque with your attention on the Ka'bah, to raise your hands towards the sky, and to say this. In Arabic it begins *Allahumma inni as'aluka fi maqami hadha, wa fi awwali manasiki, an taqbala tawbati*. O God, I ask You, in this place of mine, and at the start of my rites, to accept my repentance.
+What the manual does give is a *du'a* for this exact moment. It says to enter the mosque with your attention on the Ka'bah, to raise your hands towards the sky, and to say this. In Arabic it begins *Allahumma inni as'aluka fi maqami hadha, wa fi awwali manasiki, an taqbala tawbati*. O God, I ask You, in this place of mine, and at the start of my rites, to accept my repentance.
 
 And in his office's English, it continues:
 

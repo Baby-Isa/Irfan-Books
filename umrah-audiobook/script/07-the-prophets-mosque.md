@@ -1,6 +1,6 @@
 # Track 7: The Prophet's Mosque
 
-We are inside now. You asked permission at the door, stepped in with your right foot, and prayed your two rak'ahs of greeting. Around you is one of the largest buildings in the world, white columns going on further than you can see. And somewhere ahead of you, under a green dome, is the place where it all began.
+We are inside now. You asked permission at the door, stepped in with your right foot, and prayed your two rak'ahs of greeting. Around you is a vast building, columns going on further than you can see. And somewhere ahead of you, under a green dome, is the place where it all began.
 
 In this track we will learn the mosque. How it grew from a yard of mud brick to what you see now. Where the Green Dome is, and the garden called the Rawdah. The pillars, and the stories they keep. The Station of Gabriel. And then the practical part, which matters for every prayer you pray in Medina and in Makkah: whether to shorten your prayers or pray them in full, how to pray with the congregation, and what to do about prostrating on the floor.
 
@@ -12,9 +12,9 @@ It was small. About thirty metres by thirty-five. Picture a yard about a sixth t
 
 At first the wall of prayer faced north, towards Jerusalem, because that was the qiblah then. We will hear in Track 11 how the qiblah was turned to Makkah. Makkah lies to the south of Medina, so the prayer wall moved to the south side, and it has stayed there ever since.
 
-Along one side of that first mosque there was a shaded bench, called *al-Suffah*. It was a raised platform covered with palm leaves. The emigrants who had no homes and no families lived on it. It is estimated that up to three hundred people sheltered there at a time. They had no homes, and they lived inside his mosque. Today there is a raised platform behind the Prophet's chamber that carries the memory of it.
+Along one side of that first mosque there was a shaded bench, called *al-Suffah*. It was a raised platform covered with palm leaves. Emigrants from Makkah who were homeless and unmarried lived on it. It is estimated that up to three hundred people sheltered there at a time. They had nowhere else, and they lived inside the Prophet's mosque. Today there is a raised platform behind the Prophet's chamber that carries the memory of it.
 
-After the battle of Khaybar, in the seventh year after the Hijrah, the Prophet enlarged the mosque to about forty-seven metres on each side. A report in al-Kafi, graded weak, gives its original size as three thousand six hundred square yards.
+After the battle of Khaybar, in the seventh year after the Hijrah, the mosque was enlarged to about forty-seven metres on each side. A report in al-Kafi, graded weak, gives its original size as three thousand six hundred square yards.
 
 Then the mosque grew, generation after generation. Under the caliphs who followed, the palm trunks were replaced by stone columns. Under the Umayyad ruler al-Walid, early in the eighth century, the living quarters of the Prophet's wives were taken down, and the mosque was extended to take in the graves. The first curved prayer niche was built then. Centuries later, in twelve seventy-nine, a wooden dome was raised over the grave. It was replaced in stone after a fire in fourteen eighty-one. The Ottomans rebuilt the dome in the early nineteenth century, and it was painted green for the first time in eighteen thirty-seven. In eighteen forty-nine they rebuilt the prayer hall. That Ottoman hall is the oldest part of the mosque you will see today.
 
@@ -54,7 +54,7 @@ It goes on to thank God for bringing you there safely, for the great grace He ha
 
 How do you get into the Rawdah? At the time of writing, you need a permit, and you book it in the Nusuk app, under the service for praying in the Noble Rawdah. Your group may book it for you. Ask your group leader what has been arranged.
 
-If you book it yourself, here is what to know, again at the time of writing. The permit is free. Choose the men's or the women's service correctly, because the wrong one makes the permit invalid. Book before you reach Medina. When the app asks you to confirm, confirm at least two hours before your slot. Your permit is a QR code on your phone. News reports say a booking is allowed once a year, though some earlier reports spoke of several visits a year.
+If you book it yourself, here is what to know, again at the time of writing. The permit is free. Choose the men's or the women's service correctly, because the wrong one makes the permit invalid. Book before you reach Medina. When the app asks you to confirm, confirm at least two hours before your slot. Your permit is a code on your phone, which is scanned at the entrance. News reports say a booking is allowed once a year, though some earlier reports spoke of several visits a year.
 
 Men and women have separate times. Women, on ordinary days, have been entering after the dawn prayer until eleven in the morning, and again after the night prayer until two in the morning. Men have been entering from two in the morning until dawn, and from twenty past eleven in the morning until the night prayer. Fridays and Ramadan have their own times. Each group is given about ten to fifteen minutes inside. All of this changes, so check the app and your group leader.
 
@@ -62,7 +62,7 @@ Ten or fifteen minutes is not long. So decide before you go in what you will do.
 
 ---
 
-Now the pulpit, the minbar. The Prophet's first pulpit was a block of date-palm wood. Then he replaced it with one of tamarisk wood, and later three steps were added to it. The pulpit you see today was sent by the Ottoman Sultan Murad the Third and set up in fifteen ninety.
+Now the pulpit, the minbar. The Prophet's first pulpit was a block of date-palm wood. Then he replaced it with one of tamarisk wood, and later three steps were added to it. The pulpit you see today was commissioned by the Ottoman Sultan Murad the Third and set up in fifteen ninety.
 
 Now the pillars. In Arabic, a pillar is an *ustuwanah*. In the old part of the mosque, several of the columns have names, and each one keeps a story. Their exact places are given a little differently by different sources, and some now stand inside the enclosure around the chamber, so let your guide point them out. Here are the ones to know.
 
@@ -82,7 +82,7 @@ And the Mafatih adds an important reminder, from Imam al-Sadiq. Fasting in Medin
 
 The third is *al-Haras*, the Pillar of the Guard. It is also called the pillar of 'Ali. It stands opposite the small door by which the Prophet came from his rooms into the mosque to pray. 'Ali stood guard there, to watch over the Prophet.
 
-The fourth is *al-Wufud*, the Pillar of the Delegations. It stands behind the pillar of the guard, to the north. The Prophet sat here to receive the delegations that came to him from the tribes of Arabia.
+The fourth is *al-Wufud*, the Pillar of the Delegations. It stands behind the pillar of the guard, to the north. The Prophet sat here to receive the delegations that came to him.
 
 There are others. The Pillar of the Bed, where the Prophet would rest in seclusion. And behind Fatimah's house, a pillar of the night prayer, with a marble plaque that says the Prophet used to perform his night vigil there.
 
@@ -112,9 +112,9 @@ Now the rulings. These apply to every prayer you pray in Medina, and they apply 
 
 The first ruling is about shortening the prayer. As a traveller, you normally shorten the four-rak'ah prayers, Zuhr, 'Asr and 'Isha, to two. This is called *qasr*. But in Makkah and in Medina, Sayyid Sistani gives you a choice. You may pray them shortened, *qasr*, or in full, *tamam*. The choice covers the whole of each city, including its new districts and the extensions of the mosques, not only the two Harams. And it is a free choice from prayer to prayer. You may pray Zuhr in full and 'Asr shortened, if you wish. Outside the two cities, in Jeddah, on the road, and at Masjid al-Shajarah, you shorten, unless you intend to stay ten days in that place. The choice is for the prayer only. If you are thinking of fasting while you travel, ask your group's scholar.
 
-Ayatullah Khamenei also gives the choice across both cities, but as a precaution he keeps full prayers to the old cities, or to the two mosques themselves. So if you follow him, shorten outside the mosques.
+Ayatullah Khamenei also gives the choice across both cities, but as a precaution he keeps full prayers to the old cities, or to the two mosques themselves. So his followers, to be careful, shorten outside the two mosques.
 
-The second ruling is about praying with the congregation. In both Harams, the prayers are led by Sunni imams, and the whole mosque prays behind them. Sayyid Sistani's ruling is that you may join them. You may do so for reasons of caution, or simply for the good of Muslim unity. When you do, recite al-Fatiha and the second surah yourself, quietly if you can, and inwardly if you cannot. You intend to follow the imam, but the rules of congregation do not apply to you. In effect, you pray as if alone, in the line, moving with the others. Your doubts, if you have any, are your own. If caution requires it, you may fold your arms. Do not say *amin* after al-Fatiha. Saying *amin* to the imam's du'a in the qunut is fine, if you mean it as a du'a.
+The second ruling is about praying with the congregation. In both Harams, the prayers are led by Sunni imams, and the whole mosque prays behind them. Sayyid Sistani's ruling is that you may join them. You may do so out of *taqiyyah*, which here means not setting yourself apart in a way that could bring harm, or simply for the good of Muslim unity. When you do, recite al-Fatiha and the second surah yourself, quietly if you can, and inwardly if you cannot. You intend to follow the imam, but the rules of congregation do not apply to you. In effect, you pray as if alone, in the line, moving with the others. Your doubts, if you have any, are your own. If *taqiyyah* requires it, you may fold your arms. Do not say *amin* after al-Fatiha. Saying *amin* to the imam's du'a in the qunut is fine, if you mean it as a du'a.
 
 Sayyid Sistani says something more about this, and I want you to hear it clearly. Some people walk out of the two mosques when the congregation begins. He calls this inappropriate, and says it may not even be permissible, because of the harm it does to the reputation of our school. He says that holding our own congregation in the hotels is allowed, but that joining the congregation of the Muslims for the sake of harmony is better. So pray in the lines. You are a guest in a family of a million.
 
@@ -124,11 +124,11 @@ Ayatullah Khamenei is widely reported to allow praying behind the Sunni congrega
 
 The third ruling is about prostration. You know the basic rule. Your forehead must rest on earth, or on something that grows from the earth and is not eaten or worn. A turbah is best. Stone, marble and concrete are all fine. A carpet is not, in ordinary circumstances.
 
-In the two Harams, Sayyid Sistani gives these rulings. The marble floors are fine, if they are made of permissible materials. If using your turbah or a small mat would go against caution and harm the reputation of our community, you should not use it, though your prayer would still be valid. The carpets of the Prophet's Mosque are permissible to prostrate on if caution requires it. You do not need to go elsewhere, or to delay your prayer, to avoid them. And if using a turbah, or moving to an uncarpeted spot, would go against good relations and harmony with those around you, you may prostrate on the carpet, for obligatory and recommended prayers alike.
+In the two Harams, Sayyid Sistani gives these rulings. The marble floors are fine, if they are made of permissible materials. If using your turbah or a small mat would go against *taqiyyah* and harm the reputation of our community, you should not use it, though your prayer would still be valid. The marble floors are fine whatever they are made of, if *taqiyyah* requires it. The carpets of the Prophet's Mosque are permissible to prostrate on if *taqiyyah* requires it. You do not need to go elsewhere, or to delay your prayer, to avoid them. And if using a turbah, or moving to an uncarpeted spot, would go against good relations and harmony with those around you, you may prostrate on the carpet, for obligatory and recommended prayers alike.
 
-Now the Rawdah, which has its own rule. The Rawdah is carpeted, and it is part of the mosque. If you can find another place in the mosque where you can prostrate on something valid without going against caution, then you must pray your obligatory prayers there, and not on the carpet of the Rawdah. Your recommended prayers, the *nafilah*, you may pray in the Rawdah on the carpet, *raja'an*, in the hope that this is wanted. So in your few minutes in the garden, pray two recommended rak'ahs, and give it your whole heart.
+Now the Rawdah, which has its own rule. The Rawdah is carpeted, and it is part of the mosque. If you can find another place in the mosque where you can prostrate on something valid without going against *taqiyyah*, even the *taqiyyah* of keeping good relations, then you must pray your obligatory prayers there, and not on the carpet of the Rawdah. Your recommended prayers, the *nafilah*, you may pray in the Rawdah on the carpet, *raja'an*, in the hope that this is wanted. So in your few minutes in the garden, pray two recommended rak'ahs, and give it your whole heart.
 
-The fourth ruling is about men and women praying side by side. As an obligatory precaution, a woman should stand behind a man, at least so far that the place of her prostration is level with his knees, unless there is a wall or curtain between them, or about four and a half metres. Sayyid Sistani makes an allowance for the crowds of Makkah, which we will come to in Track 22. That allowance is stated for Makkah. In Medina, keep the usual rule.
+The fourth ruling is about men and women praying side by side. As a precaution, you should keep to this: a woman stands behind a man, at least so far that the place of her prostration is level with his knees, unless there is a wall or curtain between them, or about four and a half metres. Sayyid Sistani makes an allowance for the crowds of Makkah, which we will come to in Track 22. That allowance is stated for Makkah. In Medina, keep the usual rule.
 
 And one small point about wudu. The water coolers that stand all over the mosque are set aside for drinking. Sayyid Sistani rules that you may not use them for wudu. Use the washrooms.
 

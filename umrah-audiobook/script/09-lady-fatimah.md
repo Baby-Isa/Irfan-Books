@@ -14,7 +14,7 @@ A goat's passage. A gap no wider than a narrow lane in a village. Her door and h
 
 Another report in al-Kafi, which al-Majlisi grades as sound, places her house between the house of the Prophet and the door that faced the alley towards al-Baqi'. You heard in Track 7 that the Rawdah, the garden, lies between the Prophet's house and his pulpit. So the garden runs up to her door.
 
-Today that ground lies inside the wall that encloses the Prophet's chamber, behind it. You will not see the house. But you know roughly where it was. The pillar of the night prayer, with its marble plaque, stands behind Fatimah's house. And the Station of Gabriel, where the archangel waited for permission, lies at the door leading to her house. The duas.org edition of the Mafatih says it is below the spout of the house of Fatimah. So the angel who brought the revelation waited for permission at her house.
+Today, as far as anyone can tell, that ground lies inside the wall that encloses the Prophet's chamber, behind it. You will not see the house. But you know roughly where it was. The pillar of the night prayer, with its marble plaque, stands behind Fatimah's house. And the Station of Gabriel, where the archangel waited for permission, lies at the door leading to her house. The duas.org edition of the Mafatih says it is below the spout of the house of Fatimah. So the angel who brought the revelation waited for permission at her house.
 
 And this house was not just next to the garden. It was honoured even above it. Imam al-Sadiq, peace be upon him, was asked which is better, to pray in the house of Fatimah, or in the Rawdah. In a report graded reliable, he answered: Performing prayer in the house of Fatimah is more virtuous. In another report, he was asked whether 'Ali's house was one of the Prophet's houses. Yes, it is, he said. In fact, it is the best of them. And Sayyid Sistani, today, counts the house of 'Ali and Fatimah among the places later brought into the mosque where prayer is likely better than elsewhere in it.
 
@@ -24,11 +24,11 @@ Now her life in this city. I will tell it briefly, from what the sources give us
 
 She came to Medina in the journey of the Fatimahs that you heard about in Track 6, with 'Ali and his mother. She was the wife of 'Ali, and the mother of al-Hasan and al-Husayn. In the words of her ziyarah, they are the two chiefs of the youth of Paradise.
 
-Her ziyarah calls her by many names, and each one is a small portrait. *Al-siddiqah*, the veracious one. *Al-radiyyah al-mardiyyah*, content, and pleasing. *Al-hawra' al-insiyyah*, a Paradisiacal human being. And *al-muhaddathah*, the one talked to by the angels.
+Her ziyarah calls her by many names, and each one is a small portrait. *Al-siddiqah*, the veracious one. *Al-radiyyah al-mardiyyah*, content and pleased. *Al-hawra' al-insiyyah*, a Paradisiacal human being. And *al-muhaddathah*, the one talked to by the angels.
 
 And it bears witness to what she was to her father. In the Mafatih's English: he who pleases you will have pleased the Messenger of Allah. He who displeases you will have displeased the Messenger of Allah. He who harms you will have harmed the Messenger of Allah. And then the reason: because you are an inseparable part of him, and you are his soul with which he lives.
 
-She lived her whole married life a goat's passage from her father's door. And then her father died.
+She lived her married life a goat's passage from her father's door. And then her father died.
 
 ---
 
@@ -56,7 +56,7 @@ Then her death, and her burial. Al-Kafi reports it like this. When Fatimah passe
 
 You heard his words in the last track, as Nahj al-Balagha gives them. Salutations to you, Messenger of God, from me and from your daughter, who has come to stay with you, who has joined you so swiftly. And there is one more line in that passage which belongs here, because it is the closest the sources come to telling us why. Your daughter will inform you, so press her to answer, and find out from her what has happened to us, so soon, when your memory was still fresh among the people.
 
-So the grave is hidden because 'Ali hid it. The sources tell us he did. They do not lay out his reasons. They leave his words at her father's grave, and the words of her ziyarah. In our tradition, the hidden grave has itself become part of her story. In the middle of this crowded city, the grave of the Prophet's daughter has no marker. Every pilgrim who asks where she lies is asking the question 'Ali told her father to ask her.
+So the grave is hidden because 'Ali hid it. The sources tell us he did. They do not lay out his reasons. They leave his words at her father's grave, and the words of her ziyarah. In our tradition, the hidden grave has itself become part of her story. In the middle of this crowded city, the grave of the Prophet's daughter has no marker. Every pilgrim who asks where she lies is standing at the edge of the question 'Ali left with her father. What has happened to us?
 
 ---
 
@@ -84,7 +84,7 @@ The Mafatih gives a short visitation first, and then recommends adding a longer 
 
 *Ya mumtahanah, imtahanakallahu alladhi khalaqaki qabla an yakhluqaki.* O you who were tried, Allah who created you tried you before He created you.
 
-And it goes on, in the English that the Mafatih edition gives: He found you patient with that which He tried you with. We claim that we are your followers, believing in you, and bearing with everything that has been brought unto us by your father, and that which his successor brought unto us. Therefore we beg you to make us join both of them, so that we may rejoice at being purified for following you.
+And it goes on, in one English translation: He found you patient with that which He tried you with. We claim that we are your followers, believing in you, and bearing with everything that has been brought unto us by your father, and that which his successor brought unto us. Therefore we beg you to make us join both of them, so that we may rejoice at being purified for following you.
 
 Listen to what that is saying. Before she was born, God tested her, and found her patient. And now we come and say: we claim to be your followers. Not we are, but we claim to be. Then help us live up to the claim.
 
@@ -102,7 +102,7 @@ The full text of both is in your Mafatih and your group's booklet.
 
 After the ziyarah, the duas.org edition of the Mafatih says, pray two rak'ahs and gift their reward to her soul, and then recite a long du'a, which is in your book. And the Mafatih reports her own words about what her father told her: If one invokes Almighty Allah's blessings upon you, Almighty Allah will forgive him, and will join him to me in Paradise, wherever I am. Shaykh al-Tusi says the narrations on the reward of visiting her are too numerous to count.
 
-The du'a after those two rak'ahs is long, but listen to how it begins. In the English of that edition: O Allah, I do turn my face to You seeking the mediation of our Prophet, Muhammad, and of his Household. Then it asks God by His Greatest Name. The Name, it says, by which Abraham called the birds, and they came to him. The Name by which God said to the fire, be cool and peace for Abraham, and the fire became cool and peace. You are asking God, through her, by the same Name that turned fire into coolness. Bring Him whatever is burning in you.
+The du'a after those two rak'ahs is long, but listen to how it begins. In the English of that edition: O Allah, I do turn my face to You seeking the mediation of our Prophet, Muhammad, and of his Household. Then it asks God by His Greatest Name, the Name by which Abraham called the birds, and they responded. And by His Great Name, by which He said to the fire, Be cold and peace for Abraham, and the fire became cold and peace. You are asking God, through her, by the Names that turned fire cold. Bring Him whatever is burning in you.
 
 ---
 
@@ -110,7 +110,7 @@ There is also a salawat for her, a short prayer of blessing, in the same edition
 
 *Allahumma salli 'ala al-siddiqati Fatimata al-zakiyyah.* O Allah, send blessings upon the veracious and immaculate lady Fatimah.
 
-It calls her the most beloved of God's Prophet, and the mother of His chosen ones, the one He selected and chose from among the women of the worlds. It does not pretend that her life was easy. It asks God to take up her cause against those who wronged her and belittled her right. It leaves that with God, where it belongs. And then it turns to blessing again, and its last lines are among the gentlest in the whole book.
+It calls her the most beloved of God's Prophet, and the mother of His chosen ones, the one He selected and chose from among the women of the worlds. It does not pretend that her life was easy. It asks God to take up her cause against those who wronged her and belittled her right. It leaves that with God, where it belongs. And then it turns to blessing again, and its last lines are very gentle.
 
 Bless her and her mother, it says, with such blessings that confer honour upon her father Muhammad, and delight the eyes of her offspring. And convey to them, at this very hour, the most excellent greeting and salutation from me.
 

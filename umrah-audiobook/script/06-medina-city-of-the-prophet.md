@@ -10,7 +10,7 @@ This part of the series, Part Two, belongs to Medina. In this track we will buil
 
 First, a word about the order of your trip, because you may hear people discuss it.
 
-There are reports from the Imams that prefer the other order. In one, from al-Kafi, Imam Ja'far al-Sadiq, peace be upon him, says, you should commence with Makkah and end with us. In another, an Imam is asked whether to begin with Medina or Makkah, and he says, commence with Makkah and end with al-Madinah, it is more virtuous. But the chains of both reports are weak. They express a preference, not a rule. Your group has chosen the order that its flights and permits allow, and either order is sound. Do not let anyone make you anxious about it.
+There are reports from the Imams that prefer the other order. In one, from al-Kafi, Imam Ja'far al-Sadiq, peace be upon him, says, you should commence with Makkah and end with us. In another, an Imam is asked whether to begin with Medina or Makkah, and he says, commence with Makkah and end with al-Madinah, it is more virtuous. But the chains of both reports are weak. They express a preference, not a rule. Your group's schedule decides the order, and either order is sound. Do not let anyone make you anxious about it.
 
 And there is a gift in coming here first. You will arrive at the Ka'bah having already greeted the Prophet, peace be upon him and his family, at his grave. You will carry his city into your ihram. Imam Muhammad al-Baqir, in a report that al-Majlisi grades as good, says that people are commanded to come to these stones, to perform tawaf, and then to come to us, to inform us of their acceptance of our divine authority, and offer us their support. For you, the order is turned around. You come to them first, and then you go to the stones. The love is the same.
 
@@ -44,7 +44,7 @@ Now the story of how the Prophet came here. It is called the Hijrah, the Migrati
 
 You will hear, in the track on Makkah beyond the Haram, about the night the Prophet left Makkah, and about the night 'Ali slept in his bed. Here we pick up the story as he approaches Medina.
 
-Ayatullah Ja'far Subhani, in his life of the Prophet called The Message, records that the Prophet and his companions reached Quba, just outside the city, on Monday the twelfth of Rabi' al-Awwal. He stayed there until the end of the week. During that time he laid the foundation of a mosque for the tribe of Bani 'Awf. That was the first mosque of Islam, and we will visit it in a later track.
+Ayatullah Ja'far Subhani, in his life of the Prophet called The Message, records that the Prophet and his companions reached Quba, just outside the city, on Monday the twelfth of Rabi' al-Awwal. He stayed there until the end of the week. During that time he laid the foundation of a mosque for the tribe of Bani 'Awf. That was the first mosque, and we will visit it in a later track.
 
 But he was waiting for someone. Subhani writes that he was waiting for the arrival of his cousin, 'Ali. And 'Ali was not travelling alone.
 
@@ -108,13 +108,13 @@ The prayer goes on to ask permission three times over. First from God. Then from
 
 And it ends with a line of real humility. If I do not deserve such permission, then you are worthy of conferring it upon me.
 
-The full text is in your Mafatih, and in your group's booklet. If you cannot read it all at the door, the duas.org edition of the Medina rites gives a short form that many people use. At any door of the mosque, say *a-adkhulu ya rasulallah, a-adkhulu ya Fatimah*. May I enter, O Messenger of Allah? May I enter, O Fatimah?
+The full text is in your Mafatih, and in your group's booklet. If you cannot read it all at the door, the duas.org edition of the Medina rites gives a short form. At any door of the mosque, say *a-adkhulu ya rasulallah, a-adkhulu ya Fatimah*. May I enter, O Messenger of Allah? May I enter, O Fatimah?
 
 ---
 
 The fourth thing is the step across the threshold. The Mafatih says you may enter by the Gate of Gabriel, *Bab Jibra'il*, putting your right foot before your left. Today the mosque has many gates, and their numbers and arrangements change. Your group leader will show you which one to use. Wherever you enter, step in with the right foot, and say:
 
-*Bismillahi wa billahi wa fi sabilillahi wa 'ala millati rasulillah.* In the Name of Allah I begin, in Allah I trust, on the way of Allah I proceed, and on the way of the Messenger of Allah.
+*Bismillahi wa billahi wa fi sabilillahi wa 'ala millati rasulillah.* In the Name of Allah I begin, in Allah I trust, on the way of Allah I proceed, and on the norm of the Messenger of Allah.
 
 The Mafatih then says to repeat *Allahu akbar*, God is greater, one hundred times. The duas.org notes add a gentler version: at least once a day, when you have chosen your place in the mosque for worship, say *Allahu akbar* a hundred times there.
 

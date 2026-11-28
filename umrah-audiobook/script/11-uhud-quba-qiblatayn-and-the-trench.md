@@ -1,6 +1,6 @@
 # Track 11: Uhud, Quba, Qiblatayn and the Trench
 
-On one of your mornings in Medina, your group will take you out of the city centre by coach. It is usually called the ziyarah tour. In a few hours you will stand on the field of a battle, pray in the first mosque of Islam, see the place where the qiblah turned, and visit the little mosques beside the trench that saved the city.
+On one of your mornings in Medina, your group will take you out of the city centre by coach. It is usually called the ziyarah tour. In a few hours you will stand on the field of a battle, pray in the first mosque the Prophet founded, see the place where the qiblah turned, and visit the little mosques beside the trench that saved the city.
 
 In this track we will go with you, stop by stop. At each place I will tell you where you are, what happened there, and what you can say or do. The order your group follows may be different. That does not matter. Listen to the part for the place you are at.
 
@@ -12,7 +12,7 @@ Take water, and something for your head. TravelHealthPro, the British travel-hea
 
 Our first stop is Uhud.
 
-Use the Prophet's Mosque as your fixed point. Mount Uhud is about five kilometres to the north. It is a long mountain, about seven and a half kilometres from end to end, and more than a thousand metres high. Below it, on the plain, is a walled cemetery where the martyrs of the battle are buried. Nearby is a mosque built in two thousand and seventeen, about two hundred metres from the graves. And nearby is a low rocky hill, which stood on the western side of the Muslim camp. That is the archers' hill.
+Use the Prophet's Mosque as your fixed point. Mount Uhud is about five kilometres to the north. It is a long mountain, about seven and a half kilometres from end to end, and more than a thousand metres high. Below it, on the plain, is a walled cemetery where the martyrs of the battle are buried. Nearby is a mosque built in two thousand and seventeen, about two hundred metres from the graves. And close by is a low rocky hill, which stood on the western side of the Muslim camp. That is the archers' hill.
 
 You will remember the Prophet's words about this mountain, from Track 6. Al-Bukhari reports him saying: This is Uhud, a mountain that loves us and is loved by us.
 
@@ -94,7 +94,7 @@ The Mafatih also mentions a mosque of Imam 'Ali near the grave of Hamzah. I coul
 
 Our second stop is Quba.
 
-Quba was a village a few kilometres outside the old city of Medina. Today the city has grown out to meet it. You heard in Track 6 that the Prophet stopped here first, on the twelfth of Rabi' al-Awwal, and stayed until the end of the week. He laid the foundations of a mosque here, for the tribe of Bani 'Awf. He waited here for 'Ali, and 'Ali arrived here on foot, with the women of the family. This is the first mosque of Islam.
+Quba was a village a few kilometres outside the old city of Medina. Today the city has grown out to meet it. You heard in Track 6 that the Prophet stopped here first, on the twelfth of Rabi' al-Awwal, and stayed until the end of the week. He laid the foundations of a mosque here, for the tribe of Bani 'Awf. He waited here for 'Ali, and 'Ali arrived here on foot, with the women of the family. It is thought to be the first mosque ever built.
 
 The building you will see is new. It was completely rebuilt in the nineteen eighties, by the architect Abdel-Wahed El-Wakil, with four minarets and fifty-six domes, and it is being enlarged to hold sixty-six thousand worshippers.
 
