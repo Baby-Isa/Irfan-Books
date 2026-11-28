@@ -38,7 +38,7 @@ The first thing is when. Pray straight after the tawaf. As a precaution, there s
 
 The second thing is where. Sayyid Sistani's ruling is that the prayer must be close to the Maqam, and, on the most evident view, behind it. Behind means that the Maqam stands between you and the Ka'bah. You face the House, with the Station of Abraham in front of you.
 
-Now, the space right behind the Maqam is part of the mataf itself, full of people circling. You cannot stand in the stream of the tawaf to pray. So in practice, you pray a little further back, still in line behind the Maqam, wherever you can find a place.
+Now, the space right behind the Maqam is part of the mataf itself, full of people circling. You cannot stand in the stream of the tawaf to pray. So in practice, you pray a little further back, still close to the Maqam and in line behind it.
 
 And if you cannot pray close behind it? Here is Sayyid Sistani's fallback, and it matters. As an obligatory precaution, you do both of two things. You pray beside the Maqam, on one of its sides. And you also pray behind it, at a distance. If only one of the two is possible, do that one. If neither is possible, pray anywhere in the mosque, as close to the Maqam as you can.
 
