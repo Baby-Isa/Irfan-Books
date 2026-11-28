@@ -32,7 +32,7 @@ That is where track four left her. This is where we pick up her story.
 
 There is a version of this moment that our Sunni brothers and sisters treasure too, in Sahih al-Bukhari. In that version, Hajar asks Abraham: Has Allah ordered you to do so? He says: Yes. And she says: Then He will not neglect us.
 
-Then He will not neglect us. Hold on to those words. A mother, in a valley of rock and thorn, with a baby in her arms and her husband walking away. And what she says is: then He will not neglect us.
+Then He will not neglect us. Hold on to those words. A mother, in a barren valley, with a baby in her arms and her husband walking away. And what she says is: then He will not neglect us.
 
 ---
 
@@ -46,13 +46,13 @@ She came down from Safa and went across to Marwa, and there she climbed up and c
 
 In a second report, also in al-Kafi and also graded good, the Imam tells us what she did then. She went back to Safa, and did the same thing, again and again, seven times.
 
-Seven times. Up Safa, calling. Across the valley floor. Up Marwa, calling. Back again. Looking out for anyone, anything, any sign of water or of help. Never sitting down to wait for death. Never giving up on her son.
+Seven times. Up Safa, calling. Across the valley floor. Up Marwa, calling. Back again. Looking out for anyone, anything, any sign of water or of help. She did not sit down and wait. She did not give up on her son.
 
 And in that same second report, someone did come. Jibril, the angel, came to her and asked her: In whose care did he leave you? And she told him the words Abraham had said: I leave you in the care of Allah, the Most Majestic, the Most Glorious.
 
 And Jibril said: He has certainly left you in the care of one who is a sufficient caretaker.
 
-A sufficient caretaker. She had run seven times between the hills, and the angel told her: you were never alone.
+A sufficient caretaker. She had run seven times between the hills, calling for anyone at all. And all along, she had never been alone.
 
 ---
 
@@ -60,9 +60,9 @@ Then she went back to her child.
 
 The first report says: she returned to her child and found him kicking his heels in a little water. The second report says the child kicked his heels to search for water, and made Zamzam flow.
 
-A baby, crying and kicking in the sand, and from under his heels, water.
+A thirsty baby, kicking his heels, and from under his heels, water.
 
-And the first report adds a small, tender detail. She gathered the water together, and it collected into a pool. And the Imam says: had she left it alone, it would have flowed.
+And the first report adds a small, tender detail. She gathered the water together, and it collected. And the Imam says: had she left it alone, it would have flowed.
 
 So the well of Zamzam, that you drank from a few minutes ago, is a mother's cupped hands around a trickle of water, holding it for her son.
 
@@ -76,7 +76,7 @@ Allah made this a tradition. What Hajar did in fear and in love, running between
 
 There is one more part of her story, and you have already been close to it.
 
-When we spoke about the tawaf, I said that we would hear why the Hijr Isma'il is walked around, and never through. Here is why.
+When we spoke about the tawaf, I said that we would come back to the grave inside the Hijr Isma'il, and to why it matters for your tawaf. Here it is.
 
 In track three we heard Imam al-Sadiq's words, in a report graded sound, that Isma'il buried his mother in the Hijr, and disliked that her grave should be trampled upon, so he built a chamber over it.
 
@@ -112,7 +112,7 @@ Now the floors. This is one of the most important rulings in this whole series f
 
 Sayyid Sistani's ruling is that sa'y on the upper floor of the Mas'a does not count. His reason is simple. The sa'y must be between the two hills. The upper floor lies above the hills, not between them. And on this point, his office has said, there is no room to turn to another scholar.
 
-The floors that count are the ground floor and the basement. His office has not stated, in what our research found, that the first floor is accepted. So treat the levels above the ground as not accepted, unless Sistani's representative with your group tells you otherwise.
+The floors that count are the ground floor and the basement. His office's published answers name only these two as valid, and do not say that the first floor is accepted. So treat the levels above the ground as not accepted, unless Sistani's representative with your group tells you otherwise.
 
 So, as a rule, do your sa'y on the ground floor. If the guards send your group upstairs, do not just go along with it. Stop, and ask your group's scholar.
 
@@ -178,7 +178,7 @@ There is one more scene on Safa that belongs to us.
 
 Imam Khomeini, in his Forty Hadith, reports from al-Kafi that the Prophet, peace be upon him and his family, once stood on the rock of Safa and called out to his own clan. O children of Hashim, O children of 'Abd al-Muttalib, I am the Apostle of Allah sent to you, and I have loving concern for you. My works belong to me, and the works of each of you belong to him. Do not say that Muhammad is our kinsman, and soon we will be let in wherever he enters. No, by God, O sons of 'Abd al-Muttalib. My friends, from amongst you and the others, are none except the pious.
 
-From this very hill. Your family will not carry you, he says. Your name will not carry you. Only what you do. Hajar had no tribe in this valley, and no family but a baby. And God made her running a rite for all of us. That is what the Prophet was saying from Safa.
+From this very hill. Your family will not carry you, he says. Your name will not carry you. Only what you do. Hajar had no tribe in this valley, and no family but a baby. And God made her running a rite for all of us.
 
 ---
 

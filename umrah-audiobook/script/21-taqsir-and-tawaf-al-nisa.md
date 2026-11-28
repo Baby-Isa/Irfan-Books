@@ -26,7 +26,7 @@ If you do shave, a practical word. If you know a barber's razor will cut your sc
 
 The fourth is who does the cutting. This is the one that catches people out, so listen carefully. Someone who is still in ihram may not cut your hair for you. Sayyid Sistani's office has said that it is not allowed, and it does not count. So the order is: first, you cut your own hair. Then, once you are out of ihram, you may cut your companion's.
 
-On Marwa, you will see many people holding small scissors, offering to cut hair. They may be kind, but if they are still in ihram themselves, it does not count for you. The simplest thing is to carry your own small pair of scissors, and cut a little of your own hair yourself. Then you can help your husband, your wife, or your friend.
+If someone on Marwa offers to cut your hair for you, they may be kind, but if they are still in ihram themselves, it does not count for you. The simplest thing is to carry your own small pair of scissors, and cut a little of your own hair yourself. Then you can help your husband, your wife, or your friend.
 
 And the fifth. If you forget to do it, and only remember after you have left Makkah, Sayyid Sistani's ruling is that you do the taqsir wherever you are. But remember, until you do it, you are still in ihram. If you have already put on ordinary clothes, ask your group's scholar.
 
@@ -130,7 +130,7 @@ And thank Him. For the money that brought you, for the health that carried you, 
 
 Thanks is what this valley was made for. Remember the last words of Abraham's prayer, when he left his family here. Provide them with fruits, so that they may give thanks. So that they may give thanks. The whole of Makkah began with that request. You are one of its fruits, and gratitude is what you owe.
 
-On Safa, Sayyid Sistani's list gave you words for exactly this. Allah is Great; He has granted us guidance. All praise is to Allah; He has showered us with bounties. Say them again now, on the floor of the mosque, with your Umrah behind you.
+Sayyid Sistani's list for Safa holds words for exactly this. Allah is Great; He has granted us guidance. All praise is to Allah; He has showered us with bounties. Say them again now, on the floor of the mosque, with your Umrah behind you.
 
 And remember what Imam 'Ali, peace be upon him, said, which we heard in the very first track of this series. Among the deeds that bring you closest to God, he names performing the Hajj and the Umrah to Makkah, for they dispel poverty and wash away sins. Wash away sins. You came carrying a weight. Let yourself believe that you can put it down here. That is not presumption. It is trust in the One who invited you.
 
@@ -144,6 +144,6 @@ To carry with you.
 
 When you cut your hair on Marwa, let it say: not I, but You.
 
-And after your last two rak'ahs, before you stand up, say again the words you said at the Black Stone before your very first circuit. All praise to God, who guided us to this. We would never have been guided, had God not guided us.
+And after your last two rak'ahs, before you stand up, say again the words you said at the Black Stone before your very first circuit. All praise to Allah who has provided us this guidance, for we would not otherwise have been guided.
 
 Your Umrah is complete. In the next part, we stay a while in Makkah, and learn how to live beside the House.
