@@ -4,9 +4,9 @@ On one of your mornings in Medina, your group will take you out of the city cent
 
 In this track we will go with you, stop by stop. At each place I will tell you where you are, what happened there, and what you can say or do. The order your group follows may be different. That does not matter. Listen to the part for the place you are at.
 
-A practical word first. At the time of writing, I could not find reliable opening hours for any of these places, so let your group leader set the times. Groups normally run this tour in the morning, by coach. There is also a hop-on, hop-off bus that stops near Quba and Uhud, if you want to go back on your own.
+A practical word first. At the time of writing, there are no reliable published opening hours for these places, so let your group leader set the times. Groups normally run this tour in the morning, by coach. There is also a hop-on, hop-off bus that stops near Quba and Uhud, if you want to go back on your own.
 
-Take water, and something for your head. TravelHealthPro, the British travel-health service, warns that daytime temperatures can pass thirty degrees even in winter, and that the ground can get very hot, so wear good shoes. At Uhud especially you will be out in the open. And carry your Mafatih or your group's booklet, because at each stop there is something to read.
+Take water, and something for your head. British travel-health advice warns that daytime temperatures can exceed thirty degrees, even in winter, and that desert sand can get very hot, so wear good shoes. At Uhud especially you will be out in the open. And carry your Mafatih or your group's booklet, because at each stop there is something to read.
 
 ---
 
@@ -40,13 +40,13 @@ Afterwards, al-Tabrisi records, 'Ali was asked why he had not fled with the othe
 
 Another man stood by the Prophet that day. Mus'ab ibn 'Umayr had been the first envoy of Islam to Medina. At Uhud he carried the flag. Al-Tabrisi says he shielded the Prophet with his body. When his right hand was cut off, he took the flag in his left. He was killed there. And when they came to bury him, the cloth they had for his shroud was too short. If we covered his head with it, they said, his feet became uncovered.
 
-The Qur'an, in Surah al-Ahzab, has a verse that fits men like him. Among the faithful are men who fulfil what they have pledged to Allah. There are some among them who have fulfilled their pledge, and some of them who still wait, and they have not changed in the least.
+The Qur'an, in Surah al-Ahzab, has a verse that fits men like him. Among the faithful are men who fulfill what they have pledged to Allah. There are some among them who have fulfilled their pledge, and some of them who still wait, and they have not changed in the least.
 
 ---
 
 And then Hamzah.
 
-Hamzah ibn 'Abd al-Muttalib was the Prophet's uncle. At Uhud he was killed by a javelin, thrown by a man named Wahshi, an Abyssinian slave who had been hired for the purpose by Hind bint 'Utbah. After the battle, al-Tabrisi records, they found Hamzah with his body cut open, his nose and ears cut off, and his liver taken.
+Hamzah ibn 'Abd al-Muttalib was the Prophet's uncle. At Uhud he was killed by a javelin, thrown by a man named Wahshi, an Abyssinian slave who had been hired for the purpose by Hind bint 'Utbah. After the battle, al-Tabrisi records, they found Hamzah with his stomach split open, his nose and ears cut off, and his liver taken away.
 
 The Prophet saw his uncle like that. In his first grief, al-Tabrisi says, he said: I shall mutilate seventy men of Quraysh. And then he said: I would rather be patient.
 
@@ -76,19 +76,19 @@ It begins:
 
 *Assalamu 'alayka ya asadallahi wa asada rasulih.* Peace be upon you, O Lion of Allah and of His Messenger.
 
-Then it bears witness. I bear witness that you strove in the way of Allah, sacrificed yourself, acted sincerely towards Allah's Messenger, and desired sincerely for that which is possessed by Allah.
+Then it bears witness. I bear witness that you strove in the way of Allah, the All-mighty and All-majestic, sacrificed yourself, acted sincerely towards Allah's Messenger, peace be upon him and his Household, and desired sincerely for that which is possessed by Allah, the Glorified.
 
 And then come the lines that I think will move you most, because they are about you. In the Mafatih's English: I have come to you from a far distance. And a little later: I have walked to you aggrieved, I have come to you distressed, I have shed tears in your presence, and I am now alone before you.
 
 From a far distance. You have. From the other side of the world.
 
-After the ziyarah, the Mafatih says, turn towards the qiblah and pray, and then recite Surah al-Qadr as many times as you can.
+After the ziyarah, the Mafatih says, turn towards the qiblah and pray two rak'ahs, and then recite Surah al-Qadr as many times as you can.
 
-The third thing is the martyrs together. There is a short ziyarah for them. Peace be upon you all, O martyrs. Peace be upon you, O strivers in the way of Allah as is due to Him. Peace be upon you because you were constant. And as you say it, remember a verse from Surah Al 'Imran, in Qara'i's translation. Do not suppose those who were slain in the way of Allah to be dead. No, they are living and provided for near their Lord.
+The third thing is the martyrs together. The Mafatih gives a short ziyarah for the martyrs of Uhud who were buried in al-Baqi', and its words can be said here too. Peace be upon you all, O martyrs. Peace be upon you, O strivers in the way of Allah as is due to Him. Peace be upon you because you were constant. And as you say it, remember a verse from Surah Al 'Imran, in Qara'i's translation. Do not suppose those who were slain in the way of Allah to be dead. No, they are living and provided for near their Lord.
 
 And the fourth thing is to remember who came here before you. You heard in Track 9 that Lady Fatimah, in the seventy-five days after her father's death, came out to these graves twice a week, on Mondays and Thursdays, and wept here, and said, There was the Messenger of Allah, and there were the pagans. It was here, at Hamzah's grave, that she said: the mention of my father is always increasing. When you stand at these railings, you are standing where she stood.
 
-The Mafatih also mentions a mosque of Imam 'Ali near the grave of Hamzah. I could not confirm whether it can still be visited. Ask your guide.
+The Mafatih also mentions a mosque of Imam 'Ali near the grave of Hamzah. Whether it can still be visited today is not certain. Ask your guide.
 
 ---
 
@@ -96,21 +96,21 @@ Our second stop is Quba.
 
 Quba was a village a few kilometres outside the old city of Medina. Today the city has grown out to meet it. You heard in Track 6 that the Prophet stopped here first, on the twelfth of Rabi' al-Awwal, and stayed until the end of the week. He laid the foundations of a mosque here, for the tribe of Bani 'Awf. He waited here for 'Ali, and 'Ali arrived here on foot, with the women of the family. It is thought to be the first mosque ever built.
 
-The building you will see is new. It was completely rebuilt in the nineteen eighties, by the architect Abdel-Wahed El-Wakil, with four minarets and fifty-six domes, and it is being enlarged to hold sixty-six thousand worshippers.
+The building you will see is new. It was completely rebuilt in the nineteen eighties, by the architect Abdel-Wahed El-Wakil, with four minarets and fifty-six domes, and there are plans to enlarge it to hold sixty-six thousand worshippers.
 
 The Qur'an speaks of a mosque like this. In Surah al-Tawbah, it first speaks of another mosque, built for sabotage and to cause division among the faithful, and tells the Prophet never to stand in it. And then it says, in Qara'i's translation: A mosque founded on Godwariness from the very first day is worthier that you stand in it for prayer. Therein are men who love to keep pure, and Allah loves those who keep pure.
 
-Founded on Godwariness from the very first day. Our tradition says this is Quba. Imam al-Sadiq says, in a report in al-Kafi graded as good as sound: One is Masjid Quba. It is the mosque which was built with pious intentions from the first day. The Mafatih says the same. Some scholars understand the verse differently, but this is the reading of the Ahl al-Bayt.
+Founded on Godwariness from the very first day. Our tradition says this is Quba. Imam al-Sadiq says, in a report in al-Kafi graded as good as sound: One is Masjid of al-Quba'. It is the Masjid which was built with pious intentions from the first day. The Mafatih says the same. Some scholars understand the verse differently, but this is the reading of the Ahl al-Bayt.
 
-What to do here is simple. The Mafatih says that to visit this mosque and offer two rak'ahs in it brings the reward of an Umrah. You are about to perform an Umrah. Here is a small one, first. Pray the two rak'ahs of greeting. Then the Mafatih suggests the *tasbih* of Lady Fatimah, and the comprehensive ziyarah. Imam al-Sadiq, in another report, says: perform prayer in it a great deal. It is the first mosque where the Messenger of Allah performed prayer in this area.
+What to do here is simple. The Mafatih says that to visit this mosque and offer two rak'ahs in it brings the reward of an Umrah. You are about to perform an Umrah. Here is a small one, first. Pray the two rak'ahs of greeting. Then the Mafatih suggests the *tasbih* of Lady Fatimah, and the comprehensive ziyarah. Imam al-Sadiq, in another report, says: Perform salat therein a great deal. It is the first Masjid where the Messenger of Allah performed salat in this area.
 
 And al-Bukhari reports that the Prophet used to go to the mosque of Quba every Saturday, sometimes walking and sometimes riding. So if your days in Medina include a Saturday, and you have the strength, you could come back on your own.
 
 ---
 
-Near Quba, the old books name two other places. One is *Mashrabat Umm Ibrahim*, the garden-room of the mother of Ibrahim, which al-Kafi describes as a place where the Prophet lived and prayed. The other is a mosque called *Masjid al-Fadikh*, or *Masjid Radd al-Shams*, the Mosque of the Return of the Sun. I could not confirm whether either still stands, or can be visited. But the story of the second is in al-Kafi, in a report that al-Majlisi grades as sound, and it belongs to this place.
+Near Quba, the old books name two other places. One is *Mashrabat Umm Ibrahim*, the garden-room of the mother of Ibrahim, which al-Kafi describes as a place where the Prophet lived and prayed. The other is a mosque called *Masjid al-Fadikh*, or *Masjid Radd al-Shams*, the Mosque of the Return of the Sun. Whether either still stands today, or can be visited, is not certain. But the story of the second is in al-Kafi, in a report that al-Majlisi grades as sound, and it belongs to this place.
 
-It is told through Asma' bint 'Umays, who wept when she came to this spot. The Prophet was sitting here, and he fell asleep with his head in the lap of the one who tells the story. The time of the afternoon prayer came, and that person did not want to move the Prophet's head, and so did not pray. When the Prophet woke, he stood facing the Ka'bah, stretched out both his hands, and said: O Allah, return the sun to its time, so Ali can perform his prayer. And the sun returned, for long enough for the prayer to be offered, and then it went down like a star.
+It is told through Asma' bint 'Umays, who wept when she came to this spot. The Prophet was sitting here, and he fell asleep with his head in the lap of the one who tells the story. The time of the afternoon prayer came, and that person did not want to move the Prophet's head, and so did not pray. When the Prophet woke, he stood facing the Ka'bah, stretched out both his hands, and said: O Allah, return the sun to its time, so Ali can perform his prayer. And the sun returned, for long enough for the prayer to be offered, and then it went by like a star.
 
 The sun came back so that 'Ali could pray. That is how much the prayer mattered, and how much 'Ali mattered.
 
@@ -138,7 +138,7 @@ When you pray here, think about your own qiblah. Not the direction of the buildi
 
 Our fourth stop is the Trench, and Masjid al-Fath.
 
-Picture the city in the fifth year after the Hijrah. A great alliance of tribes, the Confederates, is coming to destroy Medina. The Muslims are no more than about three thousand. Salman al-Farsi proposes digging a deep ditch around the city's open approaches. The east and west are already protected by the lava fields you heard about in Track 6, and the south is covered with palm groves. So the trench runs across the open side, from Uhud to a place called Ratij. Each stretch of forty cubits is given to ten men. In all, it is said to be about twelve thousand cubits long. The Muslims camp at the foot of a small mountain called Sala'.
+Picture the city in the fifth year after the Hijrah. A great alliance of tribes, the Confederates, is coming to destroy Medina. The Muslims are no more than about three thousand. Salman al-Farsi proposes digging a deep ditch around the city's open approaches. The east and west are already protected by the lava fields you heard about in Track 6, and the south is covered with palm groves. So the trench runs across the open side, from Uhud to a place called Ratij. Each stretch of forty cubits is given to ten men. In all, it is said to be about twelve thousand cubits long. The Muslims camp at the foot of a mountain called Sala'.
 
 The Qur'an remembers it, and it begins with a reminder. O you who have faith! Remember Allah's blessing upon you when the hosts came at you, and We sent against them a gale and hosts whom you did not see. Then it remembers how it felt. In Qara'i's translation: When they came at you from above and below you, and when the eyes rolled with fear and the hearts leapt to the throats, and you entertained misgivings about Allah, it was there that the faithful were tested and jolted with a severe agitation.
 
@@ -146,7 +146,7 @@ And then the moment our tradition remembers above all. One of the leaders of Qur
 
 Entire faith, against entire unbelief. In one man, walking out to meet him.
 
-In the Qur'an's words: Allah sent back the faithless in their rage, without their attaining any advantage, and Allah spared the faithful of fighting.
+And the Qur'an tells how the siege ended: Allah sent back the faithless in their rage, without their attaining any advantage, and Allah spared the faithful of fighting.
 
 ---
 
@@ -154,7 +154,7 @@ Today, where the Muslims camped, at the foot of Mount Sala', there is a group of
 
 Imam al-Sadiq taught a du'a for Masjid al-Fath, in a report in al-Kafi graded as good as sound. It is the prayer of the besieged city, and it can be yours.
 
-O Supporter of one crying for help in distressful conditions. O the One who answers the prayers of the helpless ones. Remove my anxiety, sadness and distress, just as You removed the anxiety, sadness and distress from Your Holy Prophet, and supported him against fear from his enemies in this place.
+O Supporter of one crying for help in distressful conditions. O the One who answers the prayers of the helpless ones. Remove my anxiety, sadness and distress, just as You removed the anxiety, sadness and distressfulness from Your Holy Prophet, and supported him against fear from his enemies in this place.
 
 Whatever you have brought with you, from home, to this place, say it here. The hearts leapt to the throats, and God answered.
 

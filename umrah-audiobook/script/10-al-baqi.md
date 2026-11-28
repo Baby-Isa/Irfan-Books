@@ -28,15 +28,15 @@ The first is Imam al-Hasan, peace be upon him, the son of 'Ali and Fatimah. His 
 
 And then it gives him names of his own. O pure master. O self-righteous and truthful. O martyr and veracious. And it ends with his title, *Abu Muhammad*, the father of Muhammad.
 
-The Prophet promised something to anyone who stands where you will stand. In the Amali of Shaykh al-Saduq, the Prophet says: Whoever visits him in his Baqi', his feet will be firm on the Path on the Day that the feet will falter. The Mafatih gives it in slightly different words, from Ibn 'Abbas. His feet will be fixed on the Sirat when the others' feet will quake.
+The Prophet promised something to anyone who stands where you will stand. In the Amali of Shaykh al-Saduq, the Prophet says: Whomever visits him in his Baqi', his feet will be firm on the Path on the Day that the feet will falter. The Mafatih gives it in slightly different words, from Ibn 'Abbas. His feet will be fixed on the Sirat when the others' feet will quake.
 
 The Sirat is the bridge of the Day of Judgement. You come to al-Hasan's grave, and he holds your feet steady on that day.
 
 ---
 
-The second is Imam 'Ali ibn al-Husayn, Zayn al-Abidin, also called al-Sajjad. Both names speak of his worship. His ziyarah translates the first as the prestige of the worshippers.
+The second is Imam 'Ali ibn al-Husayn, Zayn al-Abidin, also called al-Sajjad. Both names speak of his worship. His ziyarah translates the first as the prestige of worshipping ones.
 
-His ziyarah is full of grief and of prayer together. Peace be on you, it says, O leader of those who prostrate. Peace be on you, O the Imam who got sores on the spots which touched during prostration. Peace be on you, O one who wept and mourned. Peace be on you, one who was captive of hardships. And then: Peace be on you, O son of the Leader of the martyrs.
+His ziyarah is full of grief and of prayer together. Peace be on you, it says, O leader of those who prostrate. Peace be on you, O the Imam who got sores on the spots which touched during sijda. Peace be on you, O one who wept and mourned. Peace be on you, one who was captive of hardships. And then: Peace be on you, O son of the Leader of the martyrs.
 
 He was the son of Imam al-Husayn, the master of martyrs, and his grave is here, a few minutes' walk from the grave of his great-grandfather, the Prophet. You heard in Track 8 that he liked to sit with his back against a green stone by the Prophet's grave. And you will hear his words again in Track 25, because his book of prayers, the *Sahifa Sajjadiyya*, gives us one of the great du'as of the day of 'Arafah. Those prayers, which you may have read at home, came from a man who lies behind this wall.
 
@@ -56,13 +56,13 @@ His son, Imam al-Sadiq, said of him, as the Mafatih reports: To visit his tomb w
 
 ---
 
-The fourth is Imam Ja'far al-Sadiq, the son of al-Baqir. If you have listened to this series from the start, you know his voice better than any other. Most of the reports about the Prophet's Mosque that you have heard, the garden that is a garden today, the Station of Gabriel, the three days at the pillars, came through him. The teachings of the Lantern of the Path are attributed to him. The school of law that you follow, in the matters of prayer and pilgrimage, carries his name. We are called Ja'fari after him.
+The fourth is Imam Ja'far al-Sadiq, the son of al-Baqir. If you have listened to this series from the start, you know his voice better than any other. Most of the reports about the Prophet's Mosque that you have heard, the garden that is a garden today, the Station of Gabriel, the three days at the pillars, came through him. The teachings of the Lantern of the Path are attributed to him. The school of law that you follow, in the matters of prayer and pilgrimage, is called the Ja'fari school, after him.
 
 His ziyarah begins:
 
 *Assalamu 'alayka ayyuhal-imamus-sadiq.* Peace be upon you, O veracious leader.
 
-And then: Peace be upon you, O key to all goodness. Peace be upon you, O lantern in darkness. Peace be upon you, O reliever of agonies. Peace be upon you, O haven of the believers.
+And then: Peace be upon you, O key to all goodness. Peace be upon you, O he who is lantern in darkness. Peace be upon you, O reliever of agonies. Peace be upon you, O haven of the believers.
 
 And his own words about visiting him, as the Mafatih gives them: Whoever visits me will have all his sins forgiven, and will not be inflicted with poverty or neediness. The Mafatih also reports, from a later Imam, that whoever visits Imam al-Sadiq and his father will never suffer eye pain.
 
@@ -80,7 +80,7 @@ Now the others who lie around them. Let me walk you through them.
 
 There is Fatimah bint Asad, the mother of Imam 'Ali. You met her in Track 6, walking from Makkah to Medina. Her ziyarah greets her in a way that will move you. Peace be upon you, O one who looked after Muhammad, the seal of the Prophets. Peace be upon you, O mother of the leader of the successors. Peace be upon you, who showed compassion to the Prophet of Allah.
 
-And then it bears witness to what she did for him, in a run of short phrases. I bear witness that you supported in the best manner possible, and fulfilled your obligation, and strived for the pleasure of Allah, and exerted yourself in protecting the Prophet of Allah. Being aware of his status. Believing in his truthfulness. Dealing with him affectionately. Ready to serve him. Choosing what pleased him.
+And then it bears witness to what she did for him, in a run of short phrases. I bear witness that you supported in the best manner possible, and fulfilled your obligation, and strived for the pleasure of Allah, and exerted yourself in protecting the Prophet of Allah. Being aware of his status. Believing in his truthfulness. Dealing with him affectionately. Ready to serve him.
 
 When she died, the Prophet buried her himself. Al-Kafi tells it, in a report that al-Majlisi grades as weak, so I tell it as a report. He gave them one of his own shirts, the one next to his body, and ordered them to shroud her in it. He carried her bier on his own shoulder. Then he went down into the grave and lay down in it. Then he bent over her for a long time, speaking to her privately, and saying to her: Your son, your son, your son. And afterwards he said: Today I lost the devotion of Abu Talib's household. Whenever she had something, she would give me preference in it over herself and over her children.
 
@@ -88,7 +88,7 @@ Your son, your son. Perhaps he was telling her that her son 'Ali was there, and 
 
 There is Umm al-Banin, the wife of Imam 'Ali, and the mother of al-'Abbas. Her ziyarah greets her, and greets with her the four sons who gave their lives with Imam al-Husayn on the day of 'Ashura. Four sons, from one mother. She lies here in Medina, far from where they fell. Her ziyarah ends with a request that you can make your own. O intimate of Allah, stand by us when Allah sits in judgment over us.
 
-There is Ibrahim, the infant son of the Prophet, whose mother was Maria. When he died, the Prophet commanded that he be buried here, and he watered the grave himself. The duas.org edition of the Mafatih records that the Prophet said, with tears in his eyes: Although the heart is restless in his sorrow, we do not say anything that may enrage Allah. If you have ever lost a child, or sat with someone who has, stand by this grave for a while.
+There is Ibrahim, the infant son of the Prophet, whose mother was Maria. When he died, the Prophet commanded that he be buried here, and he watered the grave himself. It is recorded that the Prophet said, with tearful eyes: Although the heart is restless in his sorrow, we do not say anything that may enrage Allah. If you have ever lost a child, or sat with someone who has, stand by this grave for a while.
 
 His ziyarah greets him through his father. Peace be upon you, O son of the bright torch. Peace be upon you, O son of the Intercessor on the Resurrection Day. And then it says something that may comfort any parent. I bear witness that Allah decided for you the Abode of His Bliss before He prescribed His rules for you, or ordained you to commit to what is deemed lawful and what is deemed unlawful by Him. He thus moved you near Him, while you are immaculate. He lodged you in the Paradisiacal Abode, and elevated you to the uppermost ranks.
 
@@ -116,7 +116,7 @@ And notice something. The Imams do not need the domes. The domes were for us, a 
 
 ---
 
-Now, how to visit today. Much of this changes, and none of it comes from an official Saudi source, so check everything with your group leader. This is the situation at the time of writing.
+Now, how to visit today. Much of this changes often, so check everything with your group leader. This is the situation at the time of writing.
 
 The cemetery is usually opened twice a day, for a while after the dawn prayer and again after the afternoon prayer. Entry is free, and there are no tickets.
 
@@ -164,7 +164,7 @@ Let me put the whole visit in order, in steps, so that you can hold it in your h
 
 The first step is to wake early, pray the dawn prayer in the Prophet's Mosque, and walk out on the eastern side with your group, towards al-Baqi'. Go quietly. Leave the phone in your pocket.
 
-The second step is permission. At the gate, or at the railing if you are not going in, say the opening words. *Ya mawaliyya, ya abna'a rasulillah.* May I enter, O my masters?
+The second step is permission. At the gate, or at the railing if you are not going in, say the opening words. *Ya mawaliyya, ya abna'a rasulillah.* O my masters, sons of the Messenger of Allah. Then ask, *a-adkhulu ya mawaliyya?* May I enter, O my masters?
 
 The third step is the greeting. Face the graves of the four Imams, with your back to the qiblah, and say the common ziyarah from your book, or at least its first greetings. *Assalamu 'alaykum a'immatal-huda.* And greet their mother, Fatimah, who may lie in front of them.
 
@@ -182,6 +182,6 @@ To carry with you.
 
 The line from their ziyarah. You called, and you were not answered. Let your visit be an answer, however late, however small.
 
-And the Prophet's promise about Imam al-Hasan. Whoever visits him in his Baqi', his feet will be firm on the Path on the Day that the feet will falter. When you stand at that wall, ask him to hold your feet steady, here and on that Day.
+And the Prophet's promise about Imam al-Hasan. Whomever visits him in his Baqi', his feet will be firm on the Path on the Day that the feet will falter. When you stand at that wall, ask him to hold your feet steady, here and on that Day.
 
 In the next track, we leave the city centre for the places around it: the mountain of Uhud, the first mosque at Quba, the mosque where the qiblah turned, and the field of the Trench.

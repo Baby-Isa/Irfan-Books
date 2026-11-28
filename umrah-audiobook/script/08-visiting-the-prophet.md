@@ -14,7 +14,7 @@ Imam al-Rida, peace be upon him, explains why, in a passage the Mafatih gives. G
 
 To visit the Prophet is to visit God. That is why it matters.
 
-Then come the promises. The Mafatih reports, through Imam al-Sadiq, that the Prophet said: On the Resurrection Day, I will intercede for those who visit me in my lifetime or after my death. Al-Kafi reports that Imam al-Baqir was asked what reward there is for someone who visits the Messenger of God, and he answered in one line: The reward for him is paradise. Al-Majlisi grades that report as sound. Another report in al-Kafi, graded reliable, says that visiting the grave of the Messenger of God, the graves of the martyrs, and the grave of Imam al-Husayn, is equal to performing the hajj alongside the Messenger of God.
+Then come the promises. The Mafatih reports, through Imam al-Sadiq, that the Prophet said: On the Resurrection Day, I will intercede for those who visit me in my lifetime or after my death. Al-Kafi reports that Imam al-Baqir was asked what reward there is for someone who visits the Messenger of God, and he answered in one line: The reward for him is paradise. Al-Majlisi grades that report as sound. Another report in al-Kafi, graded reliable, says that visiting the grave of the Messenger of God, the graves of the martyrs, and the grave of Imam al-Husayn, is equal to performing the hajj along with the Messenger of God.
 
 And there is a saying of the Prophet that speaks directly to us, who were born so long after him. The Mafatih gives it. He who visits my tomb after my death will be considered to have immigrated to me in my lifetime. If you cannot visit my tomb, you can send me greetings, for they reach me.
 
@@ -38,15 +38,15 @@ If a visitor thinks for a few minutes of these matters and ponders over his beha
 
 So do not begin with the words. Begin with those few minutes. Sit somewhere in the mosque, before you join the line towards the grave. Think of him. His love for the people who would come after him, whom he never saw. Then think of yourself, honestly. Then stand up and go.
 
-Two other courtesies belong here. The Mafatih says it is advisable to refrain from nonsensical and meaningless speech in the holy shrines, and to avoid discussing this-worldly affairs. And when the area around the holy tombs is crowded, those who are nearest are required to hurry and end their visit, so as to give others the opportunity. You will need that one.
+Two other courtesies belong here. The Mafatih says it is advisable to refrain from nonsensical and meaningless speech in the holy shrines, and to avoid discussing this-worldly affairs. And when the area around the holy tombs is overcrowded, those who are nearest to the holy tombs are required to hurry up and end their ziyarah, so as to give others the opportunity. You will need that one.
 
 ---
 
 Where do you stand? Here the old books and today's mosque speak differently, and I want to be honest about both.
 
-The Mafatih describes the old way. You would walk to the chamber, touch it with your hand, and kiss it, and say the first greeting. Then you would stand by the front pillar on the right-hand side of the tomb, with the pulpit to your right, facing the qiblah, at the place where the Prophet's head rests. A report in al-Kafi, graded as good as sound, describes the same place. Keep your left shoulder towards the grave and your right shoulder towards the pulpit. And for a particular need, the Mafatih says, you may stand before the tomb with it between your shoulders, face the qiblah, raise your hands, and pray for your need, for it is likely that your need will be settled, God willing.
+The Mafatih describes the old way. You would walk to the chamber, touch it with your hand, and kiss it, and say the first greeting. Then you would stand by the front pillar on the right-hand side of the tomb, with the pulpit to your right, facing the qiblah, at the place where the Prophet's head rests. A report in al-Kafi, graded as good as sound, describes the same place. Keep your left shoulder towards the grave and your right shoulder towards the pulpit. And for a particular need, the Mafatih says, you may stand before the tomb with it between your shoulders, face the qiblah, raise your hands, and pray for your need, for it is predictable that your need will be settled, God willing.
 
-Today, at the time of writing, it is different. You cannot touch the chamber. Visitors pass along the grilles in a moving line, and the line does not stop for long. So greet him from wherever the line allows. Your group will show you the way in and the way out.
+Today, at the time of writing, it is different. As pilgrims commonly describe it, you cannot touch the chamber. Visitors pass along the grilles in a moving line, and the line does not stop for long. So greet him from wherever the line allows. Your group will show you the way in and the way out.
 
 And do not think you have lost anything. The Mafatih says, according to numerous narrations, that the Holy Prophet is informed about the greeting of those who greet him, and the prayers of those who invoke blessings upon him, wherever they are. So after you have passed the grilles, you can go and sit anywhere in the old mosque, facing towards him, and say the whole ziyarah slowly, at peace.
 
@@ -60,7 +60,7 @@ It opens with four greetings. Let them come slowly.
 
 *Assalamu 'alayka ya nabiyyallah.* Peace be upon you, O Prophet of God.
 
-*Assalamu 'alayka ya Muhammadabna 'Abdillah.* Peace be upon you, O Muhammad, son of 'Abdullah.
+*Assalamu 'alayka ya Muhammadubna 'Abdillah.* Peace be upon you, O Muhammad, son of 'Abdullah.
 
 *Assalamu 'alayka ya khataman-nabiyyin.* Peace be upon you, O Seal of the Prophets.
 
@@ -84,13 +84,13 @@ The Mafatih adds something that Imam al-Sadiq did at this grave. A companion saw
 
 So when the set words end, do what the Imam did. Recite that verse, and send blessings on him.
 
-There is another small picture of the Imams at this grave. Al-Kafi reports that Imam Zayn al-Abidin, the son of Imam al-Husayn, liked to keep his back against a green stone that was next to the grave. One of its narrators is unknown, so take it as a report. But think of it. The son of the master of martyrs, as his own ziyarah calls him, sitting quietly with his back to his great-grandfather's grave, the way a child leans against a parent. You will not find that stone today. But you can sit in the old mosque with your face towards the chamber, and simply stay there for a while, saying nothing, keeping him company.
+There is another small picture of the Imams at this grave. Al-Kafi reports that Imam Zayn al-Abidin, the son of Imam al-Husayn, liked to keep his back against a green stone that was next to the grave. One of its narrators is unknown, so take it as a report. But think of it. The son of Imam al-Husayn, sitting quietly with his back to his great-grandfather's grave, the way a child leans against a parent. You can sit in the old mosque with your face towards the chamber, and simply stay there for a while, saying nothing, keeping him company.
 
 There is also a longer ziyarah, which the Mafatih gives for the Prophet's birthday and for greeting him from a distance. Many groups recite it in the mosque. It takes fifteen or twenty minutes, so I will give you only a few of its lines.
 
 It greets him by many names. Peace be upon you, O Mercy of Allah. Peace be upon you, O Most Beloved by Allah. Peace be upon you, O light-giving torch.
 
-It greets his family with him. Peace be upon your grandfather, 'Abd al-Muttalib. Peace be upon your uncle, Hamzah, the master of martyrs. Peace be upon your uncle and your guardian, Abu Talib.
+It greets his family with him. Peace be upon you and upon your grandfather, 'Abd al-Muttalib. Peace be upon your uncle, Hamzah, the master of martyrs. Peace be upon your uncle and your guardian, Abu Talib.
 
 It speaks of what he suffered for us. In return, it says, he hid his sadness, concealed his grief, swallowed the pang, and never did he violate the instructions of Your Revelation.
 
@@ -106,7 +106,7 @@ The Mafatih also gives a longer salawat, taken from a Friday sermon of Imam 'Ali
 
 *Allahumma salli 'ala Muhammadin kama hamala wahyaka wa ballagha risalatak.* O Allah, bless Muhammad, as he bore Your revelations and conveyed Your messages.
 
-And it goes on. Bless Muhammad, as he declared lawful what You deemed lawful, forbade what You deemed unlawful, and taught Your Book. Bless Muhammad, as he performed the prayers, defrayed the poor-rate, and called to Your religion. It is a way of remembering his whole life, one line at a time, and thanking God for each part of it.
+And it goes on. And bless Muhammad, as he declared lawful that which You deemed lawful, forbade that which You deemed unlawful, and taught Your Book. And bless Muhammad, as he performed the prayers, defrayed the poor-rate, and called to Your religion. It is a way of remembering his whole life, one line at a time, and thanking God for each part of it.
 
 ---
 
@@ -124,7 +124,7 @@ Salutations to you, Messenger of God, from me and from your daughter who has com
 
 Then he remembers the day of the Prophet's death. It was I who placed you in the hollow of your grave. You breathed your last with your head resting between my neck and chest. That is how the household of the Prophet remembers his last hour. Some other reports remember it differently. Here, it is 'Ali's own voice.
 
-Then he says: Truly, to God we belong, and to Him we shall return. The deposit has been reclaimed, and the loan has been repossessed. But my grief will remain forever, and my nights will be wakeful evermore, until God transports me to the home where you now reside.
+Then he says: Truly, to God we belong, and to Him we shall return. The deposit has been reclaimed, and the loan has been repossessed. But my grief will remain forever, my nights will be wakeful evermore, until the time when God transports me to the home where you now reside.
 
 And he ends: Salutations to you both, from one who bids you farewell, but not because of aversion or fatigue.
 
@@ -156,7 +156,7 @@ You came to Medina first. So one day soon, perhaps on the very day you put on yo
 
 That bath, the ghusl of farewell to the Prophet's grave, is the ghusl that Sayyid Sistani's office says is clearly established in Medina. So if you do one ghusl here, do this one.
 
-The Mafatih gives the words of farewell in Arabic, and I do not have a reliable English translation of them to give you, so use the text in your booklet. But the longer ziyarah we heard a moment ago ends with its own farewell, and its English is in your Mafatih. Here are some of its lines.
+The Mafatih gives its own words of farewell, and they are in your booklet. But the longer ziyarah we heard a moment ago ends with its own farewell, and its English is in your Mafatih. Here are some of its lines.
 
 Peace be upon you, O Messenger of Allah. Peace be upon you, O light-giving torch. I bear witness, O Messenger of Allah, that you were light in the lofty loins and purified wombs. I also bear witness, O Messenger of Allah, that I have faith in you, and in the Imams from your Household.
 

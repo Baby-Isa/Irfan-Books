@@ -16,25 +16,21 @@ And there is a gift in coming here first. You will arrive at the Ka'bah having a
 
 ---
 
-Now the map. You heard its outline in Track 2. Here we fill it in, in layers, as always, starting with the land.
+Now the map. You built the big picture in Track 2: Medina in the north of the land, inland, on high ground where three valleys meet, with palm groves in the middle of dry mountains, and fields of black lava around them. Here we fill in the city itself.
 
-Think of the western side of Arabia, the Hijaz, as a long strip of dark mountains running down beside the Red Sea. Makkah sits in those mountains, towards the south. Medina sits further north, roughly four hundred and fifty kilometres by the railway that links them. Jeddah, the port, is about three hundred and sixty kilometres south of here, down on the coast. The sea itself lies well over a hundred and fifty kilometres to the west. So Medina is an inland city.
+One of those three valleys is Wadi al-'Aqiq, and you will hear that name again. And the black lava fields matter to the story. In Arabic each of them is called a *labah*. When the city was besieged, as we will hear in the track on the Trench, that black rock helped to protect it.
 
-It is also a high city. It stands about six hundred and twenty metres above the sea. And it stands where three valleys meet. Wadi al-'Aqiq is one of them, and you will hear that name again. Because the valleys meet here, water gathers, and so there are large green areas in the middle of a dry and mountainous land. That is why, from the plane, you saw palm groves.
+Now the climate. In summer Medina is extremely hot and dry, with days averaging around forty-three degrees. In winter it is milder, with days of about twenty-five degrees. And as you heard in Track 2, winter nights can drop to around eight. So if you are travelling in the cooler months, pack a warm layer.
 
-To the east and west of the old city lie fields of black volcanic rock, old lava. In Arabic each of these fields is called a *labah*. They matter to the story. Imam al-Sadiq, in a report in al-Kafi, describes the sacred area of the Messenger of God as the land between the two lava fields of Medina. And when the city was besieged, as we will hear in the track on the Trench, that black rock helped to protect it.
-
-Now the climate. In summer Medina is extremely hot and dry, with days averaging around forty-three degrees. In winter it is milder. Days may reach about twenty-five degrees, and nights can drop to around eight. So if you are travelling in the cooler months, pack a warm layer. The mosque at dawn can feel cold.
-
-Now place a few landmarks around the city, using the Prophet's Mosque as our fixed point in the centre. Mount Uhud lies about five kilometres to the north, a long ridge some seven and a half kilometres from end to end. Masjid al-Qiblatayn, the Mosque of the Two Qiblahs, is about five kilometres to the north-west. Quba, the village where the Prophet first stopped, lies a few kilometres out from the old city. And Masjid al-Shajarah, where you will put on your ihram, is about seven kilometres to the south-west, just west of Wadi al-'Aqiq. That is the road to Makkah. We will go there in Part Three.
+Now place a few landmarks around the city, using the Prophet's Mosque as our fixed point in the centre. Mount Uhud lies about five kilometres to the north, a long ridge some seven and a half kilometres from end to end. Masjid al-Qiblatayn, the Mosque of the Two Qiblahs, is about five kilometres to the north-west. Quba, the village where the Prophet first stopped, lies a few kilometres out from the old city. And Masjid al-Shajarah, which you met in Track 2, and where you will put on your ihram, is about seven kilometres to the south-west, just west of Wadi al-'Aqiq. That is the road to Makkah. We will go there in Part Three.
 
 ---
 
 Next, the city's names.
 
-Before Islam, this place was called Yathrib. It was a flourishing and fertile settlement. Two Arab tribes lived here, the Aws and the Khazraj, along with Jewish tribes, the Nadir, the Qaynuqa' and the Qurayzah. The Qur'an itself uses the old name, in the story of the Trench.
+Before Islam, as you heard in Track 2, this place was called Yathrib. It was a flourishing and fertile settlement. Two Arab tribes lived here, the Aws and the Khazraj, along with Jewish tribes, the Nadir, the Qaynuqa' and the Qurayzah. The Qur'an itself uses the old name, in the story of the Trench.
 
-After the Prophet came, it became simply *al-Madinah*, the City. Its fuller name is *al-Madinah al-Munawwarah*, the Illuminated City. It is also called Taybah, the Pure City, and *Dar al-Hijrah*, the Home of the Migration.
+Today it is called simply *al-Madinah*, the City. Its fuller name is *al-Madinah al-Munawwarah*, the Illuminated City. It is also called Taybah, the Pure City, and *Dar al-Hijrah*, the Home of the Migration.
 
 And it is a sanctuary. Imam 'Ali, peace be upon him, says, in a report that al-Majlisi grades as sound: Makkah is the sacred place of Allah, and al-Madinah is the sacred place of the Messenger of Allah. Sayyid Sistani's rules reflect this. You do not need ihram to enter Medina. But inside its sanctuary, cutting its trees and hunting are forbidden.
 
@@ -62,7 +58,7 @@ There is a report in al-Kafi, which al-Majlisi grades as weak, so I give it as a
 
 Subhani records that the Prophet arrived in Medina on a Friday, and led the Friday prayer on the way, in the lands of the tribe of Bani Salim.
 
-Then he rode on into the city. His camel stopped and bent its knees on an open piece of land that belonged to two orphan boys, named Sahl and Suhayl. The house of Abu Ayyub al-Ansari was close by, and the Prophet stayed with him. The land where the camel knelt was bought, and on it the Prophet built his mosque, with his own rooms beside it.
+Then he rode on into the city. His camel stopped and bent its knees on an open piece of land that belonged to two orphan boys, named Sahl and Suhayl. The house of Abu Ayyub al-Ansari was close by. The land where the camel knelt was bought, with Abu Ayyub paying for it, and on it the Prophet built his mosque, with his own rooms beside it.
 
 So when you walk into the Prophet's Mosque, you are walking onto the ground where a camel knelt, land that once belonged to two orphan boys. Everything in the next three tracks grows out of that piece of earth.
 
@@ -72,7 +68,7 @@ What does this city mean?
 
 Mafatih al-Jinan, the book of prayers and visitations your group will use, puts it very simply. It asks you to ponder over the honour of this city in general, and of the Prophet's Mosque in particular. For these places, it says, are the footsteps of the Holy Prophet, who frequently walked in the streets and marketplaces of this city and offered prayers in its mosques. They are also the places of the Divine Revelation, where Archangel Gabriel, as well as the Archangels, used to visit.
 
-The streets and the marketplaces. Not only the mosque. He walked out to Quba on Saturdays, as al-Bukhari reports. He buried his little son Ibrahim here. The revelation came to him here. So when you walk from your hotel to the mosque, you are walking in a city that he walked in.
+The streets and the marketplaces. Not only the mosque. He went out to Quba every Saturday, sometimes walking and sometimes riding, as al-Bukhari reports. He buried his little son Ibrahim here. The revelation came to him here. So when you walk from your hotel to the mosque, you are walking in a city that he walked in.
 
 The Mafatih adds a warning that goes with the honour. As long as you are at al-Madinah, it says, watch yourself against committing any ill deed, and save yourself from acts of disobedience. And it gives an encouragement as well. 'Allamah al-Majlisi reports that a single coin given as alms in Medina is equal in reward to ten thousand given elsewhere. So keep some small change in your pocket.
 
@@ -80,13 +76,15 @@ There is even love for the mountains here. Al-Bukhari reports that the Prophet s
 
 And there is a privilege that belongs only to this city. The Mafatih reports Imam al-Sadiq saying, at the tomb: Verily, we, meaning the people of Medina, have been preferred to all other cities, including Makkah, that we can send greeting to the Messenger of Allah from his tomb. For a few days, you will be one of the people of Medina. You will have that privilege too.
 
+There is also a report in al-Kafi, graded weak, so take it as a report, in which Imam al-Sadiq says to someone who had decided to stay here: Your decision to stay in the town of the Messenger of Allah, and performing salat in the Masjid, is a proper one. Your few days here are that same decision, made small.
+
 ---
 
 Now let us arrive, and walk together to the door of the mosque. I will give you the steps in order.
 
 The first thing is the bath. The Mafatih says: When you arrive in the holy city of al-Madinah, you may bathe yourself, preparing yourself for the ziyarah. A *ziyarah* is a visit to a holy person, living or departed, and the words you say there. Sayyid Sistani's office notes that the ghusl which is clearly established in Medina is the ghusl for bidding farewell to the Prophet's grave, before you leave. A general ghusl for entering the Prophet's Mosque is not established. So if you bathe on arrival, as the Mafatih suggests, do it *raja'an*. That means in the hope that it is wanted, without claiming that it is certainly commanded.
 
-The second thing is the walk. The Mafatih has a list of courtesies for anyone on a journey of visitation. Two of them belong here. It is advisable, it says, to avoid vain language, disputes and heated discussions during journeys of ziyarah. And as you approach a holy shrine, it is recommended to walk in short steps, with tranquillity and gravity, to be humble, to incline your head, and to avoid looking upwards or to the sides. So leave the phone in your pocket. Let the conversation with your companions fall quiet as the minarets come closer. Walk slowly. You are coming to someone's house.
+The second thing is the walk. The Mafatih has a list of courtesies for anyone on a journey of visitation. Two of them belong here. It is advisable, it says, to avoid vain language, disputes and heated discussions during journeys of ziyarah. And as you approach a holy shrine, it is recommended to walk in short steps, with tranquillity and gravity, to be submissive, to incline your head, and to avoid looking upwards or to the sides. So leave the phone in your pocket. Let the conversation with your companions fall quiet as the minarets come closer. Walk slowly. You are coming to someone's house.
 
 ---
 
@@ -104,11 +102,11 @@ O Allah, I believe in the sanctity of the owner of this holy shrine in his absen
 
 They can see my place. They can hear my words. They respond to my greetings. You are not walking into a museum. You are asking to be let into the presence of someone who knows you are there.
 
-The prayer goes on to ask permission three times over. First from God. Then from the Prophet. Then from the angels who are appointed to that blessed place. And then it asks, quite simply, *a-adkhulu ya rasulallah*. May I enter, O Messenger of Allah? May I enter, O angels of Allah who reside in this shrine?
+The prayer goes on to ask permission three times over. First from God. Then from the Prophet. Then from the angels who are appointed to that blessed place. And then it asks, quite simply, *a-adkhulu ya rasulallah*. May I enter, O Messenger of Allah? May I enter, O angels of Allah, the intimate, the residing in this shrine?
 
 And it ends with a line of real humility. If I do not deserve such permission, then you are worthy of conferring it upon me.
 
-The full text is in your Mafatih, and in your group's booklet. If you cannot read it all at the door, the duas.org edition of the Medina rites gives a short form. At any door of the mosque, say *a-adkhulu ya rasulallah, a-adkhulu ya Fatimah*. May I enter, O Messenger of Allah? May I enter, O Fatimah?
+The full text is in your Mafatih, and in your group's booklet. If you cannot read it all at the door, there is a short form, given in some editions of the Medina rites. At any door of the mosque, say *a-adkhulu ya rasulallah, a-adkhulu ya Fatimah*. May I enter, O Messenger of Allah? May I enter, O Fatimah?
 
 ---
 
@@ -116,13 +114,13 @@ The fourth thing is the step across the threshold. The Mafatih says you may ente
 
 *Bismillahi wa billahi wa fi sabilillahi wa 'ala millati rasulillah.* In the Name of Allah I begin, in Allah I trust, on the way of Allah I proceed, and on the norm of the Messenger of Allah.
 
-The Mafatih then says to repeat *Allahu akbar*, God is greater, one hundred times. The duas.org notes add a gentler version: at least once a day, when you have chosen your place in the mosque for worship, say *Allahu akbar* a hundred times there.
+The Mafatih then says to repeat *Allahu akbar*, God is greater, one hundred times. A gentler practice is also given: at least once a day, when you have chosen your place in the mosque for worship, say *Allahu akbar* a hundred times there.
 
-The fifth thing is the prayer of greeting. Two rak'ahs, called *tahiyyat al-masjid*, the greeting of the mosque. The duas.org notes say to pray it if you are not about to pray another prayer straight away.
+The fifth thing is the prayer of greeting. Two rak'ahs, called *tahiyyat al-masjid*, the greeting of the mosque. It is given for when you are not about to pray another prayer straight away.
 
 And then, the Mafatih says, you may walk towards the chamber where the Prophet lies, and greet him. That walk, and those words, are the subject of Track 8.
 
-One practical note. Sayyid Sistani rules that a woman in her period may not enter the Prophet's Mosque. If that is your situation during your days in Medina, you have not lost your visit. The Prophet is informed of the greeting of those who greet him wherever they are, as the Mafatih puts it. Greet him from outside, from your hotel window, from the courtyard gate. We will come back to this in Track 8.
+One practical note. Sayyid Sistani rules that a woman in her period may not enter the Prophet's Mosque. If that is your situation during your days in Medina, you have not lost your visit. The Prophet is informed about the greeting of those who greet him wherever they are, as the Mafatih puts it. Greet him from outside, from your hotel window, from the courtyard gate. We will come back to this in Track 8.
 
 ---
 

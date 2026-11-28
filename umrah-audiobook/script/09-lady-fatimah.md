@@ -14,13 +14,13 @@ A goat's passage. A gap no wider than a narrow lane in a village. Her door and h
 
 Another report in al-Kafi, which al-Majlisi grades as sound, places her house between the house of the Prophet and the door that faced the alley towards al-Baqi'. You heard in Track 7 that the Rawdah, the garden, lies between the Prophet's house and his pulpit. So the garden runs up to her door.
 
-Today, as far as anyone can tell, that ground lies inside the wall that encloses the Prophet's chamber, behind it. You will not see the house. But you know roughly where it was. The pillar of the night prayer, with its marble plaque, stands behind Fatimah's house. And the Station of Gabriel, where the archangel waited for permission, lies at the door leading to her house. The duas.org edition of the Mafatih says it is below the spout of the house of Fatimah. So the angel who brought the revelation waited for permission at her house.
+Today, as far as anyone can tell, that ground lies inside the wall that encloses the Prophet's chamber, behind it. You will not see the house. But you know roughly where it was. The pillar of the night prayer, with its marble plaque, stands behind Fatimah's house. And the Station of Gabriel, where the archangel waited for permission, lies at the door leading to her house. Some editions of the Mafatih add that it is below the spout of the house of Fatimah. So the angel who brought the revelation waited for permission at her house.
 
 And this house was not just next to the garden. It was honoured even above it. Imam al-Sadiq, peace be upon him, was asked which is better, to pray in the house of Fatimah, or in the Rawdah. In a report graded reliable, he answered: Performing prayer in the house of Fatimah is more virtuous. In another report, he was asked whether 'Ali's house was one of the Prophet's houses. Yes, it is, he said. In fact, it is the best of them. And Sayyid Sistani, today, counts the house of 'Ali and Fatimah among the places later brought into the mosque where prayer is likely better than elsewhere in it.
 
 ---
 
-Now her life in this city. I will tell it briefly, from what the sources give us.
+Now her life in this city. I will tell it briefly.
 
 She came to Medina in the journey of the Fatimahs that you heard about in Track 6, with 'Ali and his mother. She was the wife of 'Ali, and the mother of al-Hasan and al-Husayn. In the words of her ziyarah, they are the two chiefs of the youth of Paradise.
 
@@ -34,11 +34,11 @@ She lived her married life a goat's passage from her father's door. And then her
 
 After her father's death she did not live long. Al-Kafi records that she lived seventy-five days after the death of her father, and that she died when she was eighteen years and seventy-five days old. Other reports in our tradition give a longer span, but this is the one al-Kafi gives. The Mafatih gives the date of her death as the third of Jumada al-Akhirah, in the eleventh year after the Hijrah.
 
-Those seventy-five days were days of grief. A report in al-Kafi, which al-Majlisi grades as sound, says this. During this time, she was never seen laughing or smiling. Every week she would go twice to the graves of the martyrs, once on Monday and once on Thursday, and say: There was the Messenger of Allah, and there were the pagans.
+Those seventy-five days were days of grief. A report in al-Kafi, which al-Majlisi grades as sound, says this. During this time, she was never seen laughing or smiling. Every week she would go twice to the gravesites of the martyrs, once on Monday and on Thursdays, and say: There was the Messenger of Allah, and there were the pagans.
 
 That is, she went out to Uhud, to the place where her father had stood in battle, and where his uncle Hamzah lay. As if she were showing the field to herself again. Here he was. There they were. As if, by saying where he had stood, she could keep him standing.
 
-The Mafatih adds a witness. A man called Mahmud ibn Labid went to the tomb of Hamzah one day, and found her there, weeping. He asked her why. She said: O Abu 'Amr, I have had to experience the misfortune of losing the best of all fathers, the Messenger of Allah. And then she said: Oh! How I miss the Messenger of Allah! If one dies, his mention begins to fade away. But the mention of my father is always increasing.
+The Mafatih adds a witness. A man called Mahmud ibn Labid went to the tomb of Hamzah one day, and found her there, weeping. She said: O Abu 'Amr, I have had to experience the misfortune of losing the best of all fathers, the Messenger of Allah. And then she said: Oh! How I miss the Messenger of Allah! If one dies, his mention begins to fade away. But the mention of my father is always increasing.
 
 When you go to Uhud, in Track 11, remember that you are following her footsteps there.
 
@@ -54,9 +54,9 @@ These are words of greeting, not of argument. They are said at her grave, to her
 
 Then her death, and her burial. Al-Kafi reports it like this. When Fatimah passed away, Amir al-Mu'minin 'Ali buried her secretly, and camouflaged the location of her grave. Then he stood up, turned his face towards the grave of the Messenger of God, and spoke to him.
 
-You heard his words in the last track, as Nahj al-Balagha gives them. Salutations to you, Messenger of God, from me and from your daughter, who has come to stay with you, who has joined you so swiftly. And there is one more line in that passage which belongs here, because it is the closest the sources come to telling us why. Your daughter will inform you, so press her to answer, and find out from her what has happened to us, so soon, when your memory was still fresh among the people.
+You heard his words in the last track, as Nahj al-Balagha gives them. Salutations to you, Messenger of God, from me and from your daughter, who has come to stay with you, who has joined you so swiftly. And there is one more line in that passage which belongs here, because it is the closest our tradition comes to telling us why. Your daughter will inform you, so press her to answer, and find out from her what has happened to us, so soon, when your memory was still fresh among the people.
 
-So the grave is hidden because 'Ali hid it. The sources tell us he did. They do not lay out his reasons. They leave his words at her father's grave, and the words of her ziyarah. In our tradition, the hidden grave has itself become part of her story. In the middle of this crowded city, the grave of the Prophet's daughter has no marker. Every pilgrim who asks where she lies is standing at the edge of the question 'Ali left with her father. What has happened to us?
+So the grave is hidden because 'Ali hid it. Our tradition tells us he did. It does not lay out his reasons. It leaves his words at her father's grave, and the words of her ziyarah. In our tradition, the hidden grave has itself become part of her story. In the middle of this crowded city, the grave of the Prophet's daughter has no marker. Every pilgrim who asks where she lies is standing at the edge of the question 'Ali left with her father. What has happened to us?
 
 ---
 
@@ -96,23 +96,23 @@ Then the longer ziyarah. Its greetings name her by her father, one after another
 
 Peace be upon you, O daughter of the most beloved of Allah. Peace be upon you, O daughter of the best of Allah's creatures. Peace be upon you, O doyenne of all women of the world. Peace be upon you, O mother of al-Hasan and al-Husayn, the two chiefs of the youth of Paradise.
 
-And then, near its end, a testimony that is quiet and very strong. I bear witness that you have spent your life with full awareness of your duty towards your Lord.
+And then, after its greetings, a testimony that is quiet and very strong. I bear witness that you have spent your life with full awareness of your duty towards your Lord.
 
 The full text of both is in your Mafatih and your group's booklet.
 
-After the ziyarah, the duas.org edition of the Mafatih says, pray two rak'ahs and gift their reward to her soul, and then recite a long du'a, which is in your book. And the Mafatih reports her own words about what her father told her: If one invokes Almighty Allah's blessings upon you, Almighty Allah will forgive him, and will join him to me in Paradise, wherever I am. Shaykh al-Tusi says the narrations on the reward of visiting her are too numerous to count.
+After the ziyarah, it is recommended to pray two rak'ahs and gift their reward to her soul, and then to recite a long du'a, which is in your book. And the Mafatih reports her own words about what her father told her: If one invokes Almighty Allah's blessings upon you, Almighty Allah will forgive him, and will join him to me in Paradise, wherever I am. Shaykh al-Tusi says the narrations on the reward of visiting her are too numerous to count.
 
-The du'a after those two rak'ahs is long, but listen to how it begins. In the English of that edition: O Allah, I do turn my face to You seeking the mediation of our Prophet, Muhammad, and of his Household. Then it asks God by His Greatest Name, the Name by which Abraham called the birds, and they responded. And by His Great Name, by which He said to the fire, Be cold and peace for Abraham, and the fire became cold and peace. You are asking God, through her, by the Names that turned fire cold. Bring Him whatever is burning in you.
+The du'a after those two rak'ahs is long, but listen to how it begins. In its English: O Allah, I do turn my face to You seeking the mediation of our Prophet, Muhammad, Allah's blessings be upon him and his Household, and of his Household, Your blessings be upon them. Then it asks God by His Greatest Name, the Name by which Abraham called the birds, and they responded. And by His Great Name, by which He said to the fire, Be cold and peace for Abraham, and the fire became cold and peace. You are asking God, through her, by the Names that turned fire cold. Bring Him whatever is burning in you.
 
 ---
 
-There is also a salawat for her, a short prayer of blessing, in the same edition of the Mafatih. It is worth learning, because you can say it anywhere in the mosque, whenever you think of her. It begins:
+There is also a salawat for her, a short prayer of blessing, found in editions of the Mafatih. It is worth learning, because you can say it anywhere in the mosque, whenever you think of her. It begins:
 
 *Allahumma salli 'ala al-siddiqati Fatimata al-zakiyyah.* O Allah, send blessings upon the veracious and immaculate lady Fatimah.
 
 It calls her the most beloved of God's Prophet, and the mother of His chosen ones, the one He selected and chose from among the women of the worlds. It does not pretend that her life was easy. It asks God to take up her cause against those who wronged her and belittled her right. It leaves that with God, where it belongs. And then it turns to blessing again, and its last lines are very gentle.
 
-Bless her and her mother, it says, with such blessings that confer honour upon her father Muhammad, and delight the eyes of her offspring. And convey to them, at this very hour, the most excellent greeting and salutation from me.
+Endow her and her mother, it says, with such blessings that confer honour upon her father Muhammad, Allah's blessings be upon him, and delight the eyes of her offspring. And convey to them, at this very hour, the most excellent greeting and salutation from me.
 
 Her mother is Lady Khadijah, who lies in Makkah, in the cemetery we will come to in Track 23. So in one breath, here in Medina, you greet the mother in Makkah, the father under the Green Dome, and the children in al-Baqi'. At this very hour, from me.
 
