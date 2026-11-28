@@ -94,7 +94,7 @@ Praise be to Allah, Whose determination cannot be repelled by anything, Whose gi
 
 ---
 
-The Du'a 'Arafah is very long. It is attributed to Imam al-Husayn, and it has come down to us in the books of supplication. The English I will read is the translation from duas.org. I will not read all of it. I will walk you through some of its lines, so that when you come to read it yourself, you will recognise them like friends.
+The Du'a 'Arafah is very long. It is attributed to Imam al-Husayn, and it has come down to us in the books of supplication. I will not read all of it, and the English I will read is one common translation. I will walk you through some of its lines, so that when you come to read it yourself, you will recognise them like friends.
 
 Early on, the Imam turns to the place itself, and to the House he is facing.
 
