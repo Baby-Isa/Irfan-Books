@@ -16,7 +16,7 @@ And there is a gift in coming here first. You will arrive at the Ka'bah having a
 
 ---
 
-Now the map. We will build it in layers, as always, starting with the land.
+Now the map. You heard its outline in Track 2. Here we fill it in, in layers, as always, starting with the land.
 
 Think of the western side of Arabia, the Hijaz, as a long strip of dark mountains running down beside the Red Sea. Makkah sits in those mountains, towards the south. Medina sits further north, roughly four hundred and fifty kilometres by the railway that links them. Jeddah, the port, is about three hundred and sixty kilometres south of here, down on the coast. The sea itself lies well over a hundred and fifty kilometres to the west. So Medina is an inland city.
 
@@ -84,7 +84,7 @@ And there is a privilege that belongs only to this city. The Mafatih reports Ima
 
 Now let us arrive, and walk together to the door of the mosque. I will give you the steps in order.
 
-The first thing is the bath. The Mafatih says: When you arrive in the holy city of al-Madinah, you may bathe yourself, preparing yourself for the ziyarah. A *ziyarah* is a visit to a holy person, living or departed, and the words you say there. Sayyid Sistani's office notes that the ghusl which is clearly established in Medina is the ghusl for bidding farewell to the Prophet's grave, before you leave. A general ghusl for entering the Prophet's Mosque is not established. So if you bathe on arrival, as the Mafatih suggests, do it *raja'an*. That means in the hope that it is wanted, without claiming that it is certainly commanded. 
+The first thing is the bath. The Mafatih says: When you arrive in the holy city of al-Madinah, you may bathe yourself, preparing yourself for the ziyarah. A *ziyarah* is a visit to a holy person, living or departed, and the words you say there. Sayyid Sistani's office notes that the ghusl which is clearly established in Medina is the ghusl for bidding farewell to the Prophet's grave, before you leave. A general ghusl for entering the Prophet's Mosque is not established. So if you bathe on arrival, as the Mafatih suggests, do it *raja'an*. That means in the hope that it is wanted, without claiming that it is certainly commanded.
 
 The second thing is the walk. The Mafatih has a list of courtesies for anyone on a journey of visitation. Two of them belong here. It is advisable, it says, to avoid vain language, disputes and heated discussions during journeys of ziyarah. And as you approach a holy shrine, it is recommended to walk in short steps, with tranquillity and gravity, to be humble, to incline your head, and to avoid looking upwards or to the sides. So leave the phone in your pocket. Let the conversation with your companions fall quiet as the minarets come closer. Walk slowly. You are coming to someone's house.
 

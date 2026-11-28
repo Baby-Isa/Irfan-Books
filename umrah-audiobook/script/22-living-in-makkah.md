@@ -82,9 +82,9 @@ One more practical point, because groups often drive out of the Haram on a ziyar
 
 Now, the Hijr Isma'il.
 
-You have walked round it on every circuit, outside its low curved wall. As we heard in the earlier tracks, our tradition holds that Hajar lies there, and prophets with her. At the time of writing, the authorities have announced set hours when pilgrims may go inside the Hijr. Women may enter in the early morning, from six until nine. Men may enter late at night, from ten until one. Those times were announced in the summer of 2026, and nothing I have found says whether a permit is needed. So check with your group leader before you go.
+You have walked round it on every circuit, outside its low curved wall. As we heard in the earlier tracks, our tradition holds that Hajar lies there, and prophets with her. At the time of writing, the authorities have announced set hours when pilgrims may go inside the Hijr. Women may enter in the early morning, from six until nine. Men may enter late at night, from ten until one. Those times were announced in the summer of 2026, and it is not clear whether a permit is needed. So check with your group leader before you go.
 
-If you do get inside, you are in the place where Hajar was laid to rest. There is a ziyarah that pilgrims recite there. It begins with Isma'il. Peace be upon our master, Ishmael, the slain for Allah, and son of Abraham, the Friend of Allah. And near the end it turns to her. Peace be upon you and upon your mother, the pure and steadfast, namely Hagar. Its source is not given on the page where it is printed, so take it as a greeting of love, not as a text from the Imams.
+If you do get inside, you are in the place where Hajar was laid to rest. There is a ziyarah that pilgrims recite there. It begins with Isma'il. Peace be upon our master, Ishmael, the slain for Allah, and son of Abraham, the Friend of Allah. And near the end it turns to her. Peace be upon you and upon your mother, the pure and steadfast, namely Hagar. It is not traced back to the Imams, so take it as a greeting of love, not as a text from them.
 
 ---
 

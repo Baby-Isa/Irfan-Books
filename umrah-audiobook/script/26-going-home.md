@@ -20,7 +20,7 @@ O Allah! have mercy on Muhammad, Your slave, Messenger, Prophet, Trusted, Belove
 
 ---
 
-There is a longer farewell prayer that many pilgrims know. It is printed on duas.org without a source, so take it as a prayer that the community has loved, not as a text from the Imams. But some of its lines say exactly what the heart wants to say on this day.
+There is a longer farewell prayer that many pilgrims know. It is printed on duas.org with no chain back to the Imams, so take it as a prayer that the community has loved, not as a text from them. But some of its lines say exactly what the heart wants to say on this day.
 
 O Allah, return me successful, prosperous, with answered prayers, with the best of what any of Your guests return with.
 
@@ -68,7 +68,7 @@ Many groups take a coach from Makkah down to Jeddah, which lies about seventy ki
 
 Jeddah airport has changed recently. At the time of writing, a new Terminal 4 opened in the autumn of 2026, with an area set aside for group check-in for Umrah pilgrims, and some airlines have moved terminals. So check with your group and your airline which terminal you are flying from.
 
-If you want to take Zamzam home, ask your group and your airline what is allowed. The rules change, and I have not been able to confirm them. And your group leader will be following the Foreign Office's travel advice for Saudi Arabia, so listen to them about the journey to the airport and the timing.
+If you want to take Zamzam home, ask your group and your airline what is allowed. The rules change from season to season. And your group leader will be following the Foreign Office's travel advice for Saudi Arabia, so listen to them about the journey to the airport and the timing.
 
 The courtesies of the road that we heard before you left still hold on the way home. Help your companions with their bags. Wait for the slow ones. The group that brought you here is going home tired, and a small kindness on the last day is remembered for a long time.
 
@@ -84,7 +84,7 @@ An arrival before your Lord. A flight from your sins. That is what you have just
 
 ---
 
-People often ask how they can know that their pilgrimage was accepted. The books we have drawn on in this series do not give a checklist of signs. What they give instead is something to do.
+People often ask how they can know that their pilgrimage was accepted. There is no simple checklist of signs. What our tradition gives instead is something to do.
 
 Near the end of its chapter on pilgrimage, the Lantern of the Path says this. Be consistent in the conditions of your pilgrimage, and fulfil the contract you have made with your Lord.
 

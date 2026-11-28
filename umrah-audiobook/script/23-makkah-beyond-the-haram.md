@@ -48,7 +48,7 @@ You see what I see, and hear what I hear. That is how close he was. When you loo
 
 ---
 
-If you want to climb, a few practical words. At the time of writing, there is a cultural district at the foot of the mountain, with a museum of the Holy Qur'an that opened in 2025. Part of the path has been paved. A cable car has been announced, but I have not found confirmation that it is running. The cave is small, and queues form at busy times. Start early, before the heat, and carry water. Visiting the cave is not part of the Umrah, and most Muslims do not treat it as part of the pilgrimage. It is a place of memory, not a rite. If your knees or your heart are not up to it, look at it from below and lose nothing that matters.
+If you want to climb, a few practical words. At the time of writing, there is a cultural district at the foot of the mountain, with a museum of the Holy Qur'an that opened in 2025. Part of the path has been paved. A cable car has been announced, but it is not clear that it is running. The cave is small, and queues form at busy times. Start early, before the heat, and carry water. Visiting the cave is not part of the Umrah, and most Muslims do not treat it as part of the pilgrimage. It is a place of memory, not a rite. If your knees or your heart are not up to it, look at it from below and lose nothing that matters.
 
 ---
 
@@ -80,7 +80,7 @@ The searchers came close. Subhani's history, drawing on an early biography, repo
 
 So these two places belong together. Here in Makkah, one man lay down in a bed to be killed in another's place. And out on the mountain, the One for whom he did it hid behind a spider's web. God protects in strange ways. Sometimes with a man's courage, and sometimes with a thread.
 
-The climb up Thawr is steep. It takes around an hour and a half to two hours. I have not found any current rules on access. If your group does not go, you can look south from your hotel and say the verse to yourself. Allah is indeed with us.
+The climb up Thawr is steep. It takes around an hour and a half to two hours. Access rules can change, so ask your guide. If your group does not go, you can look south from your hotel and say the verse to yourself. Allah is indeed with us.
 
 ---
 
@@ -92,7 +92,7 @@ They stayed there for about two to three years. Food was scarce. The hardship be
 
 Think of who was inside. The Prophet. Khadijah, who had given her wealth to his mission, now going without. Abu Talib, guarding his nephew. And 'Ali. The first Muslims were not tested in a battle first. They were tested by hunger, in a valley, with the city going about its business outside.
 
-Today, the valley lies under the eastern expansions of the Haram, near what was once the old market called Suq al-Layl. There is no marker that I can confirm. When you walk out of the mosque on that side, you are walking near it. That is all we can say.
+Today, the valley lies under the eastern expansions of the Haram, near what was once the old market called Suq al-Layl. No marker is known to show the place. When you walk out of the mosque on that side, you are walking near it. That is all we can say.
 
 ---
 
@@ -110,7 +110,7 @@ Here lie members of the Prophet's own family, among them the two who stood by hi
 
 Once, the graves here had domes over them. A traveller named Evliya Çelebi once described seventy-five domed tombs. In 1925 and 1926 they were removed, in the same years as the domes of al-Baqi' in Medina, which we heard about in that track. Photographs survive of Khadijah's tomb as it was before. Today the graves are open to the sky, and unmarked.
 
-At the time of writing, I have not been able to confirm the current rules for visiting. It is reported that the cemetery is often closed, or can only be seen from outside. Whether women may enter is a matter for your group's guide. If you can only stand at the wall, stand at the wall, and greet them from there.
+At the time of writing, the current rules for visiting are not clear. It is reported that the cemetery is often closed, or can only be seen from outside. Whether women may enter is a matter for your group's guide. If you can only stand at the wall, stand at the wall, and greet them from there.
 
 ---
 

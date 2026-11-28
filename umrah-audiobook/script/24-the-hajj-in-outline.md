@@ -158,7 +158,7 @@ Now Ibrahim.
 
 The sacrifice at Mina goes back to him. The Qur'an tells it. Ibrahim said to his son, My son! I see in dreams that I am sacrificing you. See what you think. And the son said, Father! Do whatever you have been commanded. If Allah wishes, you will find me to be patient.
 
-So when they had both surrendered to Allah's will, and he had laid him down on his forehead, God called to him. You have indeed fulfilled your vision! Thus indeed do We reward the virtuous. This was indeed a manifest test. Then We ransomed him with a great sacrifice.
+So when they had both surrendered to Allah's will, and he had laid him down on his forehead, We called out to him, O Abraham! You have indeed fulfilled your vision! Thus indeed do We reward the virtuous. This was indeed a manifest test. Then We ransomed him with a great sacrifice.
 
 Our books place this story on the very ground of the Hajj. In the report of Ibrahim's Hajj in al-Kafi, it was as he stood on al-Mash'ar al-Haram, at Muzdalifah, that God commanded him to slaughter his son. And Imam al-Baqir, in a report al-Majlisi grades as good, says that he meant to do it in Mina, near the middle of the three walls. That is the place, the Imam adds, where long afterwards the mother of the Prophet conceived him.
 
@@ -166,7 +166,7 @@ And then one verse, which is the key to the whole sacrifice. It is not their fle
 
 Ibrahim was asked for the dearest thing he had, and he did not hold back. The animal at Mina is a sign of that. What reaches God is not the meat. It is the readiness. The Lantern says it in one line. Slit the throat of passion and greed in the sacrifice.
 
-People sometimes tell a story about Ibrahim being tempted by Satan at the three places where the walls now stand. That story is not in the sources this series draws on, so I will leave it there. What the sources do give is enough. The pebble is thrown at what is base in us. The Lantern again: stone your appetites, baseness, vileness, and blameworthy actions.
+People sometimes tell a story about Ibrahim being tempted by Satan at the three places where the walls now stand. Here we will keep to what the Lantern and the Qur'an give us, and that is enough. The pebble is thrown at what is base in us. The Lantern again: stone your appetites, baseness, vileness, and blameworthy actions.
 
 ---
 
@@ -188,7 +188,7 @@ On the eighth of Dhul-Hijjah, the day of Tarwiyah, the pilgrims put on ihram and
 
 Our tradition understands that he left so that the sanctity of the House would not be broken by his blood. He would not let the Haram be the place where he was taken. He preferred the bank of the Euphrates. And so the Hajj that year went on without him, while he travelled the road that ended at Karbala.
 
-His most famous supplication, the Du'a 'Arafah, was spoken on 'Arafat. But since he left Makkah before 'Arafah that year, it must come from an earlier Hajj. Our sources do not say which year. We will hear it in the next track.
+His most famous supplication, the Du'a 'Arafah, was spoken on 'Arafat. But since he left Makkah before 'Arafah that year, it must come from an earlier Hajj. Which year, we do not know. We will hear it in the next track.
 
 Every Hajj since then has an echo in it. The pilgrims walk east on the eighth. And somewhere in the heart of every follower of the Ahl al-Bayt, someone is also walking the other way.
 
