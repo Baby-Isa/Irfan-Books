@@ -2,7 +2,7 @@
 
 We have come out of the Prophet's Mosque on its eastern side, by the old way that the reports call the door of al-Baqi'. In front of you, just beyond the mosque's courtyards, is a wide walled space of bare earth and low stones. There are no domes. There is hardly a marker. This is al-Baqi', the oldest Islamic cemetery of Medina, and four of our Imams lie here.
 
-In this track we will visit al-Baqi'. Then we will go out of the city by coach, to the mountain of Uhud, the first mosque at Quba, the mosque where the qiblah turned, and the field of the Trench.
+In this track we visit al-Baqi', and then go out by coach to Uhud, Quba, the mosque where the qiblah turned, and the Trench.
 
 ---
 
@@ -10,9 +10,9 @@ Its full old name is *Baqi' al-Gharqad*, the Baqi' of the boxthorn. When the Pro
 
 The four Imams lie together, in one place. The Mafatih gives their ziyarah under a single heading: al-Hasan al-Mujtaba, 'Ali Zayn al-Abidin, Muhammad al-Baqir, and Ja'far al-Sadiq. An uncle, his nephew, the nephew's son, and his grandson. Four generations of the Prophet's family, side by side. Let me give you a few lines for each, so that you know who you are greeting.
 
-The first is Imam al-Hasan, the son of 'Ali and Fatimah. The Prophet promised something to anyone who stands where you will stand. In the Amali of Shaykh al-Saduq, the Prophet says: Whomever visits him in his Baqi', his feet will be firm on the Path on the Day that the feet will falter. The Path is the bridge of the Day of Judgement. You come to al-Hasan's grave, and he holds your feet steady on that day.
+The first is Imam al-Hasan, the son of 'Ali and Fatimah. The Prophet promised something to anyone who stands where you will stand. In the Amali of Shaykh al-Saduq, the Prophet says: Whomever visits him in his Baqi', his feet will be firm on the Path on the Day that the feet will falter. The Path, the Sirat, is the bridge of the Day of Judgement. You come to al-Hasan's grave, and he holds your feet steady on that day.
 
-The second is Imam 'Ali ibn al-Husayn, Zayn al-Abidin, also called al-Sajjad. Both names speak of his worship. He was the son of Imam al-Husayn, the master of martyrs. The Mafatih keeps one small story about him. It is narrated that he used to travel with people who did not know him, so that he could serve them, because if they knew him, they would not let him serve them. When you are tired on your own journey, and someone in your group needs help, remember him.
+The second is Imam 'Ali ibn al-Husayn, Zayn al-Abidin, also called al-Sajjad. Both names speak of his worship. He was the son of Imam al-Husayn, the master of martyrs. The Mafatih keeps one small story about him. It is narrated that he used to travel with people who had not met him before, and so did not know him, so that he could serve them. When someone in your group needs help, remember him.
 
 The third is Imam Muhammad al-Baqir, the son of Zayn al-Abidin, and he lies in his father's grave. His ziyarah calls him a teacher. Peace be upon you, it says, O one who opened the knowledge of Allah. It was Imam al-Baqir who said, in a report you heard in Track 4, that people are commanded to come to these stones, to perform tawaf, and then to come to us. You have come to him.
 
@@ -24,7 +24,7 @@ A martyr. A man of prostration. A teacher. And the one whose name our school car
 
 Around them lie others. Here are three.
 
-Fatimah bint Asad, the mother of Imam 'Ali, who walked from Makkah to Medina. Her ziyarah greets her: Peace be upon you, O one who looked after Muhammad, the seal of the Prophets. Al-Kafi tells, in a report that al-Majlisi grades as weak, so I tell it as a report, that when she died the Prophet shrouded her in one of his own shirts, carried her bier on his own shoulder, and went down into the grave and lay down in it.
+Fatimah bint Asad, the mother of Imam 'Ali, who came from Makkah in the caravan with her son. Her ziyarah greets her: Peace be upon you, O one who looked after Muhammad, the seal of the Prophets. Al-Kafi tells, in a report that al-Majlisi grades as weak, so I tell it as a report, that when she died the Prophet shrouded her in one of his own shirts, carried her bier on his own shoulder, and went down into the grave and lay down in it.
 
 Umm al-Banin, the wife of Imam 'Ali, and the mother of al-'Abbas. Four of her sons gave their lives with Imam al-Husayn on the day of 'Ashura. She lies here in Medina, far from where they fell.
 
@@ -34,9 +34,9 @@ Many others lie here, the Prophet's aunts, his wives, his foster-mother, and com
 
 ---
 
-For most of Islamic history, this cemetery did not look as it looks now. In the early twentieth century, a visitor counted sixteen domes in al-Baqi'. They were taken down twice. The first time was in eighteen hundred and six, and the Ottomans rebuilt them. The second time they were not rebuilt. By our reckoning, that was on the eighth of Shawwal, in the year thirteen forty-four after the Hijrah. That was the twenty-first of April, nineteen twenty-six. Many Shia Muslims remember the eighth of Shawwal every year as a day of sorrow. And at the time, both Sunni and Shia Muslims protested against the destruction.
+In the early twentieth century, a visitor counted sixteen domes in al-Baqi'. They were taken down twice. The first time was in eighteen hundred and six, and the Ottomans rebuilt them. The second time they were not rebuilt. By our reckoning, that was on the eighth of Shawwal, in the year thirteen forty-four after the Hijrah. That was the twenty-first of April, nineteen twenty-six. Many Shia Muslims remember the eighth of Shawwal every year as a day of sorrow. And at the time, both Sunni and Shia Muslims protested against the destruction.
 
-I tell you this so that you understand what you are looking at, not so that you will carry anger into the cemetery. The people who will stand beside you at the railings, and the guards who keep the paths, did not do it. They are your brothers. The Imams themselves, as their ziyarah says, forgave when they were belied and maltreated. Bring that spirit with you. The domes were for us, a way of marking love. The love is still here. You are bringing it with you.
+I tell you this so that you understand what you are looking at, not so that you will carry anger into the cemetery. The people who will stand beside you at the railings, and the guards who keep the paths, did not do it. They are your brothers. The Imams themselves, as their ziyarah says, forgave when they were belied and maltreated. Bring that spirit with you. The domes were for us, a way of marking love. The love is still here.
 
 ---
 
@@ -44,15 +44,13 @@ Now, how to visit today. This is the situation at the time of writing, and it ch
 
 The cemetery is usually opened twice a day, for a while after the dawn prayer and again after the afternoon prayer. Men can enter and walk the paths. For women, the reports conflict. Some say women may visit at certain times and in certain areas. Others say they may not enter at all. Your group leader will know the current rule. And if you cannot go in, you have lost nothing that matters. Many of our pilgrims, men and women alike, recite the ziyarah from outside the railings or from the mosque side.
 
-Inside, photography is not officially allowed. Keep your voice low. If a guard asks you to move on, move on, politely. Do not argue. And go often. The Mafatih says: As much as you can, you are recommended to visit the tombs of the Holy Prophet and Imams at al-Baqi' cemetery every day.
+Keep your voice low, and take no photographs. If a guard asks you to move on, move on, politely. And go often. The Mafatih says: As much as you can, you are recommended to visit the tombs of the Holy Prophet and Imams at al-Baqi' cemetery every day.
 
 Here is the visit in steps.
 
-The first step is to walk out on the eastern side of the mosque with your group, quietly, towards al-Baqi'.
+The first step is permission. At the gate, or at the railing, say the opening words. *Ya mawaliyya, ya abna'a rasulillah.* O my masters, sons of the Messenger of Allah. Then ask, *a-adkhulu ya mawaliyya?* May I enter, O my masters?
 
-The second step is permission. At the gate, or at the railing, say the opening words. *Ya mawaliyya, ya abna'a rasulillah.* O my masters, sons of the Messenger of Allah. Then ask, *a-adkhulu ya mawaliyya?* May I enter, O my masters?
-
-The third step is the greeting. The Mafatih tells you to face their graves, with your back to the qiblah, and say the common ziyarah from your book, or at least its first greetings.
+The second step is the greeting. The Mafatih tells you to face their graves, with your back to the qiblah, and say the common ziyarah from your book, or at least its first greetings.
 
 *Assalamu 'alaykum a'immatal-huda.* Peace be upon you, O Leaders of true guidance.
 
@@ -62,21 +60,19 @@ And then a testimony that I find very hard to say without stopping. I bear witne
 
 They called, and they were not answered. And now, all these centuries later, here you are, answering.
 
-The fourth step is your own words. Tell them why you have come. You do not have to be good to come here. You only have to be honest.
+The third step is your own words. Tell them why you have come. You do not have to be good to come here. You only have to be honest.
 
-The fifth step is the prayer. Shaykh al-Tusi says to pray eight rak'ahs of the ziyarah prayer, two for each of the four Imams. If you cannot do that at the cemetery, do it in the mosque.
+The fourth step is the prayer. Shaykh al-Tusi says to pray eight rak'ahs of the ziyarah prayer, two for each of the four Imams. If you cannot do that at the cemetery, do it in the mosque.
 
 And the last step is the farewell. In the Mafatih's English: Peace and Allah's mercy and blessings be upon you, O leaders to the true guidance. I entrust you with Allah, and send salutations to you. Then ask God to give you another chance to visit these holy graves.
 
 ---
 
-Now we leave the city centre. On one of your mornings in Medina, your group will take you out by coach. It is usually called the ziyarah tour. At the time of writing, there are no reliable published opening hours for these places, so let your group leader set the times. The order may differ from mine. Listen to the part for the place you are at.
-
-Take water, and something for your head. British travel-health advice warns that daytime temperatures can exceed thirty degrees, even in winter, and that desert sand can get very hot, so wear good shoes. And carry your Mafatih or your group's booklet.
+Now we leave the city centre. On one of your mornings in Medina, your group will take you out by coach on what is usually called the ziyarah tour. Let your group leader set the times, and listen to the part for the place you are at. Take water, something for your head, and good shoes. British travel-health advice warns that daytime temperatures can exceed thirty degrees, even in winter.
 
 ---
 
-Our first stop is Uhud. Mount Uhud is about five kilometres north of the Prophet's Mosque, a long mountain about seven and a half kilometres from end to end. Below it, on the plain, is a walled cemetery where the martyrs of the battle are buried. Close by is a low rocky hill. That is the archers' hill. Al-Bukhari reports the Prophet saying: This is Uhud, a mountain that loves us and is loved by us.
+Our first stop is Uhud. Mount Uhud is about five kilometres north of the Prophet's Mosque, a long mountain about seven and a half kilometres from end to end. Below it, on the plain, is a walled cemetery where the martyrs of the battle are buried. Close by is a low rocky hill. That is the archers' hill.
 
 The battle took place in the month of Shawwal, in the third year after the Hijrah. An army of about three thousand came from Makkah. The Prophet had about seven hundred. On the low hill, he placed fifty archers, and gave them a clear order. Al-Bukhari reports it. Do not leave this place. If you should see us conquering the enemy, do not leave this place. And if you should see them conquering us, do not come to help us.
 
@@ -102,7 +98,7 @@ Hamzah's ziyarah is in your Mafatih. The Mafatih gives a saying of the Prophet b
 
 *Assalamu 'alayka ya khayrash-shuhada'.* Peace be upon you, O best of martyrs.
 
-And then come the lines that are about you. In the Mafatih's English: I have come to you from a far distance. From the other side of the world. After the ziyarah, the Mafatih says, turn towards the qiblah and pray two rak'ahs.
+And then come the lines that are about you. In the Mafatih's English: I have come to you from a far distance. You have, from the other side of the world. After the ziyarah, the Mafatih says, turn towards the qiblah and pray two rak'ahs, and then recite Surah al-Qadr as many times as you can.
 
 And remember who came here before you. Lady Fatimah, in the days after her father's death, came out to these graves and wept here. It was here, at Hamzah's grave, that she said: the mention of my father is always increasing. You are standing where she stood.
 
@@ -110,9 +106,9 @@ And remember who came here before you. Lady Fatimah, in the days after her fathe
 
 Our second stop is Quba, a few kilometres outside the old city. The Prophet stopped here first, and laid the foundations of a mosque. He waited here for 'Ali. It is thought to be the first mosque ever built. The building you will see is new, rebuilt in the nineteen eighties.
 
-The Qur'an, in Surah al-Tawbah, speaks of a mosque like this. In Qara'i's translation: A mosque founded on Godwariness from the very first day is worthier that you stand in it for prayer. Therein are men who love to keep pure, and Allah loves those who keep pure. Our tradition says this is Quba. Imam al-Sadiq says, in a report in al-Kafi graded as good as sound: It is the Masjid which was built with pious intentions from the first day. Some scholars understand the verse differently, but this is the reading of the Ahl al-Bayt.
+The Qur'an, in Surah al-Tawbah, speaks of a mosque like this. In Qara'i's translation: A mosque founded on Godwariness from the very first day is worthier that you stand in it for prayer. Therein are men who love to keep pure, and Allah loves those who keep pure. Our tradition says this is Quba. Some scholars understand the verse differently, but this is the reading of the Ahl al-Bayt.
 
-What to do here is simple. The Mafatih says that to visit this mosque and offer two rak'ahs in it brings the reward of an Umrah. You are about to perform an Umrah. Here is a small one, first. And al-Bukhari reports that the Prophet used to go to the mosque of Quba every Saturday, sometimes walking and sometimes riding. If your days in Medina include a Saturday, you could come back on your own.
+What to do here is simple. The Mafatih says that to visit this mosque and offer two rak'ahs in it brings the reward of an Umrah. You are about to perform an Umrah. Here is a small one, first. And al-Bukhari reports that the Prophet used to go to the mosque of Quba every Saturday, sometimes walking and sometimes riding.
 
 ---
 

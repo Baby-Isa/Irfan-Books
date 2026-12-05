@@ -32,7 +32,7 @@ The water they had with them ran out.
 
 Imam al-Sadiq continues the story. When water depleted and the child became thirsty, she moved and climbed on Safa, and called aloud: Is there anyone in the wilderness to provide relief?
 
-She came down from Safa and went across to Marwa, and there she climbed up and called again. And again nobody answered.
+She came down from Safa and went across to Marwa, and there she climbed up and called again. Nobody answered.
 
 In a second report, also in al-Kafi and also graded good, the Imam tells us what she did then. She went back to Safa, and did the same thing, again and again, seven times. She did not sit down and wait. She did not give up on her son.
 

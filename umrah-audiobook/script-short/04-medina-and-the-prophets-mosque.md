@@ -8,9 +8,7 @@ Some reports prefer the other order, but their chains are weak, and either order
 
 ---
 
-Now the map. Medina lies in the north of the land, inland, on high ground where three valleys meet, with palm groves in the middle of dry mountains, and fields of black lava around them.
-
-Use the Prophet's Mosque as our fixed point in the centre. Masjid al-Shajarah, where you will put on your ihram, is about seven kilometres to the south-west, on the road to Makkah. Mount Uhud, Quba and the Mosque of the Two Qiblahs lie around the city, and we will go out to them in Track 6.
+You placed Medina on the map in Track 1. Now use the Prophet's Mosque as our fixed point in the centre. Masjid al-Shajarah, where you will put on your ihram, is about seven kilometres to the south-west, on the road to Makkah. Mount Uhud, Quba and the Mosque of the Two Qiblahs lie around the city, and we will go out to them in Track 6.
 
 The city is a sanctuary. Imam 'Ali, peace be upon him, says, in a report that al-Majlisi grades as sound: Makkah is the sacred place of Allah, and al-Madinah is the sacred place of the Messenger of Allah. You do not need ihram to enter Medina. But Sayyid Sistani rules that inside its sanctuary, cutting its trees and hunting are forbidden.
 
