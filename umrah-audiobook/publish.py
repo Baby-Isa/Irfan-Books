@@ -206,13 +206,19 @@ def write_feed(episodes, path):
     ET.ElementTree(rss).write(path, encoding="utf-8", xml_declaration=True)
 
 
+def track_range(part):
+    if part["first"] == part["last"]:
+        return f"track {part['first']}"
+    return f"tracks {part['first']}–{part['last']}"
+
+
 def write_index(episodes, parts, complete_seconds, path):
     full_text_line = "" if SCRIPT_DIR == EDITIONS["full"]["script_dir"] else (
         f'<p>A longer version of about seven and a half hours, with more of the history, '
         f'du\'as and stories, as an ebook to read: <a href="{FULL_EPUB_NAME}" download>{FULL_EPUB_NAME}</a></p>')
     part_links = "\n".join(
         f'<li><a href="audio/{pt["file"]}" download>{html.escape(pt["title"])}</a> '
-        f'<span>tracks {pt["first"]}–{pt["last"]} · {hms(pt["seconds"])} · {pt["bytes"] / 1_000_000:.0f} MB</span></li>'
+        f'<span>{track_range(pt)} · {hms(pt["seconds"])} · {pt["bytes"] / 1_000_000:.0f} MB</span></li>'
         for pt in parts
     )
     rows = "\n".join(
