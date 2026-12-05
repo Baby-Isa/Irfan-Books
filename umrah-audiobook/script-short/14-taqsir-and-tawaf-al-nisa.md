@@ -68,7 +68,7 @@ Now the meaning of these last two acts. Sayyid Haydar Amuli, in Inner Secrets of
 
 I-ness. The self that says, I did this. When you cut that small lock of hair on Marwa, let it fall like that. Not I. You. You brought me here.
 
-And the last tawaf. The tradition of al-Shibli, at the last tawaf of his pilgrimage, asks this. Did you intend to proceed from the mercy of Allah, the Exalted, and to return to His obedience, adhere to His love, perform His obligations, and get close to Allah? Your first tawaf was an arrival. This one points towards home. It gives you back your marriage and your ordinary life, but only after one more circle around the House. As if to say: you may have all of it again. But hold it now around this centre.
+And the last tawaf. Little is said of the inner meaning of the tawaf al-nisa' itself. But the tradition of al-Shibli speaks of the closing circuit of the House, the farewell tawaf, and what it says fits this last tawaf too. At the last tawaf of his pilgrimage, it asks this. Did you intend to proceed from the mercy of Allah, the Exalted, and to return to His obedience, adhere to His love, perform His obligations, and get close to Allah? Your first tawaf was an arrival. This one points towards home. It gives you back your marriage and your ordinary life, but only after one more circle around the House. As if to say: you may have all of it again. But hold it now around this centre.
 
 ---
 

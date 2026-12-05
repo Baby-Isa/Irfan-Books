@@ -24,6 +24,8 @@ The second is wudu. An obligatory tawaf without wudu is not valid, whether you l
 
 What if your wudu breaks during the tawaf? Here Sayyid Sistani draws a line at the end of the fourth circuit. If it breaks before you have completed four circuits, the tawaf is void. You make wudu and start again from the beginning. If it breaks after you have completed four, and it was not by your choice, you stop, make wudu, and come back and carry on from the point where you stopped. If you broke it by choice after the fourth circuit, then as a precaution you should complete the tawaf after making wudu, and then do the whole tawaf again.
 
+Ayatullah Khamenei draws the line earlier, at the halfway point of the fourth circuit, rather than at its end.
+
 And doubts over wudu? If you are certain you made wudu, and you only wonder whether something has broken it, ignore the doubt. If the doubt comes only after you have finished the tawaf, ignore it for the tawaf. But make a fresh wudu for the two rak'ahs that follow.
 
 The third condition is the purity of your body and your clothes. Here the tawaf is a little stricter than the daily prayer. In the prayer, a small spot of blood, smaller than a coin, is excused. In the tawaf, as a precaution, it is not. Nor is impurity on small things like socks. Carrying something impure in a bag is fine. If you find out only after the tawaf that there was impurity on you, the tawaf is valid. If you find out during it, take off or change the thing without breaking the flow of your circuits, and carry on.
