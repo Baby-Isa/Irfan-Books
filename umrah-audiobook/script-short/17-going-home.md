@@ -20,7 +20,7 @@ The Lantern of the Path, attributed to Imam al-Sadiq, gives this tawaf one sente
 
 ---
 
-Then you leave the mosque. His list adds two small courtesies here. The first is to pause, as you go, facing the Shami corner of the Ka'bah, and pray to God to grant you success to return. Just stop at the edge, turn, look back at the House, and ask to come again. The second is to buy, as you leave, about one dirham's worth of dates, and give them to the poor. It is a small thing, but it means that the last act of your pilgrimage is a gift to someone in need.
+Then you leave the mosque. Sayyid Sistani's list adds two small courtesies here. The first is to pause, as you go, facing the Shami corner of the Ka'bah, and pray to God to grant you success to return. Just stop at the edge, turn, look back at the House, and ask to come again. The second is to buy, as you leave, about one dirham's worth of dates, and give them to the poor. It is a small thing, but it means that the last act of your pilgrimage is a gift to someone in need.
 
 Sayyid Sistani's manual also says that it is very strongly recommended that the pilgrim should return via Madinah, and visit the Prophet, his pure and truthful daughter, and the Imams in al-Baqi'. You did it the other way round. You stood before the Prophet, peace be upon him and his family, and greeted his daughter and the four Imams of al-Baqi', before you ever put on ihram. The Mafatih reports that Imam al-Sadiq said, If you go on hajj, you should seal it with visiting our tombs. So your pilgrimage was sealed before it began. Now you carry both cities home.
 

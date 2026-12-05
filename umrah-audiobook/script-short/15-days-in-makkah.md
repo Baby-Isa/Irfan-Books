@@ -84,7 +84,7 @@ One man lay down in a bed to be killed in another's place. And out on the mounta
 
 Back near the mosque, the valley of Abu Talib. In the seventh year after the mission began, Quraysh drew up a pact to boycott the Prophet's clan, Banu Hashim, and his family withdrew into this narrow valley for about two to three years. The hardship became so severe that the sound of children crying could be heard from outside the valley. Inside were the Prophet, Khadijah, Abu Talib and 'Ali. No marker is known to show the place today.
 
-Then the cemetery, Jannat al-Mu'alla. Here lie Khadijah, the Prophet's wife; Abu Talib, his uncle, the father of Imam 'Ali; and 'Abd al-Muttalib, his grandfather. Their domes were removed in 1925 and 1926, in the same years as those of al-Baqi'. At the time of writing, it is reported that the cemetery is often closed, or can only be seen from outside. If you can only stand at the wall, stand at the wall, and greet them from there.
+Then the cemetery, Jannat al-Mu'alla. Here lie Khadijah, the Prophet's wife; Abu Talib, his uncle, the father of Imam 'Ali; and 'Abd al-Muttalib, his grandfather. The domes over the graves here were removed in 1925 and 1926, in the same years as those of al-Baqi'. At the time of writing, it is reported that the cemetery is often closed, or can only be seen from outside. If you can only stand at the wall, stand at the wall, and greet them from there.
 
 Khadijah, peace be upon her, was the first woman to believe in him. There is a ziyarah for her that pilgrims recite here. It begins, *Assalamu 'alayki ya umm al-a'immat al-tahirin*. Peace be on you, O the mother of the pure Imams. Through her daughter Fatimah came the line of the Imams.
 

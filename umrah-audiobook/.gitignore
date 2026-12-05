@@ -3,3 +3,5 @@ audio/
 *.epub
 __pycache__/
 _site/
+audio-short/
+_site-short/
