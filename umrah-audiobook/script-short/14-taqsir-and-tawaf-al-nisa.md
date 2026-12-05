@@ -1,22 +1,20 @@
 # Track 14: Taqsir and Tawaf al-Nisa': the Umrah Complete
 
-We are standing on Marwa. You have just finished your seventh length. The hill of Hajar's search is under your feet, and the long gallery stretches away behind you, back towards Safa.
+We are standing on Marwa. You have just finished your seventh length. The hill of Hajar's search is under your feet.
 
 Your Umrah is almost done. There are two things left. First, you cut a little of your hair. That is the *taqsir*. Then, a little later, you go back to the House for one more tawaf, with its two rak'ahs. That is *tawaf al-nisa'*. And then your Umrah is complete.
 
 ---
 
-Let us begin with the taqsir.
-
-In Sayyid Sistani's ruling, it is done by cutting some of the hair of the head, or of the beard, or of the moustache. Plucking hair out does not count, on the most evident view. Only cutting.
+Let us begin with the taqsir. In Sayyid Sistani's ruling, it is done by cutting some of the hair of the head, or of the beard, or of the moustache. Plucking hair out does not count, on the most evident view. Only cutting.
 
 Let me give you the steps in order. The first is when. The taqsir comes after the sa'y. Never before it. But it does not have to be straight away. You may do it there on Marwa, or in your hotel, or anywhere at all. Even outside Makkah, Sayyid Sistani's office has said, though inside Makkah is better.
 
-The second is what to cut. A little hair. A small lock from the head will do, or a little from the beard or moustache. What about nails? Many people have heard that cutting a nail is enough. Sayyid Sistani's ruling is that, as an obligatory precaution, you should not rely on nails alone. If you want to cut your nails as well, do it after the hair. And as a precaution, hair from elsewhere on the body does not count. Ayatullah Khamenei differs here. For him, clipping the nails alone is enough.
+The second is what to cut. A little hair. A small lock from the head will do, or a little from the beard or moustache. What about nails? Sayyid Sistani's ruling is that, as an obligatory precaution, you should not rely on nails alone. If you want to cut your nails as well, do it after the hair. And as a precaution, hair from elsewhere on the body does not count. Ayatullah Khamenei differs here. For him, clipping the nails alone is enough.
 
 The third is the difference between men and women. For a woman, it is taqsir only, in every case. She cuts a little of the hair of her head. Cutting facial hair does not count for her. A woman can cut a small lock from the end of her hair under her scarf, or wait until she is back in her room. For a man, in this Umrah, the Umrah that stands on its own, there is a choice. He may cut a little, or he may shave his head. And Sayyid Sistani's ruling is that for men, in this kind of Umrah, shaving is better. If you come back one day for Hajj, the Umrah that comes before the Hajj is different. There, shaving the head is not allowed, only cutting. So do not carry this ruling over to a Hajj without asking.
 
-The fourth is who does the cutting. This is the one that catches people out, so listen carefully. Someone who is still in ihram may not cut your hair for you. Sayyid Sistani's office has said that it is not allowed, and it does not count. So the order is: first, you cut your own hair. Then, once you are out of ihram, you may cut your companion's. The simplest thing is to carry your own small pair of scissors.
+The fourth is who does the cutting. This is the one that catches people out. Someone who is still in ihram may not cut your hair for you. Sayyid Sistani's office has said that it is not allowed, and it does not count. So the order is: first, you cut your own hair. Then, once you are out of ihram, you may cut your companion's. The simplest thing is to carry your own small pair of scissors.
 
 And the fifth. If you forget to do it, and only remember after you have left Makkah, Sayyid Sistani's ruling is that you do the taqsir wherever you are. But remember, until you do it, you are still in ihram. If you have already put on ordinary clothes, ask your group's scholar.
 
@@ -26,9 +24,9 @@ Now, what changes when you cut.
 
 With the taqsir, almost everything that the ihram forbade becomes lawful again. You may wear ordinary clothes. Men may cover their heads and walk in the shade. You may use perfume and scented soap. You may cut your nails.
 
-Almost all. One thing remains. The intimacy of marriage, in all its forms, between husband and wife, stays forbidden until the tawaf al-nisa' and its two rak'ahs are done. A marriage contract may be made, and witnessed, after the taqsir. But a married couple must wait for that last tawaf.
+One thing remains. The intimacy of marriage, in all its forms, between husband and wife, stays forbidden until the tawaf al-nisa' and its two rak'ahs are done. A marriage contract may be made, and witnessed, after the taqsir. But a married couple must wait for that last tawaf.
 
-That is what the name means. *Tawaf al-nisa'* is, literally, the tawaf of women. It is the tawaf that makes the spouse lawful again. For a man, his wife. For a woman, her husband.
+That is what the name means. *Tawaf al-nisa'* is, literally, the tawaf of women. It makes the spouse lawful again.
 
 ---
 
@@ -66,11 +64,9 @@ All around you, pilgrims from every part of the Muslim world finish their Umrah 
 
 ---
 
-Now the meaning of these last two acts.
+Now the meaning of these last two acts. Sayyid Haydar Amuli, in Inner Secrets of the Path, places the cutting at exactly the spot where you are standing. He then cuts his hair at Marwah, he says, that is, he causes to fall from his head any remaining trace of I-ness or duality.
 
-Sayyid Haydar Amuli, in Inner Secrets of the Path, places the cutting at exactly the spot where you are standing. He then cuts his hair at Marwah, he says, that is, he causes to fall from his head any remaining trace of I-ness or duality.
-
-I-ness. The self that says, I did this. I walked seven times. When you cut that small lock of hair on Marwa, let it fall like that. Not I. You. You brought me here.
+I-ness. The self that says, I did this. When you cut that small lock of hair on Marwa, let it fall like that. Not I. You. You brought me here.
 
 And the last tawaf. The tradition of al-Shibli, at the last tawaf of his pilgrimage, asks this. Did you intend to proceed from the mercy of Allah, the Exalted, and to return to His obedience, adhere to His love, perform His obligations, and get close to Allah? Your first tawaf was an arrival. This one points towards home. It gives you back your marriage and your ordinary life, but only after one more circle around the House. As if to say: you may have all of it again. But hold it now around this centre.
 
@@ -79,8 +75,6 @@ And the last tawaf. The tradition of al-Shibli, at the last tawaf of his pilgrim
 And then you pray your last two rak'ahs behind the Station of Abraham. And you are done. Take a moment, there. Do not hurry off. When you began this Umrah, at Masjid al-Shajarah, you said, here I am. Now you have answered that call with your whole body.
 
 Sayyid Sistani's list tells you, after the prayer of tawaf, to praise God, to send blessings on Muhammad and his family, and to ask God to accept. So do that now, for the whole Umrah. And thank Him, for every step. Remember Abraham's prayer, when he left his family here. Provide them with fruits, so that they may give thanks. You are one of its fruits, and gratitude is what you owe.
-
-And one more thing, which may surprise you. For someone from Britain, an Umrah like this one is not an obligation. Sayyid Sistani's manual counts it as a recommended act, unless you had made it binding on yourself by a vow. Nobody required this journey of you. You answered an invitation, freely, out of love.
 
 The Lantern of the Path ends its chapter on the pilgrimage with this instruction. Be consistent in the conditions of your pilgrimage, and fulfil the contract you have made with your Lord. The Umrah is complete. The contract is not. It goes home with you.
 
