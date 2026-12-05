@@ -24,7 +24,7 @@ A martyr. A man of prostration. A teacher. And the one whose name our school car
 
 Around them lie others. Here are three.
 
-Fatimah bint Asad, the mother of Imam 'Ali, who came from Makkah in the caravan with her son. Her ziyarah greets her: Peace be upon you, O one who looked after Muhammad, the seal of the Prophets. Al-Kafi tells, in a report that al-Majlisi grades as weak, so I tell it as a report, that when she died the Prophet shrouded her in one of his own shirts, carried her bier on his own shoulder, and went down into the grave and lay down in it.
+Fatimah bint Asad, the mother of Imam 'Ali, who came from Makkah in the caravan with her son. Her ziyarah greets her: Peace be upon you, O one who looked after Muhammad, the seal of the Prophets. Al-Kafi tells, in a report that al-Majlisi grades as weak, so I tell it as a report, that when she died the Prophet gave one of his own shirts for her shroud, carried her bier on his own shoulder, and went down into the grave and lay down in it.
 
 Umm al-Banin, the wife of Imam 'Ali, and the mother of al-'Abbas. Four of her sons gave their lives with Imam al-Husayn on the day of 'Ashura. She lies here in Medina, far from where they fell.
 
@@ -44,7 +44,7 @@ Now, how to visit today. This is the situation at the time of writing, and it ch
 
 The cemetery is usually opened twice a day, for a while after the dawn prayer and again after the afternoon prayer. Men can enter and walk the paths. For women, the reports conflict. Some say women may visit at certain times and in certain areas. Others say they may not enter at all. Your group leader will know the current rule. And if you cannot go in, you have lost nothing that matters. Many of our pilgrims, men and women alike, recite the ziyarah from outside the railings or from the mosque side.
 
-Keep your voice low, and take no photographs. If a guard asks you to move on, move on, politely. And go often. The Mafatih says: As much as you can, you are recommended to visit the tombs of the Holy Prophet and Imams at al-Baqi' cemetery every day.
+Inside, photography is not officially allowed, and nor are food or drink. Keep your voice low. If a guard asks you to move on, move on, politely. And go often. The Mafatih says: As much as you can, you are recommended to visit the tombs of the Holy Prophet and Imams at al-Baqi' cemetery every day.
 
 Here is the visit in steps.
 
