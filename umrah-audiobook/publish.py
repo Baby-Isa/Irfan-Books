@@ -11,6 +11,7 @@ AUDIO_DIR holds the NN-*.mp3 files made by build_audio.py. SITE_DIR gets:
     feed.xml                            podcast RSS feed (serial, in order)
     index.html                          a plain page with download links
     labbayk-an-umrah-companion.epub     the scripts as an ebook
+    labbayk-full-text.epub              the full 7½-hour version's text (short edition only)
 
 With --push, SITE_DIR replaces the umrah/ folder of the gh-pages branch,
 in a normal commit on top of what is there, so the prayer series at the
@@ -48,19 +49,45 @@ LANGUAGE = "en-gb"
 SUBDIR = "umrah"  # published under gh-pages/umrah/, beside the prayer series at the root
 PAGES_ROOT = os.environ.get("PAGES_BASE_URL", "https://baby-isa.github.io/Irfan-Books").rstrip("/")
 BASE_URL = f"{PAGES_ROOT}/{SUBDIR}"
-# GitHub refuses files over 100 MB, and the whole series is about 220 MB,
-# so the one-file downloads are one per Part rather than one for everything.
-PARTS = [
-    ("Part One: Before you go", 1, 5),
-    ("Part Two: Medina", 6, 11),
-    ("Part Three: The Umrah", 12, 21),
-    ("Part Four: Days in Makkah", 22, 23),
-    ("Part Five: Hajj and home", 24, 26),
-]
+# Two editions. The short one (about 3½ hours) is what is published at
+# umrah/. The full one (about 7½ hours) is kept in script/ and its text is
+# offered on the same page as an ebook.
+# GitHub refuses files over 100 MB, so the one-file downloads are one per
+# Part rather than one for everything.
+EDITIONS = {
+    "short": {
+        "script_dir": os.path.join(HERE, "script-short"),
+        "guid": "labbayk-short-{n:02d}",
+        # Fixed so re-publishing does not reshuffle episodes in podcast apps.
+        "first_published": datetime.datetime(2026, 12, 5, 12, 0, tzinfo=datetime.timezone.utc),
+        "parts": [
+            ("Part One: Before you go", 1, 3),
+            ("Part Two: Medina", 4, 6),
+            ("Part Three: The Umrah", 7, 14),
+            ("Part Four: Days in Makkah", 15, 15),
+            ("Part Five: Hajj and home", 16, 17),
+        ],
+    },
+    "full": {
+        "script_dir": os.path.join(HERE, "script"),
+        "guid": "labbayk-umrah-{n:02d}",
+        "first_published": datetime.datetime(2026, 11, 28, 12, 0, tzinfo=datetime.timezone.utc),
+        "parts": [
+            ("Part One: Before you go", 1, 5),
+            ("Part Two: Medina", 6, 11),
+            ("Part Three: The Umrah", 12, 21),
+            ("Part Four: Days in Makkah", 22, 23),
+            ("Part Five: Hajj and home", 24, 26),
+        ],
+    },
+}
+EDITION = EDITIONS[os.environ.get("EDITION", "short")]
+SCRIPT_DIR = EDITION["script_dir"]
+PARTS = EDITION["parts"]
+FIRST_PUBLISHED = EDITION["first_published"]
 PART_FILE = "labbayk-part-{n}.mp3"
 EPUB_NAME = "labbayk-an-umrah-companion.epub"
-# Fixed so re-publishing does not reshuffle episodes in podcast apps.
-FIRST_PUBLISHED = datetime.datetime(2026, 11, 28, 12, 0, tzinfo=datetime.timezone.utc)
+FULL_EPUB_NAME = "labbayk-full-text.epub"
 ITUNES = "http://www.itunes.com/dtds/podcast-1.0.dtd"
 
 
@@ -84,7 +111,7 @@ def track_info(mp3_name):
     """Title and a short description for a track, from its script."""
     slug = os.path.splitext(mp3_name)[0]
     number = int(slug.split("-")[0])
-    with open(os.path.join(HERE, "script", f"{slug}.md"), encoding="utf-8") as f:
+    with open(os.path.join(SCRIPT_DIR, f"{slug}.md"), encoding="utf-8") as f:
         blocks = [b.strip() for b in re.split(r"\n\s*\n", f.read()) if b.strip()]
     title = blocks[0].lstrip("#").strip().split(": ", 1)[-1]
     body = " ".join(b for b in blocks[1:] if b != "---").replace("*", "")
@@ -134,7 +161,13 @@ def build_site(audio_dir, site_dir):
                       "bytes": size, "seconds": duration_seconds(out)})
     complete_seconds = sum(ep["seconds"] for ep in episodes)
 
-    subprocess.run([os.path.join(HERE, "build_epub.sh"), os.path.join(site_dir, EPUB_NAME)], check=True)
+    epub = os.path.join(HERE, "build_epub.sh")
+    subprocess.run([epub, os.path.join(site_dir, EPUB_NAME)], check=True,
+                   env={**os.environ, "SCRIPT_DIR": SCRIPT_DIR})
+    if SCRIPT_DIR != EDITIONS["full"]["script_dir"]:
+        subprocess.run([epub, os.path.join(site_dir, FULL_EPUB_NAME)], check=True,
+                       env={**os.environ, "SCRIPT_DIR": EDITIONS["full"]["script_dir"],
+                            "EPUB_TITLE": f"{TITLE}: the full text"})
     write_feed(episodes, os.path.join(site_dir, "feed.xml"))
     write_index(episodes, parts, complete_seconds, os.path.join(site_dir, "index.html"))
     print(f"Site built in {site_dir}: {len(episodes)} tracks, {hms(complete_seconds)} in total")
@@ -163,7 +196,7 @@ def write_feed(episodes, path):
         ET.SubElement(item, "title").text = f"{ep['number']}. {ep['title']}"
         ET.SubElement(item, "description").text = ep["summary"]
         ET.SubElement(item, "pubDate").text = published.strftime("%a, %d %b %Y %H:%M:%S +0000")
-        ET.SubElement(item, "guid", {"isPermaLink": "false"}).text = f"labbayk-umrah-{ep['number']:02d}"
+        ET.SubElement(item, "guid", {"isPermaLink": "false"}).text = EDITION["guid"].format(n=ep["number"])
         ET.SubElement(item, "enclosure", {
             "url": f"{BASE_URL}/audio/{ep['file']}", "length": str(ep["bytes"]), "type": "audio/mpeg"})
         ET.SubElement(item, it + "episode").text = str(ep["number"])
@@ -174,6 +207,9 @@ def write_feed(episodes, path):
 
 
 def write_index(episodes, parts, complete_seconds, path):
+    full_text_line = "" if SCRIPT_DIR == EDITIONS["full"]["script_dir"] else (
+        f'<p>A longer version of about seven and a half hours, with more of the history, '
+        f'du\'as and stories, as an ebook to read: <a href="{FULL_EPUB_NAME}" download>{FULL_EPUB_NAME}</a></p>')
     part_links = "\n".join(
         f'<li><a href="audio/{pt["file"]}" download>{html.escape(pt["title"])}</a> '
         f'<span>tracks {pt["first"]}–{pt["last"]} · {hms(pt["seconds"])} · {pt["bytes"] / 1_000_000:.0f} MB</span></li>'
@@ -208,7 +244,8 @@ li span {{ color:var(--muted); font-variant-numeric:tabular-nums; }}
 <ol>
 {part_links}
 </ol>
-<p>The full text as an ebook: <a href="{EPUB_NAME}" download>{EPUB_NAME}</a></p>
+<p>The text of these tracks as an ebook: <a href="{EPUB_NAME}" download>{EPUB_NAME}</a></p>
+{full_text_line}
 <p>Or add this feed to a podcast app: <a href="feed.xml">{BASE_URL}/feed.xml</a></p>
 <h2>Or one track at a time</h2>
 <ol>
