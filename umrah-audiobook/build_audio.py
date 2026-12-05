@@ -38,7 +38,8 @@ SPEED = float(os.environ.get("KOKORO_SPEED", "0.95"))
 MODEL_PATH = os.environ.get("KOKORO_MODEL_PATH", os.path.join(HERE, "models/kokoro-v1.0.onnx"))
 VOICES_PATH = os.environ.get("KOKORO_VOICES_PATH", os.path.join(HERE, "models/voices-v1.0.bin"))
 
-ALBUM = "Labbayk: An Umrah Companion"
+SCRIPT_DIR = os.environ.get("SCRIPT_DIR", os.path.join(HERE, "script"))
+ALBUM = os.environ.get("ALBUM", "Labbayk: An Umrah Companion")
 ARTIST = "Irfan Books"
 
 PAUSE_PARAGRAPH = 0.7
@@ -140,7 +141,7 @@ def main():
 
     out_dir = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "audio")
     wanted = {int(n) for n in sys.argv[2:]}
-    paths = sorted(glob.glob(os.path.join(HERE, "script", "[0-9][0-9]-*.md")))
+    paths = sorted(glob.glob(os.path.join(SCRIPT_DIR, "[0-9][0-9]-*.md")))
     if wanted:
         paths = [p for p in paths if int(os.path.basename(p).split("-")[0]) in wanted]
 
