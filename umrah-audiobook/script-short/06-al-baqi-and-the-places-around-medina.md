@@ -16,7 +16,7 @@ The second is Imam 'Ali ibn al-Husayn, Zayn al-Abidin, also called al-Sajjad. Bo
 
 The third is Imam Muhammad al-Baqir, the son of Zayn al-Abidin, and he lies in his father's grave. His ziyarah calls him a teacher. Peace be upon you, it says, O one who opened the knowledge of Allah. It was Imam al-Baqir who said, in a report you heard in Track 4, that people are commanded to come to these stones, to perform tawaf, and then to come to us. You have come to him.
 
-The fourth is Imam Ja'far al-Sadiq, the son of al-Baqir. Most of the reports about the Prophet's Mosque that you have heard came through him. The school of law that you follow, in the matters of prayer and pilgrimage, is called the Ja'fari school, after him. His ziyarah bears witness to him in three images. I bear witness, O my master, that you are verily the sign of true guidance, and the firmest handle, and the sunlight of forenoon.
+The fourth is Imam Ja'far al-Sadiq, the son of al-Baqir. Most of the reports about the Prophet's Mosque that you have heard came through him. The school of law that you follow, in the matters of prayer and pilgrimage, is called the Ja'fari school, after him.
 
 A martyr. A man of prostration. A teacher. And the one whose name our school carries. All of them children of Fatimah. And Fatimah herself may be here. As you heard in the last track, one of the three views places her grave in al-Baqi'. In front of the Imams there is a single grave which some say is hers, and others say is the grave of Fatimah bint Asad. So when you greet the Imams, greet their mother too.
 
@@ -112,7 +112,7 @@ What to do here is simple. The Mafatih says that to visit this mosque and offer 
 
 ---
 
-Our third stop is Masjid al-Qiblatayn, the Mosque of the Two Qiblahs, about five kilometres north-west of the Prophet's Mosque. Muslims believe this is where the Prophet received the command to turn his prayer from Jerusalem to Makkah. For sixteen or seventeen months after he came to Medina, al-Bukhari reports, the Prophet prayed facing Jerusalem, though he wished he could pray facing the Ka'bah.
+Our third stop is Masjid al-Qiblatayn, the Mosque of the Two Qiblahs, about five kilometres north-west of the Prophet's Mosque. Muslims believe this is where the Prophet received the command to turn his prayer from Jerusalem to Makkah.
 
 Here is the verse that turned him, from Surah al-Baqarah, in Qara'i's translation. We certainly see you turning your face about in the sky. We will surely turn you to a qiblah of your liking. So turn your face towards the Holy Mosque, and wherever you may be, turn your faces towards it.
 
@@ -120,7 +120,7 @@ God saw him looking up, wishing. And God gave him what he wished for. When you p
 
 ---
 
-Our fourth stop is the Trench. In the fifth year after the Hijrah, a great alliance of tribes came to destroy Medina. Salman al-Farsi proposed digging a deep ditch across the open approaches to the city. The east and west were protected by the fields of black lava, and the south by palm groves. So the trench ran across the open side.
+Our fourth stop is the Trench. In the fifth year after the Hijrah, a great alliance of tribes came to destroy Medina. Salman al-Farsi proposed digging a deep ditch across the open approaches to the city.
 
 The Qur'an remembers how it felt. In Qara'i's translation: When they came at you from above and below you, and when the eyes rolled with fear and the hearts leapt to the throats, and you entertained misgivings about Allah, it was there that the faithful were tested and jolted with a severe agitation.
 
