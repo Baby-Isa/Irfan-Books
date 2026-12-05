@@ -22,7 +22,7 @@ Sayyid Sistani's list of recommended acts gives a *du'a* for this moment. It beg
 
 I have come from far, with difficulties. That is true of you tonight.
 
-The same list recommends, on reaching the *Haram*, a *ghusl*, and taking off your shoes and carrying them in your hands, in humility before God. On a coach in the dark, you will not be able to do this, and these are recommendations, not duties. What you can do is the thing they point to. Sit up. Put your phone away. And come into the sanctuary humbly.
+The same list recommends, on reaching the *Haram*, a *ghusl*, and taking off your shoes and carrying them in your hands, in humility before God. On a coach in the dark, you will not be able to do most of this, and these are recommendations, not duties. What you can do is the thing they point to. Sit up. Put your phone away. And come into the sanctuary humbly.
 
 The Qur'an remembers Ibrahim's prayer for this place: "My Lord! Make this city a sanctuary, and save me and my children from worshiping idols." And it says of the House: "whoever enters it shall be secure."
 

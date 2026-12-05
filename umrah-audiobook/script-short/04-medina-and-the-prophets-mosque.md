@@ -2,7 +2,7 @@
 
 Your plane is coming down over dark hills, and below you there is a city of palm groves and white buildings. In the middle of it, if you look hard, you may catch the minarets of a great mosque. That is Medina. And this is where your journey begins.
 
-Many people imagine that an Umrah starts in Makkah. For you, it does not. You will pray in the Prophet's Mosque, greet him, greet his daughter, and stand at the graves of his family. Only then will you put on the ihram, on the edge of this city, and travel south through the night to the House of God. So Medina is not a side trip for you. It is the door you come in by.
+For you, the Umrah does not start in Makkah. You will pray in the Prophet's Mosque, greet him, greet his daughter, and stand at the graves of his family. Only then will you put on the ihram, on the edge of this city, and travel south through the night to the House of God. So Medina is not a side trip for you. It is the door you come in by.
 
 Some reports prefer the other order, but their chains are weak, and either order is sound. And there is a gift in coming here first. Imam Muhammad al-Baqir, in a report that al-Majlisi grades as good, says that people are commanded to come to these stones, to perform tawaf, and then to come to us, to inform us of their acceptance of our divine authority, and offer us their support. For you, the order is turned around. You come to them first, and then you go to the stones. The love is the same.
 
@@ -56,9 +56,7 @@ Now find the Green Dome, over the south-eastern corner of the mosque. Beneath it
 
 Between the Prophet's chamber and his pulpit, there is a stretch of the old mosque with its own marked columns. This is the Rawdah, the Garden. Al-Kafi gives the Prophet's words, in a report graded good. Between my house and my pulpit there is a garden of the gardens of paradise. My pulpit is on a passageway of the passageways of paradise. And then the narrator asks Imam al-Sadiq a question that I love. Is it a garden today? And the Imam replies: Yes, it is a garden today. If the curtain is removed, you can see it.
 
-So the curtain is on our side, not on its side. The Mafatih's prayer for this place begins:
-
-*Allahumma inna hadhihi rawdatun min riyadi jannatik.* O Allah, this is a garden from the gardens of Your Paradise.
+So the curtain is on our side, not on its side.
 
 How do you get in? At the time of writing, you need a permit, booked in the Nusuk app. Your group may book it for you. If you book it yourself, the permit is free. Choose the men's or the women's service correctly, because the wrong one makes the permit invalid. Book before you reach Medina, and confirm at least two hours before your slot. Men and women have separate times, and each group has about ten to fifteen minutes inside. All of this changes, so check with your group leader.
 
@@ -84,7 +82,7 @@ The second ruling is about praying with the congregation. In both Harams, the pr
 
 Some people walk out of the two mosques when the congregation begins. Sayyid Sistani calls this inappropriate, and says it may not even be permissible, because of the harm it does to the reputation of our school. Holding our own congregation in the hotels is allowed, where it does not go against *taqiyyah*, but joining the congregation of the Muslims for the sake of harmony is better. So pray in the lines.
 
-Three more points. First, the time. If the congregation prays before the time has come by our own reckoning, that prayer does not count for you. This can matter at Maghrib and at dawn, and your group will tell you which times to follow. Second, the Friday prayer. If you join it, you must pray Zuhr afterwards. But if you are a traveller praying shortened, you may join with the intention of Zuhr itself, and recite quietly. Third, you may join from the upper floors.
+Three more points. First, the time. If the congregation prays before the time has come by our own reckoning, that prayer does not count for you. This can matter at Maghrib and at dawn, and your group will tell you which times to follow. Second, the Friday prayer. If you join it, you must pray Zuhr afterwards. But if you are a traveller praying shortened, you may join with the intention of Zuhr itself, and recite quietly. Third, you may join from the upper floors, and in Makkah from the circles round the Ka'bah.
 
 The third ruling is about prostration. Your forehead must rest on earth, or on something that grows from the earth and is not eaten or worn. A turbah is best. Stone, marble and concrete are fine. A carpet is not, in ordinary circumstances.
 

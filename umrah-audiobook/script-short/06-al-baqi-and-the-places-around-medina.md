@@ -92,7 +92,7 @@ What to do at Uhud.
 
 Imam al-Sadiq, in a report in al-Kafi, describes the visit as he would make it. First go to the mosque there and pray. Then visit the grave of Hamzah and greet him. Then visit the graves of the martyrs, and say: May Allah's favours be with you, O inhabitants of this dwelling. You have left, and we are about to join you.
 
-Hamzah's ziyarah is in your Mafatih. The Mafatih gives a saying of the Prophet before it. He who visits my tomb but does not visit the tomb of my uncle Hamzah has in fact deserted me. It begins:
+Hamzah's ziyarah is in your Mafatih. The Mafatih gives a saying of the Prophet before it. He who visits my tomb but does not visit the tomb of my uncle Hamzah has in fact deserted me. The ziyarah begins:
 
 *Assalamu 'alayka ya 'amma rasulillah.* Peace be upon you, O uncle of Allah's Messenger.
 

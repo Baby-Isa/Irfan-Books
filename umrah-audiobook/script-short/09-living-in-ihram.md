@@ -36,11 +36,11 @@ And the ninth is pulling out a tooth. Sayyid Sistani says it is not unlikely to 
 
 The third group: clothing and covering.
 
-For men, no sewn clothes, as we heard at the *miqat*, and as an obligatory precaution no ordinary clothes at all, even unbuttoned. When you lie down in the hotel, you may pull a sewn blanket over your body, though not over your head. Nothing that covers the whole top of the foot. Women may wear both socks and shoes.
+For men, no sewn clothes, as we heard at the *miqat*, and as an obligatory precaution no ordinary clothes at all, even unbuttoned. When you lie down in the hotel, you may pull a sewn blanket over your body, though not over your head. And for men, nothing that covers the whole top of the foot. Women may wear both socks and shoes.
 
 A man may not cover his head, or part of it, with a cap, a scarf, a towel or a cloth, and Sayyid Sistani counts the ears as part of the head. The strap of something you are carrying, or a bandage for a headache, is fine. On the coach tonight, do not pull the *rida'* over your head against the air conditioning. And one rule for men and women alike: do not put your whole head under water. In the shower, let the water pour over your head. Do not dip it in a bath or a pool.
 
-A woman may not cover her face, as we heard at the *miqat*. A man may wear a face mask in the crowd, Sayyid Sistani's office says, as long as he takes it off, or holds his breath, when he meets a bad smell. A woman, as a precaution, should not wear one, unless she truly needs it. The last item here is shade, for men, which comes in a moment.
+As we heard at the *miqat*, a woman may not cover her face, as an obligatory precaution not even part of it, though she may let her head cloth hang down over it before men outside her family, and she may cover her face while she sleeps. A man may wear a face mask in the crowd, Sayyid Sistani's office says, as long as he takes it off, or holds his breath, when he meets a bad smell. A woman, as a precaution, should not wear one, unless she truly needs it. The last item here is shade, for men, which comes in a moment.
 
 ---
 
@@ -70,7 +70,7 @@ Third, shade at your side. If you are walking, there is no harm, so you may walk
 
 And fourth, the place. The rule is about travelling. Once you have arrived and stopped, in your hotel room or at a rest stop, shade is allowed. But going back and forth within Makkah before your Umrah is finished, from your hotel to the Haram under a moving roof, Sayyid Sistani says is very problematic, so the precaution must not be abandoned. In plain words: men, until your Umrah is done, walk to the Haram by day, or ride only at night.
 
-What is owed, if it happens? Sayyid Sistani allows a man to take shade when it is necessary, for a sick man, say, or an old man, or a man whose coach is late. But if a man takes shade by day while travelling, by choice or out of need, a *kaffarah* is owed, and it is a sheep.
+What is owed, if it happens? Sayyid Sistani allows a man to take shade when it is necessary, for a sick man, say, or an old man, or a man whose coach is late and has no other way to travel. But if a man takes shade by day while travelling, by choice or out of need, a *kaffarah* is owed, and it is a sheep.
 
 Now the good news. One sheep is enough for the whole *ihram*, however many times it happens, and a goat counts as a sheep. If a man did not know the ruling, nothing is owed. If the authorities force the group onto a roofed bus by day, on pain of a penalty, his office says the pilgrim counts as compelled, and where a man truly cannot avoid it, nothing is owed. That is not the same as simply having no open vehicle to hand. That is need, and the sheep is still owed. Where exactly a case falls is a question for your group's scholar. And the women and children of your group are not affected by any of this.
 
