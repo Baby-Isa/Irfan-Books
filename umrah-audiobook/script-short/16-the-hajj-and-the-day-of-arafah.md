@@ -98,7 +98,13 @@ And the very last thing he asks, at the end of the whole long prayer, is this. P
 
 And then the prayer of his father, the Du'a 'Arafah, attributed to Imam al-Husayn. Since he left Makkah before 'Arafah in the year sixty, it must come from an earlier Hajj. Which year, we do not know.
 
-The Mafatih gives the setting, from two brothers, Bishr and Bashir, the sons of Ghalib al-Asadi, who were with him. He left his tent with submission and reverence. He walked slowly until he, accompanied by a group of his household, sons, and servants, stopped at the left side of Mount 'Arafat, and turned his face towards the Holy Ka'bah. He then raised his hands to the level of his face, just like a poor man begging food, and said: Praise be to Allah, Whose determination cannot be repelled by anything, Whose gifts cannot be stopped by anything, and Whose making cannot be resembled by the making of anyone. He is the All-magnanimous, the All-liberal.
+The Mafatih gives the setting, from two brothers, Bishr and Bashir, the sons of Ghalib al-Asadi, who were with him. I will give you their account as the Mafatih records it.
+
+He left his tent with submission and reverence. He walked slowly until he, accompanied by a group of his household, sons, and servants, stopped at the left side of Mount 'Arafat, and turned his face towards the Holy Ka'bah. He then raised his hands to the level of his face, just like a poor man begging food, and said:
+
+And then he begins.
+
+Praise be to Allah, Whose determination cannot be repelled by anything, Whose gifts cannot be stopped by anything, and Whose making cannot be resembled by the making of anyone. He is the All-magnanimous, the All-liberal.
 
 The du'a is very long, and the English I will read is one common translation. In its second half, which some scholars note is not found in every line of transmission, the Imam's voice becomes very quiet. O my God, I am needy despite my richness; so, how can I not be needy in my neediness? O my God, I am ignorant despite my knowledge; so, how can I not be ignorant in my ignorance?
 
